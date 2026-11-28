@@ -1,0 +1,116 @@
+---
+title: "La statua lui Ioan Eliade Rădulescu"
+subtitle: "Alexandru Vlahuţă"
+author: "Doctor Shrink"
+date: "2026-11-29"
+categories: [poezie, spoken-word, codru]
+image: "../images/themes/codru.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jlLDoSmS0Mc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Codru-i mort. Copacii cu ramuri putrede şi înnegrite<br>
+<br>
+Se-ncovoaie; şi pe şirul de schelete-nţepenite,<br>
+<br>
+Ca pe nişte coarde-ntinse, trist arcuş vântul ce bate<br>
+<br>
+Cântă epopeea morţii, jalea crăngilor uscate.<br>
+<br>
+Gâzii cu ochi plini de focul poftelor nemistuite<br>
+<br>
+Lung se uită la aceste adăposturi năruite<br>
+<br>
+Şi rânjesc...<br>
+<br>
+Ah, unde-i rodul şi frunzişul tău umbros,<br>
+<br>
+Crăngile cu freamăt dulce, paserea cu cânt duios,<br>
+<br>
+Unde sunt? Odinioară sub stejarii tăi măreţi<br>
+<br>
+Găzduiai şi dedeai umbră obosiţilor drumeţi.<br>
+<br>
+Astăzi fiarele şi moartea stăpânesc cuprinsul tău.<br>
+<br>
+Vânt cumplit de pustiire a trecut ca un duh rău<br>
+<br>
+Şi te-ai stins. Al putrejunei vierme roase-a tale ramuri,<br>
+<br>
+Sub care prielnic dat-ai adăpost atâtor neamuri!...<br>
+<br>
+Totul îi azi din rădăcină până-n vârf, din miez în coajă<br>
+<br>
+Putregai...<br>
+<br>
+Ba nu! Deodată se ridică ca prin vrajă<br>
+<br>
+Dintr-un colţ obscur de codru, de sub vreascuri, un vlăstar,<br>
+<br>
+Ce văzând cu ochii creşte, creşte... iată-l nalt stejar...<br>
+<br>
+Ridicându-şi a lui ramuri sus, deasupra codrului.<br>
+<br>
+Şi un glas atunci puternic s-auzi din vârful lui<br>
+<br>
+Răsunând: &quot;O, nu! un codru ce de veacuri stă-n picioare<br>
+<br>
+Ca o strajă neclintită nu atât de lesne moare.<br>
+<br>
+Fruntea sus! Din piroteală te deşteaptă. Vei trăi,<br>
+<br>
+Căci menirea ta e mare! Să luptăm!&quot; Aşa grăi.<br>
+<br>
+El, stejarul-Eliade, către codrul-Românie,<br>
+<br>
+Şi un freamăt lung străbate toată pacinica domnie.<br>
+<br>
+Ca prin farmec toţi copacii îşi ridică cu mândrie<br>
+<br>
+Fruntea, deşteptaţi ca dintr-un vis amarnic, şi sfâşie<br>
+<br>
+Mohorâtul giulgiu în care lângezeau înfăşuraţi<br>
+<br>
+Şi-şi îmbracă iar vestmântul înverzit...<br>
+<br>
+Dar ascultaţi<br>
+<br>
+Drăgălaşa armonie... Freamătul adormitor.<br>
+<br>
+Grai ceresc... e Poezia — dulce ca un cânt de dor<br>
+<br>
+Ce ca roua răcoroasă şi-ntineritoare cade<br>
+<br>
+Din frunzişul renvierii — din stejarul Heliade...<br>
+<br>
+Codrul în uimire-ascultă. Cântecul duios se-ntinde...<br>
+<br>
+Frunza frunzei îl repetă, toată firea se cuprinde<br>
+<br>
+De-a lui farmec, ce de-a pururi va sta tânăr de vechime.<br>
+<br>
+Ah, ridică-ţi, bard ilustru, din a vremii adâncime<br>
+<br>
+Fruntea-ţi plină de lumină şi priveşte din trecut<br>
+<br>
+Cum te-adoră viitorul, fiii tăi cum au făcut<br>
+<br>
+Într-o marmură eternă umbra-ţi sfântă să se-nchege<br>
+<br>
+Şi cum astăzi ţi se-nchină şi te-admiră codrul-rege!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Alexandru Vlahuţă
+* **Temă:** codru
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

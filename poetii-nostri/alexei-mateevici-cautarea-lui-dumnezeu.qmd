@@ -1,0 +1,100 @@
+---
+title: "Căutarea lui Dumnezeu"
+subtitle: "Alexei Mateevici"
+author: "Doctor Shrink"
+date: "2026-11-29"
+categories: [poezie, spoken-word, dumnezeu]
+image: "../images/themes/dumnezeu.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/4ytSS6VJFLI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+(A treia carte a Împăraţilor, 19, 11-13)<br>
+<br>
+Eu am văzut îmtunecime<br>
+<br>
+În cer — şi surd gemea pământul.<br>
+<br>
+Furtuni, a ceţilor desime,<br>
+<br>
+Urlând, ducea cu sine vântul<br>
+<br>
+Păduri voinici, ca-n secerare,<br>
+<br>
+Şi munţi în ape au căzut...<br>
+<br>
+Spre cer strigat-am cu glas tare,<br>
+<br>
+Dar în furtuni şi tulburare,<br>
+<br>
+Pe Dumnezeu nu L-am văzut...<br>
+<br>
+Şi iată: — Văi nemărginite<br>
+<br>
+Şi dealuri-nalte, depărtate,<br>
+<br>
+Cu stânci de munte-acoperite<br>
+<br>
+Şi zori, ca-n fum înfăşurate,<br>
+<br>
+Deodată ochiul mi-a zărit;<br>
+<br>
+Şi tresărind cu frică mare<br>
+<br>
+Spre cer am îndreptat chemare,<br>
+<br>
+Dar urma sfintelor picioare<br>
+<br>
+Eu nici aicea n-am găsit.<br>
+<br>
+Şi iarăşi văd minune nouă:<br>
+<br>
+Roş-sângeratic cerul arde<br>
+<br>
+Dintr-însul ploi de fulger plouă,<br>
+<br>
+Ducându-se-n vârtej departe.<br>
+<br>
+Şi toate ard, de foc aprinse,<br>
+<br>
+Şi sufletu-mi înspăimântează,<br>
+<br>
+Dar focuri şi săgeţi nestinse,<br>
+<br>
+Pe Domnul nu-L înfăţoşează.<br>
+<br>
+Dar iată — linişte cerească;<br>
+<br>
+Sunt plin de sfinte presimţiri --<br>
+<br>
+La răsărit încep să crească<br>
+<br>
+Lumini de aur, străluciri.<br>
+<br>
+Dorinţa tainică mă face<br>
+<br>
+Acolo sufletul să-mi zboare:<br>
+<br>
+În raze vii, strălucitoare,<br>
+<br>
+În sfântă linişte şi pace,<br>
+<br>
+Eu, împăcat, voios Îl simt<br>
+<br>
+Pe Cel din vecinicie sfânt.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Alexei Mateevici
+* **Temă:** dumnezeu
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,42 @@
+---
+title: "Hristos pruncul"
+subtitle: "Alexei Mateevici"
+author: "Doctor Shrink"
+date: "2026-11-29"
+categories: [poezie, spoken-word, copilarie]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/THa8MWctkxI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Fecioara-Mamă Îl umbreşte,<br>
+<br>
+Spre Fiul-Dumnezeu plecată,<br>
+<br>
+Şi sfânta dragoste-i luceşte<br>
+<br>
+În faţa Ei, cea luminată.<br>
+<br>
+Iar El, prevédere adâncă,<br>
+<br>
+Senin se uită înainte,<br>
+<br>
+Şi vede lumea cea nătângă,<br>
+<br>
+Ce pe arginţi la chin îl vinde.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Alexei Mateevici
+* **Temă:** copilarie
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

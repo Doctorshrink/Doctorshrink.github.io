@@ -1,0 +1,142 @@
+---
+title: "Prima lecție"
+subtitle: "Alexandru Vlahuţă"
+author: "Doctor Shrink"
+date: "2026-11-29"
+categories: [poezie, spoken-word, mama]
+image: "../images/themes/mama.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/FHDYHtYrBNU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+În colţişorul ei, stăpână<br>
+<br>
+Pe-un vraf de jucării stricate,<br>
+<br>
+Din cărţi de joc, din hârtioare<br>
+<br>
+Ea-şi face parcuri şi palate;<br>
+<br>
+Vorbeşte, râde cu păpuşa…<br>
+<br>
+Ce fericite-s amândouă<br>
+<br>
+Că s-a putut, din vechi nimicuri,<br>
+<br>
+Zidi o-mpărăţie nouă!<br>
+<br>
+Păpuşa n-are nas, e cheală,<br>
+<br>
+Ş-un braţ din umăr îi lipseşte,<br>
+<br>
+Dar Mimi-o vede tot frumoasă:<br>
+<br>
+Căci ea e mamă, ş-o iubeşte.<br>
+<br>
+Stau şi mă uit, cu câtă grijă<br>
+<br>
+A rezemat-o de-o cutie,<br>
+<br>
+Şi-i duce bunătăţi la gură<br>
+<br>
+Cu linguriţa, ş-o îmbie:<br>
+<br>
+Aşa, papă frumos, fii gigea,<br>
+<br>
+Papă cu mama, să creşti mare…<br>
+<br>
+Apoi o şterge, o sărută<br>
+<br>
+Şi-i pregăteşte de culcare:<br>
+<br>
+Într-un pantof i-aşterne cârpe,<br>
+<br>
+Îi face loc ş-o cuibăreşte:<br>
+<br>
+Închide ochii şi fă nani.<br>
+<br>
+Păpuşii nu-i e somn… scânceşte…<br>
+<br>
+E răsfăţată, vrea să-i cânte,<br>
+<br>
+Şi basme de-ale ei să-i spună…<br>
+<br>
+O, e un chin pân s-o adoarmă.<br>
+<br>
+Noroc că-i Mimi mamă bună!<br>
+<br>
+Să nu te-ncerci s-o iai în braţe,<br>
+<br>
+Ori s-o săruţi, că nu se lasă;<br>
+<br>
+Ce-i ea, copil? Nu-şi vede capul<br>
+<br>
+De supărări, de griji, de casă…<br>
+<br>
+Mă umflă râsul… ce drăguţă-i<br>
+<br>
+În demnitatea ei de mamă!<br>
+<br>
+Şi cuget la o viclenie:<br>
+<br>
+Te fac eu să mă bagi în samă!…<br>
+<br>
+Pe-ascuns, din buzunarul hainei<br>
+<br>
+Mă fac că scot o păsărică,<br>
+<br>
+Şi-ncep să-nşir ce pene are,<br>
+<br>
+Cât de frumoasă e şi mică…<br>
+<br>
+Ce bine-mi pare că nu-i nime<br>
+<br>
+Să vadă ce am eu aici!…<br>
+<br>
+Dar cine-o fi? Aud prin casă<br>
+<br>
+Un tropot de picioare mici…<br>
+<br>
+Mă-ntorc. Cu ochii mari şi limpezi<br>
+<br>
+Mă farmecă, linguşitoarea!<br>
+<br>
+Ce cauţi, mamă de păpuşă,<br>
+<br>
+Fudula mea de-adineoarea?<br>
+<br>
+Se uită după păsărică,<br>
+<br>
+Şi i se pare c-o şi vede;<br>
+<br>
+Degeaba-i spun c-am amăgit-o,<br>
+<br>
+C-am vrut să râd de ea… nu crede.<br>
+<br>
+Cerşind, mânuţele-şi întinde<br>
+<br>
+Şi de genunchii mei s-agaţă…<br>
+<br>
+De-ai şti tu păsărica asta<br>
+<br>
+Ce adevăruri te învaţă!<br>
+<br>
+(Taci, că doarme păpuşa!<br>
+<br>
+MIMI)
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Alexandru Vlahuţă
+* **Temă:** mama
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

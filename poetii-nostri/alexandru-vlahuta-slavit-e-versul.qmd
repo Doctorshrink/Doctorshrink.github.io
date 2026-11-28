@@ -1,0 +1,110 @@
+---
+title: "Slăvit e versul"
+subtitle: "Alexandru Vlahuţă"
+author: "Doctor Shrink"
+date: "2026-11-29"
+categories: [poezie, spoken-word, cuvant]
+image: "../images/themes/cuvant.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/K-FaA3rElJY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+În vers e mântuirea când n-ai nimic de spus.<br>
+<br>
+Se deapănă pe rânduri, ca firul de pe fus,<br>
+<br>
+Din volbura de vorbe se deapănă uşor<br>
+<br>
+Un cântec ce sporeşte, mai larg, tot mai sonor,<br>
+<br>
+E opera vrăjită ce din nimic se-ncheagă,<br>
+<br>
+Şi nu-i nici o nevoie ca lumea s-o-nţeleagă.<br>
+<br>
+În vers e mântuirea când n-ai nimic de spus.<br>
+<br>
+Pe trepte de dactile vin vorbe mari de sus,<br>
+<br>
+Iar critica solemnă, ce-n gol vede-adâncime,<br>
+<br>
+Ca un copil adoarme în leagănul de rime.<br>
+<br>
+Slăvit e versul cântec, miraj, întraripare<br>
+<br>
+E-n Nemurire-o carte de liberă intrare.<br>
+<br>
+Tu ia doar la crestarea silabelor aminte,<br>
+<br>
+Să nu prea bată-n struna ştiutelor cuvinte,<br>
+<br>
+Ci-n răsuciri de fraze, cu vorbe de la tine,<br>
+<br>
+Fă sunetele goale să ni se pară pline,<br>
+<br>
+Cum, iscusit dispuse, oglinzile ne mint,<br>
+<br>
+Dintr-o-ncăpere-ngustă făcând un labirint.<br>
+<br>
+Nici şir, nici sens… Acestea ne-ar dezvăli secretul,<br>
+<br>
+Am şti ce spui, ce cugeţi. Şi, pentru noi, poetul<br>
+<br>
+Cu cât mai nenţeles e, cu-atât e mai profund.<br>
+<br>
+Ce mici devin chiar zeii când nu se mai ascund!<br>
+<br>
+Din patru-n patru versuri, şi plan, şi ritmu-ţi schimbă,<br>
+<br>
+Ca tot ce scrii să pară că-i scris în altă limbă.<br>
+<br>
+La titlu să iai seama: sonor, bombastic, vag,<br>
+<br>
+Şi cu ceva macabru, să ne-nfiori din prag.<br>
+<br>
+Căci titlul e alarma. Ca-n trâmbiţă să-l suni:<br>
+<br>
+O inimă în flăcări, La casa de nebuni,<br>
+<br>
+În criptă, Flori de sânge… Şi nu-i zor nicidecum<br>
+<br>
+Ca titlul cu povestea să aib-acelaşi drum.<br>
+<br>
+Amăgitor de gânduri, un motto mistic pune,<br>
+<br>
+Să-şi tremure lumina un far peste-o genune.<br>
+<br>
+Sub el psalmodic versul silabele să-şi joace,<br>
+<br>
+În fierbere de glasuri, ca apa la răstoace.<br>
+<br>
+Iar toată poezia cui sens ar vrea să-i cate<br>
+<br>
+Mai limpede să-i pară citită de-a-ndarate.<br>
+<br>
+De-o scrii să fie pleavă în spulberarea vremii,<br>
+<br>
+Au strigăt nou în plenul cinstitei Academii,<br>
+<br>
+Oricum ţi-ai prinde gândul, pe zor sau pe-ndelete,<br>
+<br>
+Şi-n orice danţ retoric, tu nu uita, poete,<br>
+<br>
+Că vorba-i ca şi omul în lume sau în artă<br>
+<br>
+Cu atât mai jucăuşă, cu cât e mai deşartă.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Alexandru Vlahuţă
+* **Temă:** cuvant
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

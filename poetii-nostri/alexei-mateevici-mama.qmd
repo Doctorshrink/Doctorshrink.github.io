@@ -1,0 +1,82 @@
+---
+title: "Mama"
+subtitle: "Alexei Mateevici"
+author: "Doctor Shrink"
+date: "2026-11-29"
+categories: [poezie, spoken-word, mama, tata]
+image: "../images/themes/mama.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/NU_7wen52MI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Te-am zămislit eu cu iubire,<br>
+<br>
+Cu drag în mine te-am purtat<br>
+<br>
+Şi de la Domnul fericire<br>
+<br>
+Eu cu plânsoare ţi-am rugat.<br>
+<br>
+Sub inima tremurătoare<br>
+<br>
+Păzit-am micul copilaş,<br>
+<br>
+Şi dragostea mea arzătoare<br>
+<br>
+Ţi-a fost de strajă şi sălaş.<br>
+<br>
+Şoptit-am rugăciuni smerite<br>
+<br>
+Şi cu plânsoare m-am rugat,<br>
+<br>
+Să-ţi fie zilele scutite<br>
+<br>
+De nenoroc şi de păcat.<br>
+<br>
+Şi-ai fost cu firea părintească,<br>
+<br>
+Cu duhul părintesc senin,<br>
+<br>
+Cu-nţelepciunea ta firească<br>
+<br>
+Copil cuminte şi blajin.<br>
+<br>
+Şi când în floarea tinereţii<br>
+<br>
+Venit-a vestea războirii,<br>
+<br>
+Tu jertfa sfântă a vieţii<br>
+<br>
+Ţi-ai dat-o cetelor oştirii.<br>
+<br>
+Şi-n bătălia cea aprinsă<br>
+<br>
+Sărit-ai plin de vitejie<br>
+<br>
+La moarte, ca la stea nestinsă,<br>
+<br>
+Ai năzuit cu bucurie.<br>
+<br>
+Acum la vatra ta străbună<br>
+<br>
+Încet eu numele-ţi şoptesc,<br>
+<br>
+Din lacrimi ţi-mpletesc cunună,<br>
+<br>
+Dar moartea ţi-o blagoslovesc.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Alexei Mateevici
+* **Temă:** mama, tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
