@@ -1,0 +1,51 @@
+---
+title: "Dintr-un sat"
+subtitle: "Ana Blandiana"
+author: "Doctor Shrink"
+date: "2026-11-30"
+categories: [poezie, spoken-word, tata]
+image: "../images/themes/tata.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wb6nNuqpWTQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Fiecare venim dintr-un sat -<br>
+Unii direct, alţii trecând prin părinţi,<br>
+Unii direct, purtători de eresuri şi basme,<br>
+Fericiţii putând să se-ntoarcă oricând.<br>
+<br>
+Alţii, trecând prin părinţi, rătăciţi<br>
+Pe crengile sângelui depărtate, subţiri,<br>
+În loc de păşuni, şi seminţe, şi cai cunoscând<br>
+Alcoolul cuvântului extras din acestea.<br>
+<br>
+Vreau drumul părinţilor mei să-l întorc,<br>
+Vreau satul cu sunetul lacrimei mele,<br>
+Poteca din holde ştiută din somn<br>
+Şi reintrarea vorbelor în lucruri.<br>
+<br>
+Să intru-n cimitirul cu crucile căzute<br>
+Şi cunoscându-mi paşii asemenea cu-ai lor,<br>
+Să se-ncâlcească-n rădăcini străbunii<br>
+Bolborosind cuvinte de patimă în somn.<br>
+<br>
+Dar n-are cine-mi spune de unde vin. Doar seara<br>
+Când trec pe bulevarde îmi simt apropiaţi<br>
+Portarii metafizici lângă intrări de blocuri<br>
+Precum la porţi, pe laviţi, într-un sat.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Ana Blandiana
+* **Temă:** tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

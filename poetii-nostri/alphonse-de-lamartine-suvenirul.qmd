@@ -1,0 +1,116 @@
+---
+title: "Suvenirul"
+subtitle: "Alphonse de Lamartine"
+author: "Doctor Shrink"
+date: "2026-11-30"
+categories: [poezie, spoken-word, suflet]
+image: "../images/themes/suflet.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/st-WfYfx3uY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Ziua se duce ş-altele vin,<br>
+Şi fără urmă se strecor toate;<br>
+Dar să te stingă nimic nu poate<br>
+Dintr-al meu suflet de tine plin.<br>
+<br>
+Anii mei repezi, viaţa-mi trăită<br>
+Le văz grămadă în urmă-mi stând,<br>
+Precum stejaru-şi vede căzând<br>
+În preajma-şi frunza cea veştezită.<br>
+<br>
+Fruntea-mi de vreme toat-a albit,<br>
+Sângele-mi rece abia prin vine<br>
+Curge, ca unda ce-n loc o ţine<br>
+Sufletul iernii cel amorţit.<br>
+<br>
+Dar chipu-ţi tânăr, tot într-o stare,<br>
+În veci tot tânăr îl voi privi,<br>
+În veci în sânu-mi n-o-mbătrâni:<br>
+El, ca un suflet, vârstă nu are.<br>
+<br>
+Nu, tu din ochii-mi nu ai lipsit;<br>
+Şi când privirea-mi cea neclintită<br>
+De tine-aicea fu părăsită,<br>
+Dodată-n ceruri eu te-am zărit.<br>
+<br>
+Acolo-ntocmai ş-acum frumoasă<br>
+Te văz ca-n ziua ce mă lăsaşi<br>
+Şi la cerescu-ţi locaş zburaşi<br>
+Cu aurora cea răcoroasă.<br>
+<br>
+Dar, frumuseţea-ţi, chipu-ngeresc<br>
+Şi-n ceruri încă tot te urmară:<br>
+Din viaţă ochii-ţi ce încetară<br>
+De nemurire raze lucesc!<br>
+<br>
+Zefirul dulce cu-a sa suflare<br>
+Încă îţi suflă păru-undoios,<br>
+Ce-n trăsuri negre de ebanos<br>
+Recade-n sânu-ţi fără-ncetare.<br>
+<br>
+Umbra acestui văl mincinos<br>
+Şi mai mult chipul ţi-l îndulceşte,<br>
+Ca dimineaţa ce se iveşte<br>
+Din vălul nopţii întunecos.<br>
+<br>
+Cerescul soare vine, sfinţeşte<br>
+Cu ale noastre zile ce zbor;<br>
+Şi-ntr-al meu suflet al meu amor<br>
+Nu are noapte, în veci luceşte.<br>
+<br>
+Minut nu este, nu fac un pas<br>
+Şi-mi eşti aievea înfăţişată:<br>
+De mă uit, unda chipu-ţi mi-arată;<br>
+D-auz, zefirul poartă-al tău glas.<br>
+<br>
+Pe când pământul doarme, visează,<br>
+D-auz prin frunze vântul şoptind,<br>
+Parcă din buze-ţi auz ieşind<br>
+Sfintele-ţi vorbe ce mă-nviază.<br>
+<br>
+De-mi ardic ochii şi-n sus privesc<br>
+Aceste stele învăpăiate,<br>
+P-a nopţii pânză împrăştiate,<br>
+În toată steaua eu te zăresc.<br>
+<br>
+Dacă zefirul, cu-a sa mişcare,<br>
+Din flori mă-mbată cu-al lor miros,<br>
+Atuncea pieptu-mi neputincios<br>
+Răsuflă însăşi a ta suflare.<br>
+<br>
+Când trist, în taină, la altar merg<br>
+Să rog Fiinţa mângâietoare,<br>
+Atuncea lacrimile-arzătoare<br>
+Mâinile tale simt că le şterg!<br>
+<br>
+Când dorm, tu-n umbră eşti cu-ngrijire<br>
+Ş-asupră-mi aripile-ţi alin;<br>
+Visele toate din tine-mi vin,<br>
+Încât viaţa simt în dormire.<br>
+<br>
+Ah! fie-n somnu-mi ca mâna ta<br>
+Să-mi taie firul zilelor mele!<br>
+Ş-atunci din visuri dulci, amari, grele,<br>
+Doamne!... în sânu-ţi m-aş deştepta!<br>
+<br>
+Ca două raze strălucitoare<br>
+Şi ca suspinuri ce se unesc,<br>
+A noastre suflete unu-mplinesc.<br>
+Şi eu... sunt încă cu răsuflare!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Alphonse de Lamartine
+* **Temă:** suflet
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

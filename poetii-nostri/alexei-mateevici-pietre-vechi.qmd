@@ -1,0 +1,130 @@
+---
+title: "Pietre vechi"
+subtitle: "Alexei Mateevici"
+author: "Doctor Shrink"
+date: "2026-11-30"
+categories: [poezie, spoken-word, tata]
+image: "../images/themes/tata.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6dl9NafJyP8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Bunelului<br>
+<br>
+I<br>
+<br>
+În Bugeac, la Căuşeni,<br>
+<br>
+Dorm strămoşii moldoveni,<br>
+<br>
+Numai pietre de mormânt<br>
+<br>
+Mai păstrează-al lor cuvânt.<br>
+<br>
+Şi cum iei înspre Zaim<br>
+<br>
+Vezi în deal un ţintirim,<br>
+<br>
+Ţintirimul jidovesc --<br>
+<br>
+Doi copaci îl străjuiesc.<br>
+<br>
+Mai încolo — un pârău<br>
+<br>
+Prin pietriş coboară greu.<br>
+<br>
+Săpături destul de-adânci<br>
+<br>
+Par a se vedea prin stânci.<br>
+<br>
+Cine ştie ce-adăpost?<br>
+<br>
+Chişinăul cic-a fost...<br>
+<br>
+Botna seacă dă în şes<br>
+<br>
+Şi se pierde-n stuhul des,<br>
+<br>
+Şi nu-i spune nimănui<br>
+<br>
+Ce-a mai fost pe-aici şi nu-i.<br>
+<br>
+Ştim ceva de la strămoşi,<br>
+<br>
+Despre hoţii sângeroşi,<br>
+<br>
+Despre turci, despre tătari,<br>
+<br>
+Despre hanii lor cei mari.<br>
+<br>
+Ştim că Botna a fost altă,<br>
+<br>
+Căuşani — o curte-naltă,<br>
+<br>
+Şi domnea aici un han,<br>
+<br>
+Stăpânind pe moldovean.<br>
+<br>
+Uneori mai dă să-nşire<br>
+<br>
+Câte-un baci la povestire...<br>
+<br>
+Spune vrute şi nevrute<br>
+<br>
+Despre pietrele tăcute.<br>
+<br>
+Ştim ceva, da-i greu de tot<br>
+<br>
+Să te-alegi de-ici c-un rod;<br>
+<br>
+Numai piatra de mormânt<br>
+<br>
+Vrednică-i de crezământ...<br>
+<br>
+II<br>
+<br>
+Căuşenii-s loc bătrân,<br>
+<br>
+Târg tătar, lăcaş creştin,<br>
+<br>
+Cine ştie ce oşteni<br>
+<br>
+Au mai fost la Căuşeni.<br>
+<br>
+Marmori frânte se găsesc<br>
+<br>
+Şi cu scris latin, grecesc.<br>
+<br>
+Mai desfunzi pe-aicea muchii<br>
+<br>
+Scrise şi cu alte buchii...<br>
+<br>
+Cât priveşti, tot pietre vechi<br>
+<br>
+Stau de strajă, la priveghi...<br>
+<br>
+Pietre mute, grăitoare<br>
+<br>
+Şi în umbră şi la soare...<br>
+<br>
+Drumuri şi cişmeli turceşti<br>
+<br>
+Printre vii mai întâlneşti.<br>
+<br>
+1917 (Mărăşeşti)
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Alexei Mateevici
+* **Temă:** tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

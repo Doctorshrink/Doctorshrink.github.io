@@ -1,0 +1,39 @@
+---
+title: "Călătorie"
+subtitle: "Ana Blandiana"
+author: "Doctor Shrink"
+date: "2026-11-30"
+categories: [poezie, spoken-word, drum]
+image: "../images/themes/drum.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jTgnGVt1puk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Umblu prin mine<br>
+Ca printr-un oraş străin<br>
+În care nu cunosc pe nimeni.<br>
+Seara mi-e teamă pe străzi<br>
+Şi-n după-amieze ploioase<br>
+Mi-e frig şi urât.<br>
+Nici o dorinţă de-a călători,<br>
+Când şi numai trecerea drumului<br>
+E aventură,<br>
+Nici o amintire din alte vieţi<br>
+Întrebării<br>
+&quot;De ce-am fost adusă aici?&quot;...
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Ana Blandiana
+* **Temă:** drum
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

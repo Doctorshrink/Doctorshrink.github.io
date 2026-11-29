@@ -1,0 +1,186 @@
+---
+title: "Visul cailor morți"
+subtitle: "Amalia Iglesias Serna"
+author: "Doctor Shrink"
+date: "2026-11-30"
+categories: [poezie, spoken-word, moarte]
+image: "../images/themes/moarte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/oQw_0YNKszw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Silviei Plath*<br>
+<br>
+Noaptea pinteni ascunde, păstrează secrete<br>
+<br>
+pentru cel singur, aventurat spre poteci nedormite;<br>
+<br>
+când somnul se-așterne plutind<br>
+<br>
+și-o veche beție se-ntoarce pleoape să-nchidă<br>
+<br>
+- cai ce se frâng în fiece noapte<br>
+<br>
+și apoi re&#x27;nvie pentr-un final suicid.<br>
+<br>
+O boltă înaltă, deschisă<br>
+<br>
+pe-o cicatrice lăsată de trupuri lovite, distante<br>
+<br>
+și de galopul penultimei prerii de suflet,<br>
+<br>
+aidoma acelui sunet de porți batante,-n fața toamnei.<br>
+<br>
+Să-i întrebați unde pășesc cu ochii lor  încă fierbinți,<br>
+<br>
+priviri halucinante de adio,<br>
+<br>
+dacă există vreun loc<br>
+<br>
+pe unde își cerșesc neauzitul geamăt.<br>
+<br>
+Prin crăpătura cerului<br>
+<br>
+- încuietoarea lumii, unde se furișează moartea<br>
+<br>
+pândind în prag la dulcea picoteală -<br>
+<br>
+galopul cailor plecați să cadă<br>
+<br>
+și să se piardă-n genuni de canion,<br>
+<br>
+își târâie umila neputință,<br>
+<br>
+imponderabilele-mi coapse încleștate.<br>
+<br>
+Prin suflet, amintiri vâscoase devin ambre,<br>
+<br>
+rășina ce emană coșmaruri din trecut,<br>
+<br>
+solide ca sângele Nazariteanului cel răstignit,<br>
+<br>
+pe unde ochii de copil mi-i  țintuiam nainte de culcare;<br>
+<br>
+ferigi gigantice lovindu-mi fața,<br>
+<br>
+în timp ce mâini tremurătoare loc îmi făceau prin nori,<br>
+<br>
+ca să descopăr lumea<br>
+<br>
+ce-ntotdeauna se afla de-obscura parte-a ceții.<br>
+<br>
+Din spate va veni profundul cu-al său magnet dezlănțuit,<br>
+<br>
+îi simt ca-ntr-un galop puternica sa voce:<br>
+<br>
+cuvântul bântuit, cuvintele răsunătoare<br>
+<br>
+și galoparea constantă pe cristale,<br>
+<br>
+constanta-i galopare ...<br>
+<br>
+Iar în curând zenitul, goliciunea.<br>
+<br>
+Pe-orbita cailor inerți,<br>
+<br>
+o toropeală fără remușcări mă duce către zori.<br>
+<br>
+Notă*<br>
+<br>
+Sylvia Plath (n. 27 octombrie 1932, Boston, Massachusetts – d. 11 februarie 1963, Londra) a fost o poetă nord-americancă.<br>
+<br>
+El sueño de los caballos muertos<br>
+<br>
+de Amalia Iglesias Serna<br>
+<br>
+A Sylvia Plath<br>
+<br>
+La noche esconde espuelas, atesora secretos<br>
+<br>
+para el viajero que se aventura a solas hacia rutas insomnes;<br>
+<br>
+cuando el sueño se acuesta a la deriva<br>
+<br>
+y una embriaguez antigua vuelve a cercar los ojos<br>
+<br>
+-caballos que se despeñan cada noche<br>
+<br>
+y luego recobran vida para volver a suicidarse.<br>
+<br>
+Alta bóveda abierta<br>
+<br>
+sobre la cicatriz que deja el golpear de los cuerpos remotos<br>
+<br>
+y el galopar penúltimo pradera adentro,<br>
+<br>
+semejante al ruido aquel de las puertas abatidas contra el otoño.<br>
+<br>
+Y preguntar a dónde van cada día sus ojos aún calientes,<br>
+<br>
+el alucinado mirar de los adioses<br>
+<br>
+si desde algún lugar<br>
+<br>
+suplicando su gemido inaudible.<br>
+<br>
+Por la grieta del aire<br>
+<br>
+-cerradura del mundo donde la muerte acecha<br>
+<br>
+apostada en el umbral del sueño útil-<br>
+<br>
+el galopar de los caballos que van a despeñarse<br>
+<br>
+y caen desfiladero abajo,<br>
+<br>
+arrastran la impotencia,<br>
+<br>
+la ingravidez de mis muslos apretados.<br>
+<br>
+Por el alma se adensan los recuerdos en ámbar,<br>
+<br>
+la resina que desprenden pesadillas de entonces,<br>
+<br>
+sólidas como la sangre del cristo crucificado<br>
+<br>
+donde se clavaban mis ojos de niña al salir de la siesta;<br>
+<br>
+gigantescos helechos golpeándome el rostro<br>
+<br>
+mientras mis manos temblorosas apartaban las nubes<br>
+<br>
+para encontrar el mundo<br>
+<br>
+que nunca estaba al otro lado de la niebla.<br>
+<br>
+Detrás vendrá el abismo con su imán desatado,<br>
+<br>
+presiento en el galope su voz más poderosa:<br>
+<br>
+la palabra embrujada, las palabras rotundas<br>
+<br>
+y el galopar constante en los cristales,<br>
+<br>
+su galopar constante…<br>
+<br>
+Luego el vacío, el cenit.<br>
+<br>
+Por la órbita de los caballos muertos<br>
+<br>
+un sopor sin escrúpulos me conduce hasta el alba.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Amalia Iglesias Serna
+* **Temă:** moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
