@@ -1,0 +1,66 @@
+---
+title: "În dimineața de după moarte"
+subtitle: "Ana Blandiana"
+author: "Doctor Shrink"
+date: "2026-12-01"
+categories: [poezie, spoken-word, moarte]
+image: "../images/themes/moarte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/9zLWeIjRxmg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+În dimineața de după moarte<br>
+<br>
+Va fi răcoare ca în zorii cețoși de septembrie,<br>
+<br>
+Când din arșița lubrică-a verii<br>
+<br>
+Mă dezmeticesc în aerul alb,<br>
+<br>
+Străină de arborii încâlciți în lumina lânoasă.<br>
+<br>
+Voi fi trezită, ca în septembrie, devreme<br>
+<br>
+Și, ca în septembrie,<br>
+<br>
+Destul de singură ca să aud<br>
+<br>
+Văzduhul cum picură înspre amiază<br>
+<br>
+Pe obrazul gutuilor ud.<br>
+<br>
+Și-mi va fi somn<br>
+<br>
+Și-o să mă rog să mai adorm<br>
+<br>
+Încă puțin,<br>
+<br>
+Stând nemișcată,<br>
+<br>
+Cu ochii închiși și fața în pernă,<br>
+<br>
+În timp ce liniștea asurzitoare<br>
+<br>
+Mă va trezi tot mai plin<br>
+<br>
+Ca să încep,<br>
+<br>
+Ca pe-o dimineață de toamnă,<br>
+<br>
+Ziua eternă.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Ana Blandiana
+* **Temă:** moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

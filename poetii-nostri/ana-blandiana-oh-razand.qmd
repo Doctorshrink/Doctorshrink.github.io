@@ -1,0 +1,50 @@
+---
+title: "Oh, râzând"
+subtitle: "Ana Blandiana"
+author: "Doctor Shrink"
+date: "2026-12-01"
+categories: [poezie, spoken-word, lacrimi, lumina]
+image: "../images/themes/lacrimi.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/MjPuLHJ0bxg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Oh, râzând și plângând și plângând și plângând<br>
+<br>
+Ne ivim, ne-ntâlnim ne-nmulțim ne-amintim<br>
+<br>
+Până unde fixat și fixat până când<br>
+<br>
+Liber e sfântul marele mim.<br>
+<br>
+Pân’ la ultimul pas de la țipătul prim<br>
+<br>
+Totu-i prestabilit și în cer și-n pământ<br>
+<br>
+Dar nimeni nu poate ști când izbucnim<br>
+<br>
+Brusc râzând șî plângând și plângând și plângând.<br>
+<br>
+Ce supunere geamănă cu același abim<br>
+<br>
+Și pisicile-ascultă au și câinii cuvânt<br>
+<br>
+Ne salvăm ne cunoaștem ne-nălțăm ne numim<br>
+<br>
+Doar râzând și plângând și plângând.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Ana Blandiana
+* **Temă:** lacrimi, lumina
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

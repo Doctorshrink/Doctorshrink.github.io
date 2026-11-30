@@ -1,0 +1,70 @@
+---
+title: "Rugăciune"
+subtitle: "Ana Blandiana"
+author: "Doctor Shrink"
+date: "2026-12-01"
+categories: [poezie, spoken-word, dumnezeu]
+image: "../images/themes/dumnezeu.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0q31JBIjNTE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Dumnezeu al libelulelor, al fluturilor de noapte,<br>
+<br>
+Al ciocârliilor şi al bufniţelor,<br>
+<br>
+Dumnezeu al râmelor, al scorpionilor<br>
+<br>
+Şi al gândacilor de bucătărie,<br>
+<br>
+Dumnezeu care i-ai învăţat pe fiecare altceva<br>
+<br>
+Şi ştii dinainte tot ce i se va întâmpla fiecăruia,<br>
+<br>
+Aş da orice să înţeleg ce-ai simţit<br>
+<br>
+Când ai stabilitit proporţiile<br>
+<br>
+Otrăvurilor, culorilor, parfumurilor,<br>
+<br>
+Când ai aşezat într-un cioc cântecul<br>
+<br>
+Şi în altul croncănitul,<br>
+<br>
+Şi-ntr-un suflet crima şi în altul extazul,<br>
+<br>
+Aş da orice, mai ales, să ştiu dacă ai avut remuşcări<br>
+<br>
+Că pe unii i-ai făcut victime şi pe alţii călăi,<br>
+<br>
+Egal de vinovat faţă de toţi<br>
+<br>
+Pentru că pe toţi i-ai pus<br>
+<br>
+În faţa faptului împlinit.<br>
+<br>
+Dumnezeu al vinovăţiei de a fi hotarât singur<br>
+<br>
+Raportul între bine şi rău,<br>
+<br>
+Balanţa menţinută cu greu în echilibru<br>
+<br>
+De trupul însângerat<br>
+<br>
+Al fiului tău care nu-ţi seamănă.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Ana Blandiana
+* **Temă:** dumnezeu
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

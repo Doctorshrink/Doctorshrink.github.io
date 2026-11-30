@@ -1,0 +1,58 @@
+---
+title: "Planetă fierbinte"
+subtitle: "Ana Blandiana"
+author: "Doctor Shrink"
+date: "2026-12-01"
+categories: [poezie, spoken-word, caldura]
+image: "../images/themes/caldura.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/snm44GP4ass" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Planetă fierbinte explorată de-un greier,<br>
+<br>
+Febră cântătoare ascuţit,<br>
+<br>
+Trupul meu vrăjit de sine însuşi<br>
+<br>
+Se ascultă fericit.<br>
+<br>
+Prizonier cu lanţuri moi şi foşnitoare<br>
+<br>
+Şi purtând cătuşe încă vii de fân,<br>
+<br>
+Dulce-nvins de ierburi şi pe jumătate<br>
+<br>
+Îngropat în cântul marelui stăpân –<br>
+<br>
+Cel supus şi aspru, fermentând miresme,<br>
+<br>
+Inventând alcooluri, viermi şi buruieni,<br>
+<br>
+Gata să primească trupul meu subţire<br>
+<br>
+Ca pe un ştiut de mult refren.<br>
+<br>
+Câtă frumuseţe sfântă risipită<br>
+<br>
+Ca s-ascundă lumii durerosul creier<br>
+<br>
+Reîntors în ţărnă mândru de-a fi fost<br>
+<br>
+Hăituit de-un greier...
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Ana Blandiana
+* **Temă:** caldura
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

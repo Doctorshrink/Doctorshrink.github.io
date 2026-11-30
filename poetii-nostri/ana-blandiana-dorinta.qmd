@@ -1,0 +1,54 @@
+---
+title: "Dorința"
+subtitle: "Ana Blandiana"
+author: "Doctor Shrink"
+date: "2026-12-01"
+categories: [poezie, spoken-word, dor]
+image: "../images/themes/dor.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/dHy9w9d3PQk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+... Să fie o dimineață copilăroasă și moale<br>
+<br>
+Prin care, trecând, lumina să scoată<br>
+<br>
+Foșnet de frunză uscată;<br>
+<br>
+Să miroase-n odaie<br>
+<br>
+A creioane ascuțite prelung<br>
+<br>
+Și-a hârtie neîncepută;<br>
+<br>
+Din gânduri, din dragoste<br>
+<br>
+Sau numai din somn trezindu-mă<br>
+<br>
+Bucuroasă, buimacă,<br>
+<br>
+Să trag pe mine o haină,<br>
+<br>
+Să ies năucită în stradă<br>
+<br>
+Cu picioarele goale-n pantofi<br>
+<br>
+Și să întreb fericită:<br>
+<br>
+Știți cumva în ce an suntem?
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Ana Blandiana
+* **Temă:** dor
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

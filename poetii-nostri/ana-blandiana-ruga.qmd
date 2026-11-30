@@ -1,0 +1,46 @@
+---
+title: "Rugă"
+subtitle: "Ana Blandiana"
+author: "Doctor Shrink"
+date: "2026-12-01"
+categories: [poezie, spoken-word, lacrimi]
+image: "../images/themes/lacrimi.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/-Az3r8FR5qI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Ajută-mă să plâng şi să mă rog,<br>
+Să îmi privesc destinul inorog<br>
+Cu steaua-n frunte răsucită corn<br>
+Spre care-n vis mulţimile se-ntorn;<br>
+<br>
+Ajută-mă să plâng şi să îndur<br>
+Dispreţul laudei ce creşte-n jur<br>
+În ochii lacomi, fără de noroc;<br>
+Ajută-mă să plâng şi să mă rog,<br>
+<br>
+Ajută-mă să blestem şi să plâng<br>
+Lumea supusă ochiului meu stâng,<br>
+Ajută-mă să plâng şi să accept<br>
+Lumea ascunsă ochiului meu drept;<br>
+<br>
+Ajută-mă să plâng şi să suport<br>
+Catapeteasma ochiului tău mort<br>
+Şi nemaidesluşitul paradis<br>
+Strivit în ochiul tău închis.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Ana Blandiana
+* **Temă:** lacrimi
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
