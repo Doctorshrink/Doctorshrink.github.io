@@ -1,0 +1,106 @@
+---
+title: "Simpatie la Viena"
+subtitle: "Andrei Mureşanu"
+author: "Doctor Shrink"
+date: "2026-12-02"
+categories: [poezie, spoken-word, mama]
+image: "../images/themes/mama.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/LaPiEdB1jiY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Spune-mi, mamă, ce să fie,<br>
+<br>
+Ce mă trage-aşa cumplit,<br>
+<br>
+Cât abea aştept să vie,<br>
+<br>
+Ceasul care e menit,<br>
+<br>
+Ca să-mi treacă pe-nainte<br>
+<br>
+În pas bine regulat<br>
+<br>
+Cavalerul cel cuminte<br>
+<br>
+De ostaşi încunjurat.<br>
+<br>
+Ah, mamă, sunt vulnerată<br>
+<br>
+D-o săgeată care-n veac<br>
+<br>
+Va sta-n inimă vibrată,<br>
+<br>
+Şi s-o vindec nu am leac.<br>
+<br>
+Mă usc, mamă, pe picioare,<br>
+<br>
+De mă culc, de stau sau şed,<br>
+<br>
+Nicăiri n-aflu răcoare<br>
+<br>
+Ceas bun, sau minut nu văd.<br>
+<br>
+Ce te prinde dar mirare,<br>
+<br>
+Măiculiţă, când mă vezi,<br>
+<br>
+Că mă scol de la mâncare<br>
+<br>
+Numai ca să mă aşez<br>
+<br>
+Vizavi cu-a lui şedere<br>
+<br>
+Ochii mei în ochii lui,<br>
+<br>
+Să-l descriu după plăcere,<br>
+<br>
+Când altă scăpare nu-i.<br>
+<br>
+De mă duc la promenadă,<br>
+<br>
+Ochii-mi zboară-n sus şi-n jos,<br>
+<br>
+La surori fac semn să şadă,<br>
+<br>
+Şi-ntorcându-mă dau dos,<br>
+<br>
+Fac pasuri înduplecate<br>
+<br>
+Cu scop ca să-l întâlnesc,<br>
+<br>
+De-aş merge chiar şi-n cetate<br>
+<br>
+P-acela care-l doresc.<br>
+<br>
+Bate ora, una, două,<br>
+<br>
+Bate, c-încă n-a sosit;<br>
+<br>
+Bate două peste nouă<br>
+<br>
+Aud marşul, a venit!<br>
+<br>
+Să gătim în ceea casă,<br>
+<br>
+Azi e marţi, azi vine el<br>
+<br>
+Pune-ţi lucrul tău pe masă,<br>
+<br>
+Azi vine cel tinerel.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Andrei Mureşanu
+* **Temă:** mama
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

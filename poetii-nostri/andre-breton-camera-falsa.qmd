@@ -1,0 +1,60 @@
+---
+title: "Cameră falsă"
+subtitle: "André Breton"
+author: "Doctor Shrink"
+date: "2026-12-02"
+categories: [poezie, spoken-word, copilarie]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/SLQwmOcS2oA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+lui Benjamin Péret<br>
+<br>
+Al vazei din cristal de Boemia<br>
+Al vazei din cris*<br>
+Al vazei din cris<br>
+Al vazei din<br>
+Din cristal<br>
+Al vazei din cristal de Boemia<br>
+Boemia<br>
+Boemia<br>
+Boemia<br>
+Mia mia da Boemia<br>
+Al vazei din cristal de Bo Bo<br>
+Al vazei din cristal de Boemia<br>
+Cu bule ce precum un copil le sufli<br>
+Le sufli<br>
+Le sufli<br>
+Fli<br>
+Fli<br>
+Le sufli<br>
+Precum un copil le sufli<br>
+Al vazei din cristal de Boemia<br>
+Cu bule ce precum un copil le sufli<br>
+Le sufli<br>
+Le sufli<br>
+da ca un copil le sufli<br>
+Iată iată tot poemul<br>
+Amurg** efe<br>
+Amurg efe<br>
+Amurg efemer al reflexiilor<br>
+Amurg efe<br>
+Amurg efe<br>
+Amurg efemer al reflexiilor
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** André Breton
+* **Temă:** copilarie
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

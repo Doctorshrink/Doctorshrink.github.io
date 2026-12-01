@@ -1,0 +1,41 @@
+---
+title: "Viermi călători"
+subtitle: "Ana Blandiana"
+author: "Doctor Shrink"
+date: "2026-12-02"
+categories: [poezie, spoken-word, drum]
+image: "../images/themes/drum.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GdkOy-13PPw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Viermi călători, înaripaţi, pe roate,<br>
+Viermi cărora li s-a repartizat<br>
+Un cimitir mai nou<br>
+Şi mai modern;<br>
+Valuri de viermi,<br>
+Cadavre vechi mutate<br>
+În mai ambigua eternitate<br>
+A unui secularizat infern:<br>
+Valuri de viermi<br>
+Migrând în cripte noi,<br>
+Viermi călători<br>
+Spre ziua de apoi,<br>
+În timp ce-n viitorul lac, mai fermi,<br>
+Peştii vor învăţa să fie viermi.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Ana Blandiana
+* **Temă:** drum
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

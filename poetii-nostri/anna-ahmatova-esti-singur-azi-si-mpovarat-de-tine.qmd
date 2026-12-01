@@ -1,0 +1,51 @@
+---
+title: "Eşti singur azi şi-mpovărat de tine"
+subtitle: "Anna Ahmatova"
+author: "Doctor Shrink"
+date: "2026-12-02"
+categories: [poezie, spoken-word, singuratate]
+image: "../images/themes/singuratate.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3TYWVV9Pcus" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Eşti singur azi şi-mpovărat de tine,<br>
+De slavă şi de visuri despărţit,<br>
+Dar ai rămas iubitul pentru mine,<br>
+Cu cât mai trist, cu-atât mai îndrăgit.<br>
+<br>
+Bei vin mereu, ţi-s nopţile murdare,<br>
+Mai ştii dacă trăieşti cu-adevărat?<br>
+Şi ochii-ţi verzi cu zvârcoliri de mare<br>
+Mărturisesc că pacea n-ai aflat.<br>
+<br>
+Invocă moartea inima-ţi, nebuna,<br>
+Afurisind al soartei pas greoi,<br>
+Şi vântul de apus mi-aduce-ntruna<br>
+Din partea ta mustrări şi rugi, puhoi.<br>
+<br>
+Spre tine iar cum pot să viu fierbinte?<br>
+Sub cerul pal, aici, în ţara mea,<br>
+Ştiu doar să cânt şi să-mi aduc aminte,<br>
+Tu nici măcar atât n-ai cuteza!<br>
+<br>
+Tristeţi sporind, trec zile fără veste...<br>
+Ce rugăciuni de dragul tău să fac?<br>
+Iubirea mea atât de mare este,<br>
+Că n-ai putut nici tu să-i vii de hac.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Anna Ahmatova
+* **Temă:** singuratate
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,52 @@
+---
+title: "Asemenea unei pietre-ntr-o fântână"
+subtitle: "Anna Ahmatova"
+author: "Doctor Shrink"
+date: "2026-12-02"
+categories: [poezie, spoken-word, apa]
+image: "../images/themes/apa.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/OKG7iyR3y3s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Asemenea unei pietre-ntr-o fântână,<br>
+<br>
+O amintire zace-adânc în mine.<br>
+<br>
+E-aici de mult și mult o să rămână,<br>
+<br>
+Nu-mi pare rău și nici nu-mi pare bine.<br>
+<br>
+Și cred c-acel ce-n ochi fără de veste<br>
+<br>
+Mi s-ar uita, o va vedea de-ndată<br>
+<br>
+Și, ascultând amara ei poveste,<br>
+<br>
+S-o uite niciodată n-o să poată.<br>
+<br>
+Și dacă-i drept că zeii preschimbară<br>
+<br>
+Făpturile în lucruri, cu-o privire,<br>
+<br>
+Ca dulcile tristeți să nu mai moară,<br>
+<br>
+Tu prefăcut ai fost în amintire.<br>
+<br>
+Slepnevo 1916
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Anna Ahmatova
+* **Temă:** apa
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

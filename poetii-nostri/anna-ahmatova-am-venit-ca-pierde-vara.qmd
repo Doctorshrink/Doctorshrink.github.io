@@ -1,0 +1,58 @@
+---
+title: "Am venit ca pierde-vară"
+subtitle: "Anna Ahmatova"
+author: "Doctor Shrink"
+date: "2026-12-02"
+categories: [poezie, spoken-word, caldura]
+image: "../images/themes/caldura.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GJA5b2FcaFA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Am venit ca pierde-vară,<br>
+<br>
+Pot să plâng pe-oricare prici,<br>
+<br>
+Moțăie pe deal o moară,<br>
+<br>
+Anii amuțesc aici.<br>
+<br>
+O albină poposește<br>
+<br>
+Pe torțelul ofilit.<br>
+<br>
+Chem rusalca din poveste,<br>
+<br>
+Dar rusalca a murit.<br>
+<br>
+Cu un strat de fină tină,<br>
+<br>
+Iazul s-a-nvelit ușor,<br>
+<br>
+Luce luna de rugină<br>
+<br>
+Peste-un plop tremurător.<br>
+<br>
+Nou, azi totul mi se pare,<br>
+<br>
+Plopii jilavi alții sunt.<br>
+<br>
+Tac și-s gata, la chemare,<br>
+<br>
+Să mă fac din nou pământ.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Anna Ahmatova
+* **Temă:** caldura
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
