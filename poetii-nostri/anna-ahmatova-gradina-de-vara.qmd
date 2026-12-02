@@ -1,0 +1,58 @@
+---
+title: "Grădina de vară"
+subtitle: "Anna Ahmatova"
+author: "Doctor Shrink"
+date: "2026-12-03"
+categories: [poezie, spoken-word, caldura]
+image: "../images/themes/caldura.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Fym7tun-xr8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Mi-e dor de grădina cu mulți trandafiri,<br>
+<br>
+Unică pe lume, ca și-n amintiri,<br>
+<br>
+În care, statuile Nevei, pe rând,<br>
+<br>
+Râzând mă văzură, pierită, râzând…<br>
+<br>
+În liniștea-i dulce-ancorată din larg<br>
+<br>
+Îmi pare c-aud scârțâit de catarg,<br>
+<br>
+Și lebăda trece, prin veacuri, la fel,<br>
+<br>
+Uimită de soțu-i, trufașă de el,<br>
+<br>
+Și pași, mii și sute, dorm duși sub castani –<br>
+<br>
+Dușmani și prieteni, prieteni, dușmani…<br>
+<br>
+Iar umbrele pleacă-n convoi nesfârșit,<br>
+<br>
+Iscate de vasul străvechi de granit.<br>
+<br>
+Acolo, doar nopțile-mi albe șoptesc<br>
+<br>
+De-ascunsa iubire de-un alb nefiresc,<br>
+<br>
+Și arde grădina pe ruguri de stea,<br>
+<br>
+Izvorul luminii păstrându-l în ea.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Anna Ahmatova
+* **Temă:** caldura
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

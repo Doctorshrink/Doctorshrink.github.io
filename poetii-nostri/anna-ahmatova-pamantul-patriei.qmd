@@ -1,0 +1,54 @@
+---
+title: "Pământul patriei"
+subtitle: "Anna Ahmatova"
+author: "Doctor Shrink"
+date: "2026-12-03"
+categories: [poezie, spoken-word, tara]
+image: "../images/themes/tara.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QCvjlrYMsC0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+În tainice-amulete, noi nu-l purtăm la gât,<br>
+<br>
+Nu-i scriem nici versuri smulse din carne, pare-mi-se,<br>
+<br>
+Nebântuind – fantomă – prin somnu-ne-amărât,<br>
+<br>
+El nu ne pare raiul cu desfătări promise.<br>
+<br>
+În suflet niciodată cu el nu facem târg,<br>
+<br>
+Nici de vânzare nu e, și nici de cumpărare,<br>
+<br>
+Pe el zăcând, tăcând, iubind, trudind cu sârg,<br>
+<br>
+Îl pomenim adesea, doar la prilejuri rare.<br>
+<br>
+Da, pentru noi e, poate, un scrâșnet între dinți,<br>
+<br>
+E, poate, numai clisa lipindu-se de ghete,<br>
+<br>
+Și frământăm într-una, zdrobind pe îndelete<br>
+<br>
+Grăuntele de praf cu ghimpii puri, fierbinți.<br>
+<br>
+Dar mi-e lăcașu-n el, suntem cu el totuna,<br>
+<br>
+De-aceea-l și numim al nostru, totdeauna.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Anna Ahmatova
+* **Temă:** tara
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,52 @@
+---
+title: "Mi-am ieşit din minţi, copil ciudat."
+subtitle: "Anna Ahmatova"
+author: "Doctor Shrink"
+date: "2026-12-03"
+categories: [poezie, spoken-word, copilarie]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8sklyxQ7oLk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Mi-am ieşit din minţi, copil ciudat.<br>
+<br>
+Miercuri, pe la trei!<br>
+<br>
+Într-un straniu caz mi-am înţepat<br>
+<br>
+Degetul sub tei.<br>
+<br>
+Iarba-ngenuncheasem fără milă<br>
+<br>
+Şi părea că a murit de tot,<br>
+<br>
+Dar ea înverzind, o verde filă,<br>
+<br>
+Nu avea asemănări de mort.<br>
+<br>
+Straniu, după tine plîng eu, oare?<br>
+<br>
+Chipul tău îmi va surîde iar?<br>
+<br>
+Uită-te!Pe degetul ştrengar<br>
+<br>
+Ce frumos inelul arde-n soare.<br>
+<br>
+Versuri tălmăcite de Traianus
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Anna Ahmatova
+* **Temă:** copilarie
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

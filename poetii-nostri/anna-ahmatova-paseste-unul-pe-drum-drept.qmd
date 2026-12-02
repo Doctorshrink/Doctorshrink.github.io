@@ -1,0 +1,42 @@
+---
+title: "Pășește unul pe drum drept"
+subtitle: "Anna Ahmatova"
+author: "Doctor Shrink"
+date: "2026-12-03"
+categories: [poezie, spoken-word, drum]
+image: "../images/themes/drum.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/JaFnKsD8jiw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Pășește unul pe drum drept,<br>
+<br>
+Un altul – pe-ocolite,<br>
+<br>
+Îl arde dor de-acasă-n piept,<br>
+<br>
+Și de iubiri sfârșite.<br>
+<br>
+Eu merg pe tristu-mi drum ca ieri,<br>
+<br>
+Mai drept, mai cum îmi vine,<br>
+<br>
+Spre niciodată, nicăieri –<br>
+<br>
+Tren răzlețit de șine.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Anna Ahmatova
+* **Temă:** drum
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

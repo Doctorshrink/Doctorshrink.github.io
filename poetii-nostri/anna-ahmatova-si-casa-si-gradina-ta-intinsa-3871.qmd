@@ -1,0 +1,35 @@
+---
+title: "Şi casa, şi grădina ta întinsă..."
+subtitle: "Anna Ahmatova"
+author: "Doctor Shrink"
+date: "2026-12-03"
+categories: [poezie, spoken-word, casa]
+image: "../images/themes/casa.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/HVQGWKsYqJ8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Şi casa, şi grădina ta întinsă<br>
+Le voi lăsa, chiar pentru-un trai pustiu.<br>
+Te voi slăvi în versurile-mi, însă,<br>
+Cum n-a făcut femeie-n lume, ştiu.<br>
+Iubita-ntr-una vei pândi s-apară<br>
+În raiul pentru ochii ei creat,<br>
+Iar eu, ieşind la târg cu-o marfă rară -<br>
+Iubirea ta - voi scoate-o la mezat.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Anna Ahmatova
+* **Temă:** casa
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
