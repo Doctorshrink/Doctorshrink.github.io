@@ -1,0 +1,58 @@
+---
+title: "Un pat de brad în casă"
+subtitle: "Anna Ahmatova"
+author: "Doctor Shrink"
+date: "2026-12-04"
+categories: [poezie, spoken-word, casa, codru]
+image: "../images/themes/casa.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/gjJfvy-yyuc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Un pat de brad în casă,<br>
+<br>
+Din fontă-n curte-un gard.<br>
+<br>
+N-o să mai fiu geloasă,<br>
+<br>
+Pe jar n-o să mai ard.<br>
+<br>
+Cu-amar și rugăciune<br>
+<br>
+Mi-e somnul așternut.<br>
+<br>
+Tu plimbă-te prin lume,<br>
+<br>
+Întocmai cum ai vrut.<br>
+<br>
+De vorbe ne-nțelepte<br>
+<br>
+Scutit de-acum vei fi,<br>
+<br>
+Lumini n-or să te-aștepte<br>
+<br>
+Aprinse pân&#x27; la zi.<br>
+<br>
+Neprihănire, pace<br>
+<br>
+Am dobândit cu greu…<br>
+<br>
+Plângi?... Nu mă știu a face<br>
+<br>
+Un strop din plânsul tău.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Anna Ahmatova
+* **Temă:** casa, codru
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

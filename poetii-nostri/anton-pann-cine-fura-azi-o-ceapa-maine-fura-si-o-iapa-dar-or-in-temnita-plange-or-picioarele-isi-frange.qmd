@@ -1,0 +1,62 @@
+---
+title: "Cine fură azi o ceapă mâine fură și o iapă, dar or în temniță plânge, or picioarele își frânge"
+subtitle: "Anton Pann"
+author: "Doctor Shrink"
+date: "2026-12-04"
+categories: [poezie, spoken-word, lacrimi]
+image: "../images/themes/lacrimi.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qg6JHfiE94w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Nastratin Hogea-ntr-o vreme nici un câştig neavând<br>
+<br>
+Şi în cea mai de pre urmă sărăcie ajungând<br>
+<br>
+Hotărâ să fure ceapă de la un al său vecin<br>
+<br>
+Ce avea destulă-n casă şi nu da la vreun strein.<br>
+<br>
+Dar văzând Nastratin Hogea că el uşa o-ncuia,<br>
+<br>
+Plan făcu pe coş să intre noaptea şi ceva să ia.<br>
+<br>
+Deci suindu-se pe casă şi privind pe coş în jos,<br>
+<br>
+Se ivi-n el umbra lunii în chip de stâlp luminos,<br>
+<br>
+Şi lăsându-se la vale p-acea umbră, amăgit,<br>
+<br>
+Deodată fără de veste se pomeni jos trântit,<br>
+<br>
+Rămâind ca vai de dânsul cu piciorul rupt în loc,<br>
+<br>
+Având mică norocire că n-a fost în vatră foc.<br>
+<br>
+Deşteptându-se vecinul, de bufnirea-i când căzu,<br>
+<br>
+Se sculă totdeodată, nici o clipă nu şezu,<br>
+<br>
+Strigă, cere la nevastă lumânarea-n grab să-i dea,<br>
+<br>
+Mai curând să prindă hoţul, şi cine e a-l vedea.<br>
+<br>
+Iar Hogea zise: - Vecine! atât să nu te grăbeşti,<br>
+<br>
+Că ce am păţit, şi mâine tot aicea mă găseşti.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Anton Pann
+* **Temă:** lacrimi
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

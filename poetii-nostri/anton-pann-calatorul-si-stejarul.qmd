@@ -1,0 +1,90 @@
+---
+title: "Călătorul şi stejarul"
+subtitle: "Anton Pann"
+author: "Doctor Shrink"
+date: "2026-12-04"
+categories: [poezie, spoken-word, codru]
+image: "../images/themes/codru.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/lm5h-EXyc5s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Un călător ostenind.<br>
+<br>
+Şi la un stejar sosind,<br>
+<br>
+Subt umbra lui a şezut,<br>
+<br>
+Să răsufle un minut.<br>
+<br>
+Aci un bostan fiind<br>
+<br>
+Şi în el pepeni zărind,<br>
+<br>
+Mergînd, unul a luat<br>
+<br>
+Şi supt copaci l-a mîncat.<br>
+<br>
+Deci ochii-n sus ardicînd,<br>
+<br>
+Gîndea-ntru sine zicînd<br>
+<br>
+&quot;Ce lucru nepotrivit<br>
+<br>
+Dumnezeu a rînduit!<br>
+<br>
+Că la un copaci asfel<br>
+<br>
+Să facă rod mititel,<br>
+<br>
+Iar la un vrej slab pe jos,<br>
+<br>
+Aşa rod mare şi gros!&quot;<br>
+<br>
+Pe cînd aceste gîndea<br>
+<br>
+Şi cu ochii-n sus privea,<br>
+<br>
+O ghindă s-a slobozit<br>
+<br>
+Şi toma-n nas l-a izbit.<br>
+<br>
+Atunci el nasul suflînd<br>
+<br>
+Zise iar într-al său gînd:<br>
+<br>
+&quot;Ce nesocotit sînt eu!<br>
+<br>
+Bine-a făcut Dumnezeu.<br>
+<br>
+Dar de nu era rod mic<br>
+<br>
+Ş-era pepene, cum zic,<br>
+<br>
+Aşa-n cap de mă lovea,<br>
+<br>
+Aci-n loc mă adormea.<br>
+<br>
+Iar de era vrun dovleac,<br>
+<br>
+Apoi nu-mi mai dam de leac.&quot;<br>
+<br>
+Multe un fel să gîndesc<br>
+<br>
+Şi altfel să potrivesc.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Anton Pann
+* **Temă:** codru
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

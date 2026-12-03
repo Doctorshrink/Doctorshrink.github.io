@@ -1,0 +1,52 @@
+---
+title: "Singuri, cînd ne-am tot urât cu tângă,"
+subtitle: "Anna Ahmatova"
+author: "Doctor Shrink"
+date: "2026-12-04"
+categories: [poezie, spoken-word, singuratate]
+image: "../images/themes/singuratate.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/aFaQ9g1JRVI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Singuri, cînd ne-am tot urât cu tângă,<br>
+<br>
+În erori plutind ca pe sub ploi,<br>
+<br>
+Amîndoi nu-nţelesesem încă<br>
+<br>
+De ce-i mică lumea pentru noi<br>
+<br>
+Şi de ce-amintirea nu-ți dă pace,<br>
+<br>
+Foc misterios, topind în veşti<br>
+<br>
+Inima-nvăţând în nopţi posace<br>
+<br>
+Să întrebe: Unde, oare, eşti?<br>
+<br>
+Iar când printre mări fără sfîrşit<br>
+<br>
+Sună-un cor, ameninţând răchiţi,<br>
+<br>
+Cată-n suflet, grav şi obosit,<br>
+<br>
+Neschimbaţii ochi, îndrăgostiţi.<br>
+<br>
+Versuri tălmăcite de Traianus
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Anna Ahmatova
+* **Temă:** singuratate
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

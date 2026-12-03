@@ -1,0 +1,130 @@
+---
+title: "Carul frânt – Nevoia învaţă pe om"
+subtitle: "Anton Pann"
+author: "Doctor Shrink"
+date: "2026-12-04"
+categories: [poezie, spoken-word, copilarie, tata]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/eAL7XtTZZJs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Un om la lemne mergând<br>
+<br>
+Şi carul în drum frângând,<br>
+<br>
+Ca şi alte dăţi l-a dres<br>
+<br>
+Şi la casa sa a mers.<br>
+<br>
+Copilul sau alergând<br>
+<br>
+Şi carul frânt dres văzând,<br>
+<br>
+Îl întreabă: &quot;Taică! dar<br>
+<br>
+Cine-ţi drese carul iar?&quot;<br>
+<br>
+Tatăl său răspuns i-a dat:<br>
+<br>
+&quot;Eu, fătul meu, cine alt?&quot;<br>
+<br>
+&quot;Apoi cine te-a-nvăţat?&quot;<br>
+<br>
+Copilul iar a-ntrebat.<br>
+<br>
+&quot;Nevoia, copilul meu,<br>
+<br>
+Ea ştie ce nu ştiu eu&quot;<br>
+<br>
+&quot;D-apoi unde şade ea?&quot;<br>
+<br>
+Copilul să ştie vrea.<br>
+<br>
+&quot;În pădure&quot;, i-a răspuns.<br>
+<br>
+Şi la treaba lui s-a dus.<br>
+<br>
+Deci copilul mai crescând<br>
+<br>
+Şi la pădure mergând,<br>
+<br>
+Peste loc rău cum a dat,<br>
+<br>
+Frânse carul încărcat<br>
+<br>
+Şi, să-l dreagă neştiind,<br>
+<br>
+Fluiera, la el privind.<br>
+<br>
+Apoi aminte ş-adus<br>
+<br>
+Tatăl sau cum i-a fost spus.<br>
+<br>
+Ş-începu a alerga<br>
+<br>
+În sus, în jos, ş-a striga:<br>
+<br>
+&quot;Nevoie, nevoie, fă!<br>
+<br>
+Vin’, mă-nvaţă, ori îl fă&quot;<br>
+<br>
+După ce a văzut dar<br>
+<br>
+Că strigă într-un zadar,<br>
+<br>
+Să apucă singurel,<br>
+<br>
+Căzneşte destul la el,<br>
+<br>
+Potrivit, nepotrivit,<br>
+<br>
+Bine rău, a isprăvit.<br>
+<br>
+Acasă dacă a mers<br>
+<br>
+Ş-îl văzu tatăl său dres,<br>
+<br>
+Îi zise : &quot;Ei, fătul meu!<br>
+<br>
+Nu e cum îţi ziceam eu?&quot;<br>
+<br>
+&quot;Nu – îi zise supărat –<br>
+<br>
+Nimenea nu m-a-nvăţat.<br>
+<br>
+Iar tatăl său cam râzând<br>
+<br>
+Îi dete răspuns zicând:<br>
+<br>
+&quot;Ba chiar nevoia a fost,<br>
+<br>
+Carea-nvaţă p-orice prost;<br>
+<br>
+Ca ea de n-ar fi venit,<br>
+<br>
+Tu atât n-ai fi căznit.<br>
+<br>
+Ea arată să începi<br>
+<br>
+La orce nu te pricepi,<br>
+<br>
+Apoi bine, rău, munceşti<br>
+<br>
+Şi tu-n lume să trăieşti&quot;
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Anton Pann
+* **Temă:** copilarie, tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
