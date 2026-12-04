@@ -1,0 +1,54 @@
+---
+title: "Țara"
+subtitle: "Aron Cotruș"
+author: "Doctor Shrink"
+date: "2026-12-05"
+categories: [poezie, spoken-word, tara]
+image: "../images/themes/tara.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/o8ZCSb8Py6o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Din belșugul tău, doar grumba pâine;<br>
+<br>
+din timpul tău: ziua de mâine…<br>
+<br>
+Calcu-ți pământul, cu gândul departe,<br>
+<br>
+pe aripi albastre, fremătând peste moarte…<br>
+<br>
+Cu vrere de cremene, cu privire’ndrăzneață,<br>
+<br>
+învălui azi țara ce-mi crește în față,<br>
+<br>
+și’n a mersului traistă ce-a visului pâine,<br>
+<br>
+risipindu-mă pe stâncile și-ogoarele veacului,<br>
+<br>
+cu dărnicia făr’de măsură-a săracului,<br>
+<br>
+spre soare-asfinte<br>
+<br>
+cu frunte fierbinte,<br>
+<br>
+cu tot avutu-mi pământesc,<br>
+<br>
+darnic mă samăn, mă risipesc,<br>
+<br>
+spre Româniile năvalnice de dincolo de mâine…
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Aron Cotruș
+* **Temă:** tara
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

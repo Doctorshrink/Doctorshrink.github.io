@@ -1,0 +1,92 @@
+---
+title: "Primăvară în cimitirul Hajongard - (Tavasz a házsongárdi temetőben)"
+subtitle: "Áprily Lajos"
+author: "Doctor Shrink"
+date: "2026-12-05"
+categories: [poezie, spoken-word, moarte, primavara]
+image: "../images/themes/moarte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/BdA-3fXiA_M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Primăvara veni în timp infinit<br>
+<br>
+Și-n Hajongard, la cimitir s-a oprit.<br>
+<br>
+Un nume căutam pe cruce spartă,<br>
+<br>
+Aletta van der Maet să apară.<br>
+<br>
+Știam, c-aici are somnul etern,<br>
+<br>
+Și nu-i găsesc numele efemer.<br>
+<br>
+Dar duminică fiind, în liniște,<br>
+<br>
+Tonul numelui cânta în mine.<br>
+<br>
+Cât cânta, eu meditam la trecut,<br>
+<br>
+citam spiritul profului defunct,<br>
+<br>
+inima căruia s-a încălzit,<br>
+<br>
+când Aletta van der Maet l-a zărit.<br>
+<br>
+Când veni bezna luptelor curmându-l,<br>
+<br>
+numele cânta cu fast, apărându-l.<br>
+<br>
+Și acompaniind în tihnă cântul,<br>
+<br>
+vestul însorit a cântat în versul,<br>
+<br>
+unde contra valului de beznă<br>
+<br>
+crezul a pus o stavilă imensă.<br>
+<br>
+Tot pe Aletta van der Maet șopti,<br>
+<br>
+când duhul sfânt i-a închis ochii.<br>
+<br>
+Când lumea ingrată îl înhuma,<br>
+<br>
+tot Aletta plângea deasupra,<br>
+<br>
+cât i-a răsunat cu măreție<br>
+<br>
+orga bisericii calviniste.<br>
+<br>
+Cântul pierzând ecoul, apoi,<br>
+<br>
+amuțind în pălire cu orori.<br>
+<br>
+Femeie slabă - este o vorbă -<br>
+<br>
+căutând soțul, l-a urmat în tombă...<br>
+<br>
+Sus în Hajongard, în tihnă, sclipire,<br>
+<br>
+glasul numelui cânta în mine.<br>
+<br>
+Și tare aș dori, să am lacrimă,<br>
+<br>
+ce să-i mulțumească acest cânt<br>
+<br>
+Alettei van der Maet, din inimă.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Áprily Lajos
+* **Temă:** moarte, primavara
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
