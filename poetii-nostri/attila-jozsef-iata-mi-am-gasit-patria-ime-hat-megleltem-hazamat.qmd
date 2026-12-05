@@ -1,0 +1,82 @@
+---
+title: "Iată, mi-am găsit patria - (Íme, hát megleltem hazámat)"
+subtitle: "Attila József"
+author: "Doctor Shrink"
+date: "2026-12-06"
+categories: [poezie, spoken-word, tara]
+image: "../images/themes/tara.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/UexEPBZetik" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Iată, mi-am găsit patria,<br>
+<br>
+pământul, unde pe cruce<br>
+<br>
+îmi va scrie fără cusur<br>
+<br>
+numele, cel ce s-apuce.<br>
+<br>
+Ce mă va cuprinde, ca urna.<br>
+<br>
+Căci e de prisos (păcat!)<br>
+<br>
+filerul, bănuțul de fier,<br>
+<br>
+din război înca păstrat.<br>
+<br>
+Și inelul de fier, gravat<br>
+<br>
+frumos, că e lume fină,<br>
+<br>
+drept, glie. - Legi de razboi<br>
+<br>
+și aurul în vitrină.<br>
+<br>
+Singur am fost foarte mult timp.<br>
+<br>
+Mulți au venit la mine.<br>
+<br>
+Ești singur, au spus; deși<br>
+<br>
+cu ei ar fi fost bine.<br>
+<br>
+Așa, degeaba am trăit,<br>
+<br>
+pot constata singur, chiar.<br>
+<br>
+Și-au bătut joc de mine,<br>
+<br>
+și moartea e-n zadar.<br>
+<br>
+De când trăiesc, am încercat<br>
+<br>
+în vârtej să rezist silit.<br>
+<br>
+E de râs, că n-am jignit deloc<br>
+<br>
+mai mult, cât m-au jignit.<br>
+<br>
+E plăcut în mai și vara,<br>
+<br>
+toamna, iarna vrea<br>
+<br>
+cel ce căminul, familia,<br>
+<br>
+pentru alții dorea.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Attila József
+* **Temă:** tara
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

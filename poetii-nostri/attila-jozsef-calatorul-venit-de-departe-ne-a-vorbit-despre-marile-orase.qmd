@@ -1,0 +1,56 @@
+---
+title: "Călătorul venit de departe ne-a vorbit despre marile oraşe"
+subtitle: "Attila József"
+author: "Doctor Shrink"
+date: "2026-12-06"
+categories: [poezie, spoken-word, drum]
+image: "../images/themes/drum.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qtU-dTtcXOA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+(Nagy városokról beszélt a messzi vándor)<br>
+<br>
+Călătorul venit de departe ne-a vorbit despre marile oraşe<br>
+<br>
+Acolo oamenii nu se cunosc unii pe alţii<br>
+<br>
+Nici soldaţii nu poartă armă, ci cântă în marile pieţe<br>
+<br>
+Se adună multă lume acolo, îi ridică pe copii deasupra capului, aşa-i ascultă<br>
+<br>
+Le ascultă muzica, apoi relatează acasă cât de frumos a fost şi aceia se bucură şi ei<br>
+<br>
+Fetele râd şi acolo de băieţi, dar îi iubesc totuşi<br>
+<br>
+Se drăgostesc şi la lumina zilei<br>
+<br>
+Sunt acolo poduri mari pe care se poate adăsta şi contempla apa şi vapoarele<br>
+<br>
+Plutesc încoace şi încolo, iar călătorii izbucnesc în râs zgomotos<br>
+<br>
+Apoi tac brusc şi privesc apa întinsă curgând grav pe sub unde<br>
+<br>
+Iar ele lucesc precum lamele<br>
+<br>
+Şi ai putea citi minunatele cărţi, atât de puternică-i lumina<br>
+<br>
+Deşi s-a înserat de-a binelea.<br>
+<br>
+august 1925[?]
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Attila József
+* **Temă:** drum
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

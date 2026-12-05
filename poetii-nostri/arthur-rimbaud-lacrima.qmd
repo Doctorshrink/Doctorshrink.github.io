@@ -1,0 +1,60 @@
+---
+title: "Lacrimă"
+subtitle: "Arthur Rimbaud"
+author: "Doctor Shrink"
+date: "2026-12-06"
+categories: [poezie, spoken-word, lacrimi]
+image: "../images/themes/lacrimi.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/zG75hulKlqw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Mai 1872<br>
+<br>
+Ferit de păsări, turme şi de femei de ţară,<br>
+<br>
+Eu beam, lăsat pe bine, în nişte buruieni,<br>
+<br>
+Pe care tandre pîlcuri de-aluni le încojoară,<br>
+<br>
+Prin pîcla de călduţă şi verde după-amiază.<br>
+<br>
+Dar ce puteam bea oare-n această jună Oise,<br>
+<br>
+Cu ulmi tăcuţi, cu nouri, peluză fără flori?<br>
+<br>
+Ce tot sorbeam eu oare din tîlv de colocază ?<br>
+<br>
+Ceva de aur, searbăd, de mă treceau sudori.<br>
+<br>
+Aşa, o proastă firmă de han aş fi fost poate.<br>
+<br>
+Apoi schimbă furtuna tot cerul pînă-n seară.<br>
+<br>
+Au fost ţări negre, lacuri, şi peşti, şî colonnade<br>
+<br>
+Sub noaptea-aceea-albastră şi, undeori, o gară.<br>
+<br>
+Pierea din codri apa-n nisipuri preacurate.<br>
+<br>
+Din cer în mlaştini vîntul zvîrlea cu ţurţuri tare<br>
+<br>
+Or ! ca pescuitorul de aur sau de scoici,<br>
+<br>
+Nu mi-am maid at silinţa să beau, n-am fost în stare !
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Arthur Rimbaud
+* **Temă:** lacrimi
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

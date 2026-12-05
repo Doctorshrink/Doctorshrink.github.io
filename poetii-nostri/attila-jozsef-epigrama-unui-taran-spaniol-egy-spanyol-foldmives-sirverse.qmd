@@ -1,0 +1,34 @@
+---
+title: "Epigrama unui țăran spaniol - (Egy spanyol földmíves sírverse)"
+subtitle: "Attila József"
+author: "Doctor Shrink"
+date: "2026-12-06"
+categories: [poezie, spoken-word, sat, tara]
+image: "../images/themes/sat.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/iwCOIiNx4ZM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Generalul Franco m-a recrutat ca soldat crâncen,<br>
+<br>
+n-am dezertat, că-mi era frică, mă împușcă.<br>
+<br>
+Îmi era frică - de aia am luptat la Irun împotriva<br>
+<br>
+dreptății și libertății. Ș-așa m-a găsit moartea.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Attila József
+* **Temă:** sat, tara
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

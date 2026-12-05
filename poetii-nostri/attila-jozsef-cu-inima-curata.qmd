@@ -1,0 +1,60 @@
+---
+title: "Cu inima curată"
+subtitle: "Attila József"
+author: "Doctor Shrink"
+date: "2026-12-06"
+categories: [poezie, spoken-word, inima]
+image: "../images/themes/inima.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Zqnx-0IdcVk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+(Tiszta szívvel)<br>
+<br>
+Nu am tată, mamă n-am,<br>
+<br>
+nici dumnezeu şi nici neam,<br>
+<br>
+nici leagăn, nici giulgi nu am,<br>
+<br>
+nici sărut, nici dragă n-am.<br>
+<br>
+De trei zile n-am mâncat,<br>
+<br>
+nu-s flămând, nici săturat.<br>
+<br>
+Anii-mi douăzeci – putere,<br>
+<br>
+i-o vând orişicui mi-o cere.<br>
+<br>
+Şi de nimeni nu o vrea,<br>
+<br>
+poate dracul s-o-ndura.<br>
+<br>
+Tâlhar cu sufletul curat,<br>
+<br>
+şi om ucid de-s obligat.<br>
+<br>
+M-or prinde, m-or spânzura,<br>
+<br>
+în drag pământ m-or îngropa,<br>
+<br>
+din inima-mi minunată<br>
+<br>
+va creşte iarbă-nveninată.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Attila József
+* **Temă:** inima
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,82 @@
+---
+title: "Cântec de leagăn - (Altató)"
+subtitle: "Attila József"
+author: "Doctor Shrink"
+date: "2026-12-06"
+categories: [poezie, spoken-word, copilarie]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ofki-1eYHPI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Din azur apune cerul,<br>
+<br>
+casa ochii apune,<br>
+<br>
+sub plapumă doarme șesul -<br>
+<br>
+dormi, și tu, Balașule.<br>
+<br>
+Punând pe picior capul,<br>
+<br>
+dorm gândacii, muștele,<br>
+<br>
+zumzetul doarme lângă -<br>
+<br>
+dormi, și tu, Balașule.<br>
+<br>
+Și tramvaiul doarme,<br>
+<br>
+- când zarva ațipindu-se -<br>
+<br>
+în vis mai sună un pic -<br>
+<br>
+dormi, și tu, Balașule.<br>
+<br>
+Doarme pe scaun haina,<br>
+<br>
+ruptura moțăindu-se,<br>
+<br>
+azi nu se mai crapă -<br>
+<br>
+dormi, și tu, Balașule.<br>
+<br>
+Doarme mingea, trișca,<br>
+<br>
+excursia și muntele,<br>
+<br>
+și bomboana doarme -<br>
+<br>
+dormi, și tu, Balașule.<br>
+<br>
+Vei avea, ca bila<br>
+<br>
+din sticlă, depărtările,<br>
+<br>
+doar, închide ochii, -<br>
+<br>
+dormi, și tu, Balașule.<br>
+<br>
+Vei fi pompier, ostaș!<br>
+<br>
+Cioban mănând turmele!<br>
+<br>
+Vezi, mama adoarme. -<br>
+<br>
+Dormi, și tu, Balașule.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Attila József
+* **Temă:** copilarie
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
