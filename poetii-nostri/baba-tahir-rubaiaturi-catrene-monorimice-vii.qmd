@@ -1,0 +1,86 @@
+---
+title: "Rubaiaturi. Catrene monorimice VII"
+subtitle: "Baba Tahir"
+author: "Doctor Shrink"
+date: "2026-12-07"
+categories: [poezie, spoken-word, inima]
+image: "../images/themes/inima.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Dt24co8GjaA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+33.<br>
+<br>
+Vreau faţa ta să fie mai strălucitoare!<br>
+<br>
+Săgeata ta vreau inima să mi-o doboare.<br>
+<br>
+Ştii tu de ce ţi-e negru benghiul de pe-obraz?<br>
+<br>
+Ars negru-i tot ce prea aproape stă de soare.<br>
+<br>
+34.<br>
+<br>
+Când părul ţi-l alintă un zefir,<br>
+<br>
+mai dulce boare nu pot să respir.<br>
+<br>
+Iar noaptea-n vis la piept dacă te strâng -<br>
+<br>
+în zori simt doar miros de trandafir.<br>
+<br>
+35.<br>
+<br>
+Din doi zulufi ai tăi îi fac lăutei strune.<br>
+<br>
+O, ce mai vrei să-i ceri tu inimii nebune?<br>
+<br>
+Cum văd că nu ţii să-mi devii nicicum iubită,<br>
+<br>
+De ce vii nopţile în vis ca o minune?<br>
+<br>
+36.<br>
+<br>
+Mai luminează-mă o noapte cu privirea,<br>
+<br>
+Şi smulge-mă din chinul ce-l stârnise despărţirea!<br>
+<br>
+Mă jur pe arcul dublu-al negrelor sprâncene,<br>
+<br>
+Că n-am părtaşă-n lume decât jeluirea.<br>
+<br>
+37.<br>
+<br>
+Leopard eşti sau un leu - tu, inimă a mea?<br>
+<br>
+În război suntem mereu - tu, inimă a mea.<br>
+<br>
+De-o să-mi cazi în mână, sângele am să ţi-l vărs<br>
+<br>
+faţa lui s-o văd şi eu - tu, inimă a mea!<br>
+<br>
+38.<br>
+<br>
+Iţi dărui inima şi sufletul buimac,<br>
+<br>
+şi toate câte le dezvălui ori le tac.<br>
+<br>
+Nu ştiu de unde-mi vin atâtea suferinţi,<br>
+<br>
+dar ştiu că doar la Tine pot afla un leac.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Baba Tahir
+* **Temă:** inima
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

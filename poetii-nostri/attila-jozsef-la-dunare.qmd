@@ -1,0 +1,170 @@
+---
+title: "La Dunăre"
+subtitle: "Attila József"
+author: "Doctor Shrink"
+date: "2026-12-07"
+categories: [poezie, spoken-word, mama, tata]
+image: "../images/themes/mama.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/y3T2b8ZV75Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+(A Dunánál)<br>
+<br>
+1<br>
+<br>
+Şedeam pe dala de jos la chei, priveam<br>
+<br>
+cum trece-o coajă de pepene plutind.<br>
+<br>
+Cufundat în destin, abia auzeam<br>
+<br>
+adâncul tăcând şi preajma flecărind.<br>
+<br>
+De parcă ar fi curs din inima mea,<br>
+<br>
+tulbure şi umflată Dunărea trecea.<br>
+<br>
+Ca muşchii, dacă omul lucrează<br>
+<br>
+la pilă, ciocan, chirpici sau sapă,<br>
+<br>
+aşa saltă, destinde, se-ncordează<br>
+<br>
+fiece gest, fiece undă de-apă.<br>
+<br>
+Şi-mi povestea ca mama, mă legăna,<br>
+<br>
+întreg oraşul de mizerii-l spăla.<br>
+<br>
+Şi-atunci a-nceput o ploaie rară,<br>
+<br>
+îns-a şi stat, de parc-ar fi zadarul.<br>
+<br>
+Şi totuşi, precum cel privind afară<br>
+<br>
+dintr-o peşteră – priveam hotarul:<br>
+<br>
+ce-a fost pestriţ, ca o ploaie eternă<br>
+<br>
+cădea vremea trecută şi ternă.<br>
+<br>
+Şi Dunărea tot curgea. Şi ca pruncul<br>
+<br>
+la sânul unei fecunde mume<br>
+<br>
+visătoare, aşa îşi făceau jocul<br>
+<br>
+şi râdeau spre mine albele spume.<br>
+<br>
+Şi-n şuvoiul vremii-n prăvălire<br>
+<br>
+se clătinau ca nişte cimitire.<br>
+<br>
+2<br>
+<br>
+Eu de-o sută de mii de ani privesc<br>
+<br>
+ceea ce observ brusc, dintr-o dată.<br>
+<br>
+O clipă, şi părţile vremii se-ntregesc,<br>
+<br>
+de-o sută de mii de strămoşi contemplată.<br>
+<br>
+Văd ce ei n-au văzut, căci ei prăşeau,<br>
+<br>
+ucideau, iubeau, îşi vedeau de treabă.<br>
+<br>
+Dar ei, trecuţi în materie, zăreau<br>
+<br>
+ce eu nu văd, pentru cine-ntreabă.<br>
+<br>
+Ştim unii de-alţii, cât bucuria de chin.<br>
+<br>
+Trecutu-i al meu şi-al lor prezentul.<br>
+<br>
+Scriem poeme – creionul ei mi-l ţin,<br>
+<br>
+eu îi simt şi-mi amintesc momentul.<br>
+<br>
+3<br>
+<br>
+Mama-i cumană, tata-i jumate<br>
+<br>
+secui, jumate român ori de tot.<br>
+<br>
+Gura mamei mi-a dat dulci dumicate,<br>
+<br>
+într-a tatii adevăru-şi găsea loc.<br>
+<br>
+Ei se îmbrăţişează când mă mişc.<br>
+<br>
+Din pricin-asta mă-ntristez uneori –<br>
+<br>
+asta-i trecerea. Aşa sunt. Îmi zic:<br>
+<br>
+„Ai să-nţelegi când nu vom mai fi noi!...”<br>
+<br>
+Îmi vorbesc, căci ei deja eu însumi sunt;<br>
+<br>
+slab fiind, aşa prind forţă reală<br>
+<br>
+eu, amintindu-mi că-s mai mult<br>
+<br>
+decât mult, până la celula primordială<br>
+<br>
+sunt Străbunul, divizat spre-a se-nmulţi:<br>
+<br>
+devin tata şi mama, fericit,<br>
+<br>
+tata şi mama-n două s-or despărţi<br>
+<br>
+şi eu astfel devin Unul însufleţit!<br>
+<br>
+Sunt lumea – cu ce-a fost şi este, tot:<br>
+<br>
+leaturi ce unul pe-altul se atacă,<br>
+<br>
+înving descălecătorii, eu sunt mort,<br>
+<br>
+şi chinul cuceriţilor mă seacă.<br>
+<br>
+Árpád şi Zalán, Werbőczi şi Doja –<br>
+<br>
+turci, tătari, slovaci, români se zbuciumă<br>
+<br>
+în sufletu-mi c-un blând viitor deja<br>
+<br>
+dator trecutului – maghiari de-acuma!<br>
+<br>
+... eu vreau să muncesc. Ajunge lupta<br>
+<br>
+că trecutul trebuie recunoscut.<br>
+<br>
+Una pe alta se-mbrăţişează unda<br>
+<br>
+Dunării, ca viitor, prezent, trecut.<br>
+<br>
+Luptele duse de strămoşi, în fine,<br>
+<br>
+amintirea le preface-n pace lin,<br>
+<br>
+să punem ordine-n lucrurile comune<br>
+<br>
+e treaba noastră; şi nici nu-i puţin.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Attila József
+* **Temă:** mama, tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

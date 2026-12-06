@@ -1,0 +1,100 @@
+---
+title: "Metru vechi"
+subtitle: "Benjamin Fondane"
+author: "Doctor Shrink"
+date: "2026-12-07"
+categories: [poezie, spoken-word, tata, vin]
+image: "../images/themes/tata.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/09tYw2J41CY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Mamei<br>
+<br>
+Prietene, prietene, e toamnă -<br>
+<br>
+un sfert de ceas, și calul ne azvârle<br>
+<br>
+la via veche unde, lângă cramă,<br>
+<br>
+e anotimpul cald pentru șopârle.<br>
+<br>
+Nu-i nimeni în hambare și în șură.<br>
+<br>
+Pustiu. E-o cîrciumă aici. Vom cere,<br>
+<br>
+în sticle vechi, cu lacăte la gură,<br>
+<br>
+puțină reverie și tăcere.<br>
+<br>
+E o podgorie întreagă-n cupă -<br>
+<br>
+ascult, ca-n vremuri vechi și cunoscute,<br>
+<br>
+cum fierbe vinul copilandru după<br>
+<br>
+cuiele puse-n cea din urmă bute.<br>
+<br>
+În cupa asta udă, Amintirea,<br>
+<br>
+imagini, amintiri mai false, cearcă<br>
+<br>
+să puie-n via veche însorirea<br>
+<br>
+și sufletul cel tânăr, de la poarcă.<br>
+<br>
+Tata e-acolo, lângă crama veche.<br>
+<br>
+Îl văd cum chibzuiește cu vierul<br>
+<br>
+(cu fierberea din vrană la ureche)<br>
+<br>
+dacă sunt semne că se schimbă cerul.<br>
+<br>
+În toamna șeasă ca o apă-ntinsă,<br>
+<br>
+nucii în pace-și desfoiau amarul<br>
+<br>
+pe iazul liniștit, cu apă linsă.<br>
+<br>
+De undeva, din fund, gornea pândarul.<br>
+<br>
+Veneam cu tata-ngândurați spre casă.<br>
+<br>
+Tata tăcea. Tăceam. Și toamna numa<br>
+<br>
+ofta uscat, din frunze de mătasă.<br>
+<br>
+Soseam cu liniștea pe noi și bruma.<br>
+<br>
+Ci uită-te, prietene, n-ai teamă :<br>
+<br>
+aracii cad în drumuri? Via-i gata?<br>
+<br>
+Și spune-mi: râde cineva prin cramă?<br>
+<br>
+Aș vrea, deși - știu bine - nu e tata,<br>
+<br>
+și nu e crama veche, nu-i vierul,<br>
+<br>
+nu-s goarnele în fund, nu-i bucuria,<br>
+<br>
+și uite, poate nu mai vrea nici cerul<br>
+<br>
+să coacă toamna și să coacă via.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Benjamin Fondane
+* **Temă:** tata, vin
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

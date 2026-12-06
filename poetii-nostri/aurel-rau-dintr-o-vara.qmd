@@ -1,0 +1,44 @@
+---
+title: "Dintr-o vară"
+subtitle: "Aurel Rău"
+author: "Doctor Shrink"
+date: "2026-12-07"
+categories: [poezie, spoken-word, caldura]
+image: "../images/themes/caldura.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jpbnkrNxItY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Am auzit izvoarele filozofînd,<br>
+<br>
+Și mi-ai fost dragă foarte,<br>
+<br>
+- Uite, luna, va cădea! strigau.<br>
+<br>
+Și te-ai ferit. Și-o auzirăm căzând.<br>
+<br>
+Și cum s-a prăbușit, așa în apă,<br>
+<br>
+Te îmbrăcase în flăcările ei.<br>
+<br>
+Și tu râdeai<br>
+<br>
+Și izvoarele filozofau<br>
+<br>
+Și mi-ai fost dragă foarte.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Aurel Rău
+* **Temă:** caldura
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

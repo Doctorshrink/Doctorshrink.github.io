@@ -1,0 +1,74 @@
+---
+title: "Piatra-Neamţ"
+subtitle: "Benjamin Fondane"
+author: "Doctor Shrink"
+date: "2026-12-07"
+categories: [poezie, spoken-word, tara]
+image: "../images/themes/tara.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/sg6GA0QUqBM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Poate-ai rămas pe bancă să visezi<br>
+<br>
+în toamnă<br>
+<br>
+sufletul frunzelor care-a căzut<br>
+<br>
+călcat de ploaie.<br>
+<br>
+Poate-ai rămas aici, cu umbreluţa<br>
+<br>
+să numeri prundul,<br>
+<br>
+ori stropii tari de ploaie, ca atâtea<br>
+<br>
+ciocuri de păsări.<br>
+<br>
+Nici tu nu ştii ce vrei, nici tu nu ştii<br>
+<br>
+în toamnă<br>
+<br>
+poate-ai rămas pe bancă să visezi<br>
+<br>
+prundul şi ploaia.<br>
+<br>
+Poate-a crescut neliniştea în tine,<br>
+<br>
+nici tu nu ştii<br>
+<br>
+şi ţipă ploaia-n tine, ţipă toamna<br>
+<br>
+ţipă neliniştea.<br>
+<br>
+Cu fruntea-n mâini şi cotul pe genunchi<br>
+<br>
+nu-ntoarce capul.<br>
+<br>
+Toamna-i în tine ca-ntr-un porumbar<br>
+<br>
+de ziuă.<br>
+<br>
+Ascultă toamna! nu întoarce capul<br>
+<br>
+şi nu privi.<br>
+<br>
+Stau lângă tine şi tu nu mă vezi<br>
+<br>
+pe bancă.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Benjamin Fondane
+* **Temă:** tara
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,70 @@
+---
+title: "Rugă amară - (Keserű nekifohászkodás)"
+subtitle: "Attila József"
+author: "Doctor Shrink"
+date: "2026-12-07"
+categories: [poezie, spoken-word, durere]
+image: "../images/themes/durere.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Gz_ejg-M30A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Vino, Doamne aci, a mă păli -<br>
+<br>
+Știu, în fața ta nu voi păli.<br>
+<br>
+Ce mi-ai dat - e-ntreg - ia-l, zău!<br>
+<br>
+M-amăgesc doar, cu Numele tău.<br>
+<br>
+Ești robust, creezi prin concepte,<br>
+<br>
+Dar mă jenez de lucruri incerte.<br>
+<br>
+Ori, nici n-ai dat, la naivul,<br>
+<br>
+Să creadă gura plină cu mustul.<br>
+<br>
+Nu cred Doamne, să nu te superi,<br>
+<br>
+Duc sute de dubii pe umeri.<br>
+<br>
+Iubește-mă, Te pricepi la asta,<br>
+<br>
+Ca și Soarele, topind zăpada.<br>
+<br>
+Sau bate-mă, dar s-ai grijă,<br>
+<br>
+Nu te întreb, dacă ai milă.<br>
+<br>
+Și sângele îți dau, cu amar.<br>
+<br>
+- Că, Tu nici sânge n-ai, ce bizar.<br>
+<br>
+Mă știi bine, la fel și destinul,<br>
+<br>
+Dar ia-ți înapoi talentul.<br>
+<br>
+Oh, Doamne, fă vizită la mine!<br>
+<br>
+Căci, clemența ta numai vine.<br>
+<br>
+Știu, în fața ta nu voi păli,<br>
+<br>
+Vino, Doamne aci, a mă păli.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Attila József
+* **Temă:** durere
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
