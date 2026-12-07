@@ -1,0 +1,36 @@
+---
+title: "Ba stăteam de fericire ca pe jar"
+subtitle: "Bertolt Brecht"
+author: "Doctor Shrink"
+date: "2026-12-08"
+categories: [poezie, spoken-word, fericire, foc]
+image: "../images/themes/fericire.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/YkI0fH1fn40" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Ba stăteam de fericire ca pe jar,<br>
+<br>
+Ba mă perpeleam de dor, făceam de strajă.<br>
+<br>
+Când, în fine, de-ambele nu mai avui habar,<br>
+<br>
+Adormii. Dar ca prin vrajă<br>
+<br>
+Dimineața de florar îmi fu noapte de brumar.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Bertolt Brecht
+* **Temă:** fericire, foc
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

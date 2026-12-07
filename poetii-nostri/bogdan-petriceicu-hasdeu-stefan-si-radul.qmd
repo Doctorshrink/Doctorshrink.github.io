@@ -1,0 +1,224 @@
+---
+title: "Stefan si Radul"
+subtitle: "Bogdan Petriceicu Haşdeu"
+author: "Doctor Shrink"
+date: "2026-12-08"
+categories: [poezie, spoken-word, frate, tata]
+image: "../images/themes/frate.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/JA6DHxaEDhk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+I<br>
+<br>
+Stefan cel Mare,<br>
+Acela care<br>
+Pareche n-are<br>
+Sub sfântul soare,<br>
+Duce o ceata<br>
+Moldoveneasca<br>
+În loc de plata<br>
+Sa-si dobândeasca<br>
+Prada bogata<br>
+Si voiniceasca.<br>
+<br>
+Radu cel Mare,<br>
+Acela care<br>
+Pareche n-are<br>
+Sub sfântul soare,<br>
+I-a pus în cale,<br>
+Pazind mosia,<br>
+În deal si-n vale,<br>
+Câtu-i câmpia,<br>
+Cetele sale<br>
+Din Muntenia.<br>
+<br>
+Mare-i si-i mare<br>
+Din ei orcare<br>
+Si saman n-are<br>
+Sub sfântul soare;<br>
+Dar din pacate,<br>
+Doi fii d-un tata,<br>
+Meniti a bate,<br>
+Lifta spurcata,<br>
+Frate cu frate<br>
+Stau sa se bata…<br>
+<br>
+II<br>
+<br>
+Stefan-Voda pleaca-n zbor<br>
+Pe cea iarba de mohor<br>
+Denaintea ostilor,<br>
+Pân’ ce iata ca-ntâlneste<br>
+Întâlneste si chiteste,<br>
+Si chiteste vitejeste,<br>
+C-un stejar de buzdugan<br>
+Pe cel Radu, domn muntean;<br>
+Si-l chiteste, mari, drept<br>
+Lânga inima în piept:<br>
+Parca fulgera si tuna,<br>
+Suna greu si greu rasuna!<br>
+<br>
+Radul sta nevatamat,<br>
+Caci la sân mi-i înfasat<br>
+Cu pieptarul fermecat;<br>
+Buzduganul sare-n vânt,<br>
+Apoi cade la pamânt,<br>
+Iar pe locul ce cadea,<br>
+Pamântul se deschidea,<br>
+Si-n gâtleju-i destupat,<br>
+Cu navala au intrat,<br>
+Supt o negura de prav,<br>
+Buzduganul cel grozav!<br>
+<br>
+Radu-Voda, mânios,<br>
+Îsi aduce mâna jos,<br>
+Si când o radica sus<br>
+Cea maciuca s-a si dus,<br>
+Despartindu-se de mâna<br>
+Ca un trunchi din radacina;<br>
+Dar nu merge butuceste,<br>
+Ci strabate vultureste,<br>
+Pân’ ce iata c-a gasit<br>
+Pe cel Stefan, domn vestit,<br>
+Fara teama, fara frica,<br>
+Fara grija de nimica,<br>
+Numai de Tatal Cel Sfânt<br>
+Ce-i în cer si pe pamânt!<br>
+<br>
+Stefan-Voda, cum vedea,<br>
+Iute palosul scotea,<br>
+Si de feru-i otelit,<br>
+Pe unde-i mai ascutit,<br>
+Maciuca s-a poticnit;<br>
+S-apoi iata<br>
+Ca dodata<br>
+Dintr-o singura bucata<br>
+Doua tandari se facea,<br>
+Una-n dreapta se ducea,<br>
+Alta-n stânga ratacea,<br>
+Si pe locul ce cadea<br>
+Toate-n tarna le trântea<br>
+Si-n pamânt se mistuia!<br>
+Vezi ca cine-i pui de zmeu,<br>
+Fie greul cât de greu<br>
+Mi-l ajuta Dumnezeu;<br>
+Si când doi români se bat,<br>
+Nu-i nici unul mai barbat!<br>
+<br>
+III<br>
+<br>
+Pe cel pisc perdut în nor,<br>
+Sta un soim nemuritor,<br>
+Care-si aducea aminte<br>
+Multe zile denainte,<br>
+Caci trei veacuri au trecut<br>
+De când ma-sa l-a facut<br>
+Si de-atunci<br>
+Pe munti si-n lunci<br>
+Fost-au iarna, fost-au vara,<br>
+Dar el tot traia în tara,<br>
+Fost-au vânturi, fost-au ploi,<br>
+Dar el tot sedea la noi.<br>
+<br>
+Agerul soiman batrân,<br>
+Frate neamului român,<br>
+Se uita de sus cu jale<br>
+La cei doi voinici din vale,<br>
+Si-si graia în graiul sau:<br>
+„Când eram mai tânar eu,<br>
+Moldovenii<br>
+Si Muntenii,<br>
+Ardeleni<br>
+Si banateni<br>
+Înca nu erau pe lume,<br>
+Toti purtând un singur nume…<br>
+Dare-ar Domnul sa mai dea<br>
+Iar asa sa-i poci vedea!<br>
+<br>
+Stefan-Voda nazdravan<br>
+Auzea pe cel soiman:<br>
+Auzea frate pe frate;<br>
+Si dând arma dupa spate,<br>
+Zice: „Radule fartate,<br>
+Nu-i cu cale a ne bate!<br>
+A ne bate nu-i cu cale,<br>
+Ca soimanii plâng de jale!<br>
+Arz-o focul dusmanie,<br>
+Sa ramâi tu la domnie<br>
+Si-mi da fiica-ti de sotie:<br>
+Cu domnia-ti n-am ce face,<br>
+Dar domnita mult îmi place!“<br>
+<br>
+— Taci, Stefane, barbarie,<br>
+Pe Maria n-o dau tie!<br>
+<br>
+— Nu fi câne, Radule,<br>
+Radule fartatule!<br>
+T;i-am mai zis o data, mai,<br>
+Tu-n domnie sa-ti ramâi:<br>
+Decât tara de la tine,<br>
+Iau mai bine<br>
+T;ari vecine<br>
+De la limbile straine,<br>
+Dar nevasta vreau de-o vita:<br>
+Porumbel si porumbita!<br>
+Da-mi-o dara sa mi-o dai,<br>
+Ca de nu, amar si vai:<br>
+Soimii plâng, corbii vor râde<br>
+Între noi de ne-om ucide!<br>
+<br>
+— Taci, Stefane barbarie!<br>
+De-ar mai fi ore sa fie,<br>
+Pe Maria n-o dau tie;<br>
+Iar de-ti trebui pamânteanca,<br>
+Ia-ti muiere moldoveanca!<br>
+<br>
+— Lasa gluma, Radule,<br>
+Radule, turbatule!<br>
+Pâna-i treaba la cuvânt,<br>
+Zicu-ti eu cuvântul sfânt:<br>
+Sa ramâi tu la domnie<br>
+Si-mi da fiica-ti de sotie,<br>
+Caci simtesc un aprig dor,<br>
+Dor de falnic viitor,<br>
+Ca sa-mi faca ea fecior,<br>
+Fecior mie,<br>
+Nepot tie.<br>
+La doi domni o semintie,<br>
+Bun la sfat si bun la mâna,<br>
+Fire neaosa româna,<br>
+Din vulturul muntenesc<br>
+Cu zimbrul moldovenesc;<br>
+Si de-i vrea tu, de nu-i vrea,<br>
+Eu ma jur c-o fi a mea!…<br>
+<br>
+IV<br>
+<br>
+Lumea-i lume; vremea trece,<br>
+Iat-o luna, iata zece,<br>
+Iata c-a trecut un an.<br>
+<br>
+La Suceava-i bucurie<br>
+C-a facut doamna Marie,<br>
+A facut un baietan.<br>
+<br>
+Creasca mândru cât e bradul,<br>
+Ca-i nepot lui voda Radu<br>
+Si-i fecior al lui Stefan!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Bogdan Petriceicu Haşdeu
+* **Temă:** frate, tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

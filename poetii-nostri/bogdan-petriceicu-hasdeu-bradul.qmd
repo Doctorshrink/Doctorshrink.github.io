@@ -1,0 +1,61 @@
+---
+title: "Bradul"
+subtitle: "Bogdan Petriceicu Haşdeu"
+author: "Doctor Shrink"
+date: "2026-12-08"
+categories: [poezie, spoken-word, codru]
+image: "../images/themes/codru.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/s8Oo1MBFc7Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Cand arde soarele de mai,<br>
+Cand vantul iernii geme,<br>
+Maretul brad, pe-naltul plai,<br>
+Sta verde-n orice vreme.<br>
+<br>
+O radacina de colos,<br>
+Si-a sfredelit in stanca,<br>
+Si de pe stanca, maiestuos,<br>
+Mai sfredeleste inca !<br>
+<br>
+De mult cu blocul de granit,<br>
+El s-a facut totuna,<br>
+Si pe-amandoi, necontenit,<br>
+Ii zguduie furtuna.<br>
+<br>
+Si lemn si piatra la un loc,<br>
+Verdeata-i ne-ntrerupta;<br>
+Aspira ger, indura foc,<br>
+Cu trasnetul se lupta !<br>
+<br>
+La piept cu viforul turbat,<br>
+La cap cu norul rece,<br>
+De-atatia ani nestramutat,<br>
+El tot asa petrece.<br>
+<br>
+De-ar fi sa-i dati in vai adanci,<br>
+Odihna dezmierdata,<br>
+Rapindu-i viscole si stanci,<br>
+L-ati omori pe data !<br>
+<br>
+Cand arde soarele de mai,<br>
+Cand vantul iernii geme,<br>
+Maretul brad, pe-naltul plai,<br>
+Sta verde-n orice vreme.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Bogdan Petriceicu Haşdeu
+* **Temă:** codru
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

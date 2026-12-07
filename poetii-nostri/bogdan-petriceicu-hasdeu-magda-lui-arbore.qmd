@@ -1,0 +1,106 @@
+---
+title: "Magda lui Arbore"
+subtitle: "Bogdan Petriceicu Haşdeu"
+author: "Doctor Shrink"
+date: "2026-12-08"
+categories: [poezie, spoken-word, tata]
+image: "../images/themes/tata.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Ftxblzm0hgs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Ranit pan&#x27; la moarte, cu sabia-n mana<br>
+<br>
+Fu hatmanul Arbure prins;<br>
+<br>
+Ducandu-l departe la hoarda pagana,<br>
+<br>
+Dispare tatarul invins.<br>
+<br>
+Pe campul izbandei stau corturi intinse<br>
+<br>
+Voinicii cu domnul lor band;<br>
+<br>
+De hatmanul Arbure vorba se-ncinse:<br>
+<br>
+Jelea fiecare pe rand!<br>
+<br>
+Dar voda se scoala aprins de manie:<br>
+<br>
+“Lasati bocituri de copii!<br>
+<br>
+Vitezi ca si dansul avem noi o mie,<br>
+<br>
+O mie si sute de mii!<br>
+<br>
+Intreaga Moldova de hatmani e plina.<br>
+<br>
+D-un chip, d-o faptura, d-un os!<br>
+<br>
+Vazut-ati, la naiba, o muma romana<br>
+<br>
+Sa creasca un fiu ticalos?<br>
+<br>
+Atunci Romania se sterge din lume,<br>
+<br>
+Cand tara-i din Pont in Carpati<br>
+<br>
+In stare va fi sa-i insire anume<br>
+<br>
+Pe cei ce-s nascuti imparati!”<br>
+<br>
+“Asa sa traiesti!“ ii raspunde deodata,<br>
+<br>
+Sosit p-un calut tataresc,<br>
+<br>
+Un tanar cu frageda voce de fata<br>
+<br>
+Vibrand dintr-un chip ingeresc.<br>
+<br>
+E fiica lui Arbure, care-n bataie<br>
+<br>
+Pe hatman l-a fost insotit,<br>
+<br>
+Lucind printre cete ca luna balaie<br>
+<br>
+Pe cerul de nori invalit.<br>
+<br>
+Cand Magda vazuse pe falnicu-i tata<br>
+<br>
+Cazut sub o droaie de rani,<br>
+<br>
+Plapanda fecioara ca fiara turbata<br>
+<br>
+Izbea si musca pe pagani.<br>
+<br>
+Acuma l-a tarei serbare venita,<br>
+<br>
+Ea zice: „si eu voi sa-nchin!<br>
+<br>
+Adus-am cu mine o cupa cernita:<br>
+<br>
+Turnati-mi intr-insa pelin!”<br>
+<br>
+S-arunca p-o masa, plin inca de sange,<br>
+<br>
+Un cap uricios de tatar:<br>
+<br>
+“Cand tara-i ferice, nici Magda nu plange!<br>
+<br>
+Voi bea... insa iata pahar!”
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Bogdan Petriceicu Haşdeu
+* **Temă:** tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

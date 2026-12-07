@@ -1,0 +1,39 @@
+---
+title: "Călătorind intr-un automobil confortabil"
+subtitle: "Bertolt Brecht"
+author: "Doctor Shrink"
+date: "2026-12-08"
+categories: [poezie, spoken-word, drum]
+image: "../images/themes/drum.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/hjuUT84flp0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Călătorind într-un automobil confortabil,<br>
+pe o șosea sub ploaie,<br>
+am văzut un om în zdrențe, la căderea serii,<br>
+care ne făcu semn, înclinându-se adânc, să-l luăm cu noi.<br>
+Aveam un acoperiș și aveam și loc și am trecut mai departe<br>
+și am fost auzit spunând cu o voce morocănoasă:<br>
+Nu,<br>
+nu putem lua pe nimeni.<br>
+Eram departe, pe drum, poate la o zi distanță,<br>
+când, deodată, m-am speriat de acea voce a mea,<br>
+de purtarea mea<br>
+și de toată această lume.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Bertolt Brecht
+* **Temă:** drum
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
