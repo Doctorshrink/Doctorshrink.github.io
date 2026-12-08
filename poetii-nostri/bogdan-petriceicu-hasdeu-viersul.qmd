@@ -1,0 +1,86 @@
+---
+title: "Viersul"
+subtitle: "Bogdan Petriceicu Haşdeu"
+author: "Doctor Shrink"
+date: "2026-12-09"
+categories: [poezie, spoken-word, durere]
+image: "../images/themes/durere.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wJOlcd9FWmA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Homer cânta mânia divinului Ahille,<br>
+<br>
+Şi Dante Tartarul cânta;<br>
+<br>
+Poetul, când se naşte în amărâte zile,<br>
+<br>
+Amar şi el ca lumea, nu cântă pe copile,<br>
+<br>
+Nici cupa baccanală nu-l poate îmbăta!<br>
+<br>
+Şi eu câteodată smulg harpa din tăcere,<br>
+<br>
+Când sparge muza pieptul meu,<br>
+<br>
+Căci inima zdrobită răsună prin cădere<br>
+<br>
+Şi saltă desperată în spasmuri de durere,<br>
+<br>
+Scoţând din agonie un ţipăt scurt şi greu;<br>
+<br>
+O poezie neagră, o poezie dură,<br>
+<br>
+O poezie de granit,<br>
+<br>
+Mişcată de teroare şi palpitând de ură,<br>
+<br>
+Ca vocea răguşită pe patul de tortură,<br>
+<br>
+Când o silabă spune un chin nemărginit!<br>
+<br>
+Ar fi o ironie să cânt eu flori şi stele<br>
+<br>
+În veacul nostru pe pământ,<br>
+<br>
+Când ele sunt o larvă grimată cu văpsele,<br>
+<br>
+Iar adevărul geme tempeste şi rezbele,<br>
+<br>
+Blestem, urgie, neguri, pucioasă şi mormânt!<br>
+<br>
+Lăsaţi pedestrei poze minciuna curtezană!<br>
+<br>
+Al cântului entuziasm<br>
+<br>
+Respinge veselia spoită şi vicleană,<br>
+<br>
+Când totul împrejuru-i printr-o imensă rană<br>
+<br>
+Exală din cangrenă un colosal miasm!<br>
+<br>
+Homer cânta mânia divinului Ahille,<br>
+<br>
+Şi Dante Tartarul cânta;<br>
+<br>
+Poetul, când se naşte în amărâte zile,<br>
+<br>
+Amar şi el ca lumea, nu cântă pe copile,<br>
+<br>
+Nici cupa baccanală nu-l poate îmbăta!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Bogdan Petriceicu Haşdeu
+* **Temă:** durere
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

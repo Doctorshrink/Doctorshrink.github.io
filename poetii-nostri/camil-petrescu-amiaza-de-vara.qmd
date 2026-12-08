@@ -1,0 +1,110 @@
+---
+title: "Amiază de vară"
+subtitle: "Camil Petrescu"
+author: "Doctor Shrink"
+date: "2026-12-09"
+categories: [poezie, spoken-word, caldura]
+image: "../images/themes/caldura.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/eqhHOZKAxdU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Am obosit<br>
+<br>
+Și-acum stăm lungiti pe căpițele de fân copt.<br>
+<br>
+Bolta cerului a devenit prea vastă<br>
+<br>
+Și-acoperă și hărți pe care nu le vedem,<br>
+<br>
+Privim prelung,<br>
+<br>
+De<br>
+<br>
+Pe o coastă, pârâul de frunzișuri negre care curge-n fundul văii.<br>
+<br>
+Poșta mică pe șoseaua albă,<br>
+<br>
+Bate-n prafu-n loc.<br>
+<br>
+Dar ajunge până sus și dincolo de noi,<br>
+<br>
+Material ca o salbă,<br>
+<br>
+Cu zurgălăii<br>
+<br>
+În fund,<br>
+<br>
+Depărtarea cu nori albi se-mbină,<br>
+<br>
+În aerul molatec încălzit<br>
+<br>
+Fierb mărunte ochiuri de lumină.<br>
+<br>
+Lângă noi spre stânga, sau spre dreapta,<br>
+<br>
+Și fără orânduială mai departe,<br>
+<br>
+S-au risipit afară din livezi.<br>
+<br>
+Copacii cu coroane prea puternice,<br>
+<br>
+—<br>
+<br>
+Subt ei e iarba verde și dulce ca răzoarele —<br>
+<br>
+Și cât vezi,<br>
+<br>
+Toată valea<br>
+<br>
+E acum în mod firesc o carte,<br>
+<br>
+În care-nfierbântat citește soarele.<br>
+<br>
+Rar de tot.<br>
+<br>
+Trec pe lângă noi devale.<br>
+<br>
+Pe poteca din fânețe țepoase,<br>
+<br>
+Țărani cu chip sărac<br>
+<br>
+Și talpa piciorului crăpată<br>
+<br>
+Ca o coajă aspră de copac.<br>
+<br>
+Privim aiurea,<br>
+<br>
+Tot mai tăcuți.<br>
+<br>
+Răscolitor pătrunde-n noi miros de fragi trecuți<br>
+<br>
+Și-așa cum stai culcată,<br>
+<br>
+Rupând între dinți un fir de iarbă,<br>
+<br>
+Ți se văd sănii albi strânși între coate.<br>
+<br>
+Lumina prinde tot mai mult să fiarbă<br>
+<br>
+Ca un motan și-ascute acele un mărăcine<br>
+<br>
+Și nu pricep<br>
+<br>
+De ce te arde soarele mai mult pe ține.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Camil Petrescu
+* **Temă:** caldura
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,66 @@
+---
+title: "La moartea vecinului de pat"
+subtitle: "Camil Baltazar"
+author: "Doctor Shrink"
+date: "2026-12-09"
+categories: [poezie, spoken-word, moarte]
+image: "../images/themes/moarte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/cwbETozYgG8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Aseară mi-a murit vecinul de pat,<br>
+<br>
+Acum odihnește în capelă,<br>
+<br>
+În straie albe stângaci îmbrăcat.<br>
+<br>
+Bolnavii care au venit să-l vădă.<br>
+<br>
+L-au compătimit, cu ochi tăcuți, și-apoi smerit,<br>
+<br>
+S-au strecurat pe ușa capelei,<br>
+<br>
+Temându-se ca mortul să nu le spuie<br>
+<br>
+Că nu mai au nici ei mult de trăit.<br>
+<br>
+Cum am rămas singur cu prietenul, care în nopți de veghe<br>
+<br>
+În liniști de seamă,<br>
+<br>
+Mi-a cuvântat, cu grai bun de frate,<br>
+<br>
+De-nsănătoșire și de mamă,<br>
+<br>
+Am îndepărtat giulgiul, să-l mai văd o dată,<br>
+<br>
+În lumina tăcută a dimineții de iarnă,<br>
+<br>
+Care-mpânzise, domol, odaia toată.<br>
+<br>
+Și-așa m-a durut cum dormea întins.<br>
+<br>
+Cu chipul fără urmă de dojană,<br>
+<br>
+sărac și umil,<br>
+<br>
+că m-a podidit tusa.<br>
+<br>
+Și-am plâns încet, cu mâinile la ochi, ca un copil.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Camil Baltazar
+* **Temă:** moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

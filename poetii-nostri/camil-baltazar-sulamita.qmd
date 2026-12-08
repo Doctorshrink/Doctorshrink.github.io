@@ -1,0 +1,60 @@
+---
+title: "Sulamita"
+subtitle: "Camil Baltazar"
+author: "Doctor Shrink"
+date: "2026-12-09"
+categories: [poezie, spoken-word, tata]
+image: "../images/themes/tata.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/58pbIS02WTU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+I<br>
+<br>
+— în via în care își suie<br>
+<br>
+brațe lungi de vise peste garduri<br>
+<br>
+și cu sânge de ciorchine se stropise,<br>
+<br>
+așteptatu-te-am în smirne și în narduri.<br>
+<br>
+Neagră sunt, o, rege, însă țâțele-amândouă crescute în fierbintele-amarul gust, rotunde-n feciorescul lor olocaust, așteaptă mâinile-ți, ca dimineți de rouă.<br>
+<br>
+Și trupul tău l-aștept cu umbră lungă, trupu-mi, umbra trupului să ți-o ajungă.<br>
+<br>
+Neagră sunt și pulpa mea de smoală,<br>
+<br>
+Șoldul, cald caval și umerii lăute ; m-aș da ție toată goală, fericită în simțirea coapselor durute.<br>
+<br>
+Neagră sunt, o, rege, însă<br>
+<br>
+niciuna din fecioarele podgoriilor din<br>
+<br>
+En-ghadi, tremurând în despletirea dragostei, și plânsă, mai cald și mai nevinovat de tine nu s-o alipi.<br>
+<br>
+Duce-te-oi în casa maicii mele, pat de mușchi ți-oi face, chiparoși și ierbi ; te-oi adulmeca în sfiiciune și smerenii grele, cum adulmeci sperioșii cerbi.<br>
+<br>
+Capul tău va odihni pre lângă<br>
+<br>
+gâtul cu șerpi calzi, apoi<br>
+<br>
+s-or închide, leneși, ochii tăi amândoi<br>
+<br>
+între țâța mea dreaptă și țâța mea stângă!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Camil Baltazar
+* **Temă:** tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

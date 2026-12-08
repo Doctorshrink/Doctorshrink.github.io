@@ -1,0 +1,74 @@
+---
+title: "Drumul - traducere V.Bragagiu"
+subtitle: "Boris Pasternak"
+author: "Doctor Shrink"
+date: "2026-12-09"
+categories: [poezie, spoken-word, drum]
+image: "../images/themes/drum.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QMjUVrd4sLM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Prin văi, când pe terasamente,<br>
+<br>
+Când după cotitură drept<br>
+<br>
+Tot șerpuiește drumu-n lente<br>
+<br>
+Spre înaintele-i direct.<br>
+<br>
+Cu legile de perspective<br>
+<br>
+Pe lângă câmp alăturat<br>
+<br>
+În unduiri imperative<br>
+<br>
+Necolbuit, neînmuiat.<br>
+<br>
+Când peste dambă se înalță<br>
+<br>
+Spre iaz n-a tras măcar pieziș<br>
+<br>
+Unde rățuște după rață<br>
+<br>
+Îl taie-acum în curmeziș.<br>
+<br>
+Când ocolește lângă pante,<br>
+<br>
+Pieptiș în munte ca proscris<br>
+<br>
+Iarăși în sus și mai departe<br>
+<br>
+Cum numai vieții este scris.<br>
+<br>
+Prin locuri vechi, prin timpii tineri,<br>
+<br>
+Prin mii de fantasmagorii,<br>
+<br>
+Peste obstacole, susțineri<br>
+<br>
+El țelurile-și poartă vii.<br>
+<br>
+Iar țelul e: c-aici, că-n zare<br>
+<br>
+De a trăi trecând acum<br>
+<br>
+Cum se animă-o depărtare<br>
+<br>
+Cu-ncheieturile de drum.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Boris Pasternak
+* **Temă:** drum
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
