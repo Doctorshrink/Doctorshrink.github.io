@@ -1,0 +1,72 @@
+---
+title: "Condeiul de lacrimi"
+subtitle: "Cassian Maria Spiridon"
+author: "Doctor Shrink"
+date: "2026-12-10"
+categories: [poezie, spoken-word, lacrimi]
+image: "../images/themes/lacrimi.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wiiu0N55FY0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+marea sub rece fulgerare de nori<br>
+<br>
+talaz cu talaz<br>
+<br>
+împinge temerarii purtători<br>
+<br>
+de pînze/ parapante/ skateboarduri<br>
+<br>
+surferi<br>
+<br>
+sub vîntul ce suflă<br>
+<br>
+precum un Boreas nordic<br>
+<br>
+constant/ nemilos<br>
+<br>
+în fireasca lui detaşare<br>
+<br>
+de trecerea noastră/ fără sfîrşit<br>
+<br>
+muritoare<br>
+<br>
+stă/ val după val<br>
+<br>
+credinciosul aer<br>
+<br>
+marea dă ascultare la tălpile noastre/<br>
+<br>
+înspumată<br>
+<br>
+cui foloseşte condeiul de lacrimi<br>
+<br>
+al Lunii<br>
+<br>
+şi coarnele pline de aur<br>
+<br>
+din care berbecul astral<br>
+<br>
+loveşte<br>
+<br>
+loveşte<br>
+<br>
+ritmat<br>
+<br>
+ca bătăile inimii
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cassian Maria Spiridon
+* **Temă:** lacrimi
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

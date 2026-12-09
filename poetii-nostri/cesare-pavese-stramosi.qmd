@@ -1,0 +1,78 @@
+---
+title: "Strămoşi"
+subtitle: "Cesare Pavese"
+author: "Doctor Shrink"
+date: "2026-12-10"
+categories: [poezie, spoken-word, tara, tata]
+image: "../images/themes/tara.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/X5OM7py16Jo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Uluit de lume am ajuns la o vârstă<br>
+când mă luam la harţă şi plângeam de unul singur.<br>
+Să asculţi cum vorbesc bărbaţi şi femei<br>
+neştiind ce să răspunzi, nu-i o mare plăcere.<br>
+Dar a trecut şi asta; nu mai sunt singur<br>
+şi, de nu ştiu să răspund, ştiu să mă lipsesc de răspuns.<br>
+Mi-am găsit tovarăşi, găsindu-mă pe mine însumi.<br>
+<br>
+Am aflat că, înainte de a mă naşte, am trăit<br>
+totdeauna în oameni voinici, stăpâni pe ei<br>
+şi nici unul nu ştia să răspundă şi toţi erau calmi.<br>
+Doi cumnaţi au deschis o prăvălie - cea dintâi avere<br>
+din familia noastră - iar cel străin era serios,<br>
+socotit, necruţător şi meschin: o femeie.<br>
+Celălalt, de-al nostru, în prăvălie citea romane<br>
+- la ţară asta însemna mult - iar de intrau muşterii,<br>
+îl auzeau răspunzînd scurt<br>
+că zahăr nu este, pucioasă nici atât<br>
+şi că toate s-au terminat. Mai târziu s-a întâmplat însă<br>
+ca tocmai el să dea o mână de-ajutor cumnatului falit.<br>
+<br>
+Cu gândul la oamenii-aceştia mă simt mai puternic<br>
+decât uitîndu-mă în oglindă şi îndreptîndu-mi umerii,<br>
+ori schimonosindu-mi buzele într-un surâs solemn.<br>
+Cândva, un bunic, în vremi de demult,<br>
+înşelat fiind de un consătean<br>
+şi-a săpat singur via - vara -<br>
+ca să vadă o treabă bine făcută. Astfel<br>
+am trăit dintotdeauna, şi-ntotdeauna am avut<br>
+chipul neşovăielnic şi-am plătit muncind.<br>
+<br>
+Iar femeile nu contează în familie.<br>
+Vreau să spun că la noi femeile stau acasă,<br>
+ne aduc pe lume şi nu scot o vorbă,<br>
+nu preţuiesc nimic şi nu rămân în amintire.<br>
+Fiecare femeie ne picură ceva nou în sânge,<br>
+dar se irosesc toate născîndu-ne, iar noi,<br>
+astfel reînnoiţi, suntem cei ce vom dăinui.<br>
+Suntem plini de metehne, de ticuri şi de spaime<br>
+- noi, bărbaţii, părinţii - careva s-a sinucis,<br>
+dar niciodată nu ne-a atins vreo ruşine,<br>
+nicicând nu vom fi femei, nicicând sclavi ai cuiva.<br>
+<br>
+Mi-am găsit şi un loc pe pământ, găsindu-mi tovarăşi:<br>
+un pământ păcătos, unde este un privilegiu<br>
+să nu faci nimic, gândindu-te la viitor.<br>
+Deoarece munca nu ni-i îndeajuns, nici mie, nici alor mei;<br>
+ştim să trudim, dar visul cel mare<br>
+al părinţilor mei, oameni de treabă, a fost să nu facă nimic.<br>
+Suntem făcuţi pentru a hoinări pe acele coline,<br>
+fără femei şi cu mâinile ţinîndu-le la spate.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cesare Pavese
+* **Temă:** tara, tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

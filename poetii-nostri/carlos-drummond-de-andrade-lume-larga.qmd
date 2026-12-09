@@ -1,0 +1,134 @@
+---
+title: "Lume largă"
+subtitle: "Carlos Drummond de Andrade"
+author: "Doctor Shrink"
+date: "2026-12-10"
+categories: [poezie, spoken-word, inima]
+image: "../images/themes/inima.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/q6vpezfR4Bg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Nu, nu e deloc mai largă inima mea decât lumea.<br>
+<br>
+E mult mai mică.<br>
+<br>
+Nici cel puțin toate durerile mele nu încap în ea.<br>
+<br>
+Iată de ce îmi place atât de mult să vorbesc despre mine.<br>
+<br>
+Iată de ce mă dezbrac,<br>
+<br>
+iată de ce mă răstesc,<br>
+<br>
+iată de ce frecventez ziarele și mă expun fără milă în librării:<br>
+<br>
+am nevoie de toate.<br>
+<br>
+Da, inima mea-i foarte mică.<br>
+<br>
+Numai astăzi văd că nu încap în ea oamenii.<br>
+<br>
+Oamenii sunt acolo afară, sunt pe stradă.<br>
+<br>
+Strada este enormă. Mare, cu mult mai mare decât mă așteptam.<br>
+<br>
+Dar nici pe stradă nu încap toți oamenii.<br>
+<br>
+Strada e mai mică decât lumea.<br>
+<br>
+Lumea e largă.<br>
+<br>
+Tu știi cât de largă-i lumea.<br>
+<br>
+Cunoști vapoare ce transportă petrol și cărți, carne și bumbac.<br>
+<br>
+Ai văzut oameni de felurite culori,<br>
+<br>
+ai văzut feluritele dureri ale oamenilor,<br>
+<br>
+tu știi cât de greu e să le înduri pe toate, să le îngrămădești<br>
+<br>
+într-un singur piept de om… fără să explodeze.<br>
+<br>
+Închide ochii și uită.<br>
+<br>
+Ascultă apa șiroind pe geamuri<br>
+<br>
+atât de molcom. Apa nu anunță nimic.<br>
+<br>
+Dar între timp ni se scurge printre degete<br>
+<br>
+foarte liniștită! și va inunda totul…<br>
+<br>
+Vor renaște oare orașele scufundate?<br>
+<br>
+Iar cei înecați – reveni-vor oare?<br>
+<br>
+Inima mea nu știe.<br>
+<br>
+Proastă, ridicolă și fragilă e inima mea.<br>
+<br>
+Numai acum descopăr<br>
+<br>
+cât de trist e să nu cunoști anumite lucruri.<br>
+<br>
+(În singurătatea mea de individ<br>
+<br>
+am uitat limbajul<br>
+<br>
+prin care comunică omenii.)<br>
+<br>
+pe vremuri ascultam îngeri,<br>
+<br>
+sonate, poeme, confesiuni patetice.<br>
+<br>
+Niciodată n-am ascultat voci de oameni.<br>
+<br>
+La drept vorbind, sunt foarte sărac.<br>
+<br>
+Pe vremuri călătoream<br>
+<br>
+prin țări imaginare, ușor de locuit,<br>
+<br>
+prin insule ce nu pun probleme, nu atât de epuizante<br>
+<br>
+încât să te ducă la sinucidere.<br>
+<br>
+Prietenii mei s-au dus spre insule.<br>
+<br>
+Insulele îl duc pe om la pierzanie.<br>
+<br>
+Câțiva dintre ei totuși se salvară și<br>
+<br>
+au adus vestea<br>
+<br>
+că lumea, lumea largă zi de zi și mai mult sporește,<br>
+<br>
+între foc și iubire.<br>
+<br>
+Deci, și inima mea se poate lărgi.<br>
+<br>
+Între iubire și foc,<br>
+<br>
+între viață și foc,<br>
+<br>
+inima mea crește de zece metri și explodează.<br>
+<br>
+–  O viață viitoare! Noi te vom crea.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Carlos Drummond de Andrade
+* **Temă:** inima
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

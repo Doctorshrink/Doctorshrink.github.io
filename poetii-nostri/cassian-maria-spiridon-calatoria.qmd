@@ -1,0 +1,68 @@
+---
+title: "Călătoria"
+subtitle: "Cassian Maria Spiridon"
+author: "Doctor Shrink"
+date: "2026-12-10"
+categories: [poezie, spoken-word, drum]
+image: "../images/themes/drum.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/SskZm2r4K9E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+ne pregătim de drum<br>
+<br>
+adunăm în valize necesarul<br>
+<br>
+pentru noi doi/ mai ales pentru ei<br>
+<br>
+cei pentru care are loc călătoria<br>
+<br>
+ne mişcăm<br>
+<br>
+încă păşim pe străzile urbei natale<br>
+<br>
+(natală să fie!<br>
+<br>
+totuşi/ aici am strigat prima oară<br>
+<br>
+am înghiţit prima gură de aer)<br>
+<br>
+nu-i departe clipa<br>
+<br>
+cînd nava îşi va lua zborul<br>
+<br>
+pînă atunci<br>
+<br>
+din toate ce viaţa mea/ viaţa noastră<br>
+<br>
+adună<br>
+<br>
+nimic nu se schimbă<br>
+<br>
+primăvara ne însoţeşte cu întreaga mireasmă<br>
+<br>
+a anotimpului<br>
+<br>
+rulăm către locul unde credem<br>
+<br>
+că viaţa îşi are un sens<br>
+<br>
+soarele răsare/ la orele ştiute<br>
+<br>
+ale echinocţiului
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cassian Maria Spiridon
+* **Temă:** drum
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

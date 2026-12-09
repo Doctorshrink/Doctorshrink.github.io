@@ -1,0 +1,50 @@
+---
+title: "Rugăminte"
+subtitle: "Carmen Sylva"
+author: "Doctor Shrink"
+date: "2026-12-10"
+categories: [poezie, spoken-word, mama]
+image: "../images/themes/mama.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/R5-8fqO46R8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Mai ia-mă-n poală, mamă dragă,<br>
+<br>
+Că-i noapte-acum de tot,<br>
+<br>
+Şi-aşa-i de lung şi larg iatacul –<br>
+<br>
+Mi-e somn de nu mai pot.<br>
+<br>
+Să-mi cânţi şi cântecul de-aseară,<br>
+<br>
+Să-mi spui şi basme-apoi<br>
+<br>
+Cu zmei, să ne zbârlim iar, mamă,<br>
+<br>
+De frică amândoi.<br>
+<br>
+Şi când mi s-or închide ochii,<br>
+<br>
+Uşor tu să mă pui<br>
+<br>
+În pat, cum faci când stând plecată<br>
+<br>
+Zici: puiul mamei, pui!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Carmen Sylva
+* **Temă:** mama
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

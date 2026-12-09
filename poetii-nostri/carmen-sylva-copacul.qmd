@@ -1,0 +1,66 @@
+---
+title: "Copacul"
+subtitle: "Carmen Sylva"
+author: "Doctor Shrink"
+date: "2026-12-10"
+categories: [poezie, spoken-word, codru]
+image: "../images/themes/codru.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/e9wJBc_srDE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Caldul soare-al verii ţese-acum ferice<br>
+<br>
+Fire lungi prin aer, tort de-argint curat;<br>
+<br>
+Bate-o dulce boare câmpu-nrourat<br>
+<br>
+Legănând prin lanuri aurul din spice.<br>
+<br>
+Frunzele gătite ca de sărbători<br>
+<br>
+Râd, pe spate vesel capul şi-l aruncă –<br>
+<br>
+Un copac, el singur, gol de tot pe luncă<br>
+<br>
+Stă-ntr-atâta lume de cântări şi flori.<br>
+<br>
+N-are bucurie nici de vânt şi ploae,<br>
+<br>
+Nici de cânt de paseri, nici de cuib cu pui;<br>
+<br>
+Din podoaba-ntreagă a vieţii lui<br>
+<br>
+Nu-i rămase bietul nici măcar o foae.<br>
+<br>
+Ce ruşine, Doamne! Cât de bucuros<br>
+<br>
+Tu te-ai duce, duce să te-ascunzi departe<br>
+<br>
+Prin pustii cu neguri, printre stânci deşarte,<br>
+<br>
+Ori să vie vântul să te-azvârle jos.<br>
+<br>
+Dar el stă, sărmanul, stă-nrădăcinat –<br>
+<br>
+Iată vie-un fulger şi-o să mori! Nu plânge!<br>
+<br>
+Nu! Veni furtuna, vai, numai spre-a frânge<br>
+<br>
+Crengi din el, lăsându-l şi mai ruşinat!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Carmen Sylva
+* **Temă:** codru
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
