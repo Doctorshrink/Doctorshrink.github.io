@@ -1,0 +1,194 @@
+---
+title: "Jeu d’Amour (Romeo şi Julieta)"
+subtitle: "Cezar Ivănescu"
+author: "Doctor Shrink"
+date: "2026-12-12"
+categories: [poezie, spoken-word, moarte, suflet]
+image: "../images/themes/moarte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3-W-pW1Skvw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+!atîta doar, m-au fermecat<br>
+<br>
+buzele tale, pelerine,<br>
+<br>
+şi-n somnul Morţii m-au culcat<br>
+<br>
+cu tine-alăturea de mine,<br>
+<br>
+şi-n somnul Morţii m-au culcat<br>
+<br>
+cu tine-alăturea de mine!<br>
+<br>
+!mult ochii mei au lăcrimat,<br>
+<br>
+trupul linţoliu de suspine,<br>
+<br>
+în Casa Morţii încuiat<br>
+<br>
+cu tine-alăturea de mine,<br>
+<br>
+în Casa Morţii încuiat<br>
+<br>
+cu tine-alăturea de mine!<br>
+<br>
+!cu ziduri ne-au înconjurat,<br>
+<br>
+cu groază, ură şi cu line<br>
+<br>
+vestminte line, in curat,<br>
+<br>
+pe tine, suflet, şi pe mine,<br>
+<br>
+vestminte line, in curat,<br>
+<br>
+pe tine, suflet, şi pe mine!<br>
+<br>
+!să te trezeşti nevinovat<br>
+<br>
+cu sîngele-ţi curgînd în vine<br>
+<br>
+funebru fluviu! Morţii dat<br>
+<br>
+cu tine-alăturea de mine,<br>
+<br>
+funebru fluviu! Morţii dat<br>
+<br>
+cu tine-alăturea de mine!<br>
+<br>
+!să te trezeşti împresurat<br>
+<br>
+de toată Moartea care vine,<br>
+<br>
+în somnul Morţii ne-au culcat<br>
+<br>
+cu tine-alăturea de mine,<br>
+<br>
+în somnul Morţii ne-au culcat<br>
+<br>
+cu tine-alăturea de mine!<br>
+<br>
+!atîta doar au învăţat<br>
+<br>
+buzele tale sibiline:<br>
+<br>
+ne-au omorît şi ne-au culcat<br>
+<br>
+cu tine-alăturea de mine,<br>
+<br>
+ne-au omorît şi ne-au culcat<br>
+<br>
+cu tine-alăturea de mine!<br>
+<br>
+!atîta doar ne-au învăţat,<br>
+<br>
+atîta ştiu morminţii bine,<br>
+<br>
+ne-au omorît şi ne-au culcat<br>
+<br>
+cu tine-alăturea de mine,<br>
+<br>
+ne-au omorît şi ne-au culcat<br>
+<br>
+cu tine-alăturea de mine!<br>
+<br>
+!neînceput s-a încheiat<br>
+<br>
+totul şi totul nu ştim cine<br>
+<br>
+l-a preursit şi ne-a lăsat<br>
+<br>
+cu tine-alăturea de mine,<br>
+<br>
+l-a preursit şi ne-a lăsat<br>
+<br>
+cu tine-alăturea de mine!<br>
+<br>
+!cine aici ne-a îndrumat<br>
+<br>
+făpturile-ne angeline?<br>
+<br>
+ne-au omorît şi ne-au culcat<br>
+<br>
+cu tine-alăturea de mine,<br>
+<br>
+ne-au omorît şi ne-au culcat<br>
+<br>
+cu tine-alăturea de mine!<br>
+<br>
+!singur doar crinul înălţat<br>
+<br>
+la gura Morţii încă ţine<br>
+<br>
+farmecul ce ne-a fermecat<br>
+<br>
+pe mine, suflet, şi pe tine,<br>
+<br>
+farmecul ce ne-a fermecat<br>
+<br>
+pe mine, suflet, şi pe tine!<br>
+<br>
+!singur doar crinul înălţat<br>
+<br>
+petalele-şi închide-n sine<br>
+<br>
+cu-un farmec ce ne-a fermecat<br>
+<br>
+cu tine-alăturea de mine,<br>
+<br>
+cu-un farmec ce ne-a fermecat<br>
+<br>
+cu tine-alăturea de mine!<br>
+<br>
+!poate că sufletu-ţi plecat<br>
+<br>
+cu-al meu n-o să se învecine<br>
+<br>
+nicicînd de-acum: ţi-am sărutat<br>
+<br>
+buzele tale pelerine,<br>
+<br>
+nicicînd de-acum: ţi-am sărutat<br>
+<br>
+buzele tale pelerine!<br>
+<br>
+!fie deci binecuvîntat<br>
+<br>
+sicriul Morţii ce ne ţine<br>
+<br>
+căci pentru-o clipă te-am aflat,<br>
+<br>
+aievea, suflete, pe tine,<br>
+<br>
+căci pentru-o clipă te-am aflat<br>
+<br>
+aievea, suflete, pe tine!<br>
+<br>
+!în suferinţa cărnii-am stat<br>
+<br>
+ca Moartea să mă învenine,<br>
+<br>
+să-mi aflu sufletul, aflat<br>
+<br>
+plin de parfum cum crinul plin e,<br>
+<br>
+să-mi aflu sufletul, aflat<br>
+<br>
+plin de parfum cum crinul plin e!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cezar Ivănescu
+* **Temă:** moarte, suflet
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

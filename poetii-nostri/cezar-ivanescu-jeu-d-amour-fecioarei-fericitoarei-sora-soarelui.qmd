@@ -1,0 +1,54 @@
+---
+title: "Jeu d’amour (Fecioarei Fericitoarei Sora Soarelui)"
+subtitle: "Cezar Ivănescu"
+author: "Doctor Shrink"
+date: "2026-12-12"
+categories: [poezie, spoken-word, frate, suflet]
+image: "../images/themes/frate.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3xPk3kd4Mkw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+!cei care se iubesc n-au voie să se vadă,<br>
+<br>
+să-şi uite Chipul lor, să-şi uite Sufletul,<br>
+<br>
+cei care se iubesc n-au voie să mai creadă<br>
+<br>
+că-n veci vor sta din nou alăturea-ndestul,<br>
+<br>
+cei care se iubesc n-au voie să se vadă,<br>
+<br>
+să-şi uite Chipul lor, să-şi uite Sufletul!<br>
+<br>
+!cei care se iubesc n-au voie să se-ncreadă<br>
+<br>
+nici unul altuia, un suflet incredul<br>
+<br>
+ca umbra altui chip în umbră-o să le şadă<br>
+<br>
+să-şi uite Chipul lor, să-şi uite Sufletul,<br>
+<br>
+cei care se iubesc n-au voie să se vadă,<br>
+<br>
+să-şi uite Chipul lor, să-şi uite Sufletul!<br>
+<br>
+!cei care se iubesc n-au voie să se vadă,<br>
+<br>
+să-şi uite Chipul lor, să-şi uite Sufletul!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cezar Ivănescu
+* **Temă:** frate, suflet
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

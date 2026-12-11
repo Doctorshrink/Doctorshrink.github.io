@@ -1,0 +1,278 @@
+---
+title: "Carnavalul"
+subtitle: "Cezar Bolliac"
+author: "Doctor Shrink"
+date: "2026-12-12"
+categories: [poezie, spoken-word, casa, tata]
+image: "../images/themes/casa.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/9cXLdNgJBzo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+I<br>
+<br>
+Începe carnavalul! şi-n salele bogate<br>
+<br>
+Se cerc artişti şi muzici plăceri mai noi s-arate,<br>
+<br>
+În nouă veselii!<br>
+<br>
+O! ce de griji acuma la nouă toalete!<br>
+<br>
+Ce visuri dulci, frumoase, în junele cochete!<br>
+<br>
+Ce mii de bucurii!<br>
+<br>
+Fetiţa tot visează la flori, l-a ei ghirlantă,<br>
+<br>
+La gaza cea subţire, la rochia-i elegantă<br>
+<br>
+Şi la ai ei cercei;<br>
+<br>
+Gândeşte la răspunsuri, la graţii, la cuvinte;<br>
+<br>
+Îşi râde în oglindă de loc ce-şi pune-n minte<br>
+<br>
+Ceva ce-i place ei.<br>
+<br>
+Corsetul aci-şi pune; îşi cearcă iar rochiţa,<br>
+<br>
+Pandlica care-o prinde, - săracă copiliţa!<br>
+<br>
+Viaţa-i e romanţ!<br>
+<br>
+O! cât a să mai joace! Ce bine a să-i vie<br>
+<br>
+Şi păr şi rochi, pandlice, buchet de iasomie<br>
+<br>
+La sol în contra-danţ!<br>
+<br>
+Mulţime de machine prin case de neveste!<br>
+<br>
+Fămei şi croitorii abia le prinzi de veste<br>
+<br>
+Când vin, când se strecor!<br>
+<br>
+Părinţii schimbă cifre în foile de zestre;<br>
+<br>
+Galanţii-n neastâmpăr citesc pe sub ferestre<br>
+<br>
+Bileturi dulci d-amor.<br>
+<br>
+O! câte case nouă şi câte case sparte!<br>
+<br>
+Ce visuri îşi mai face bătrâni şi juni în parte<br>
+<br>
+În lungul carnaval!<br>
+<br>
+Tot fierbe-n capitală! şi lumea îşi propune<br>
+<br>
+Un lanţ de fericire, un şir de lucruri bune<br>
+<br>
+De la întâiul bal!<br>
+<br>
+Voi, câţi vă râde soarta! gândiţi că-n aste zile<br>
+<br>
+Stau sub pământuri, ocne, prin temniţi şi exile<br>
+<br>
+Atâţi nevinovaţi,<br>
+<br>
+Pe care pizma, ura şi neagra calomnie<br>
+<br>
+I-au părăsit cruzimei, şi oarba tiranie<br>
+<br>
+Îi ia necercetaţi!<br>
+<br>
+II<br>
+<br>
+Când armăsarii voştri, cu coama lor pletoasă,<br>
+<br>
+Alerg şi scapăr iute p-o gheaţă-alunecoasă,<br>
+<br>
+Ca fulger, ca năluc;<br>
+<br>
+Şi lângă drumul vostru, - o! tremură în cale<br>
+<br>
+Un biet bătrân ca iarna, cu piept, picioare goale,<br>
+<br>
+Flămând şi fără suc;<br>
+<br>
+S-opreşte, -şi ia căciula, spre voi mâna întinde,<br>
+<br>
+Şi trista lui cătare în rugă se aprinde<br>
+<br>
+Văzând că nu-l vedeţi;<br>
+<br>
+Şi tremurându-i barba, spre ceruri mormăieşte;<br>
+<br>
+Când sania din urmă de ziduri îl striveşte;<br>
+<br>
+Voi treceţi şi râdeţi!<br>
+<br>
+Nebunilor ce sunteţi! Vă pare că e o glumă<br>
+<br>
+Un cap strivit de ziduri, un om ce se consumă<br>
+<br>
+De foame şi de frig!<br>
+<br>
+Vă pare că e glumă când cruntă disperarea<br>
+<br>
+Şi ţintă către ceruri; - vă râdeţi voi de starea<br>
+<br>
+Victimelor ce strig:<br>
+<br>
+.....................................<br>
+<br>
+.....................................<br>
+<br>
+III<br>
+<br>
+Când o căldură dulce, samururi, catifele,<br>
+<br>
+Sub draperii bogate de stofe, de dantele,<br>
+<br>
+V-adoarme p-un divan;<br>
+<br>
+Când mii lumini ascunse în lampe colorate<br>
+<br>
+Resfrâng şi vă-nmulţeşte-n oglinzile-ardicate<br>
+<br>
+De jos până-n tavan;<br>
+<br>
+Ş-o copiliţă dulce, râzândă, graţioasă,<br>
+<br>
+În reverenţe intră uşoară şi frumoasă<br>
+<br>
+Ca şi un îngeraş, -<br>
+<br>
+Şi după ea un june măreţ, voios şi tare,<br>
+<br>
+Cu faţa vie, plină, cu fruntea-ntinsă, mare,<br>
+<br>
+Şi şed p-un scăunaş;<br>
+<br>
+Când vă vedeţi într-înşii pre voi miniatură,<br>
+<br>
+Şi gest, organ, accente, oricare a lor trăsură<br>
+<br>
+E-a voastră, - îi iubiţi!<br>
+<br>
+Îşi vede muma soţul, şi tata iar soţia;<br>
+<br>
+Şi ştiţi c-aveţi mijloace, vă iartă avuţia<br>
+<br>
+Să-i faceţi fericiţi;<br>
+<br>
+Oare gândiţi atuncea că poate-n altă casă<br>
+<br>
+Au doi bătrâni o fată, tot astfel de frumoasă,<br>
+<br>
+Dar e trăită rău;<br>
+<br>
+Şi plâng, căci mâine poate copila o s-apuce<br>
+<br>
+O cale... n-au de hrană; şi viaţa este dulce,<br>
+<br>
+C-aşa va Dumnezeu.<br>
+<br>
+IV<br>
+<br>
+Când cina vă aşteaptă în sala de mâncare,<br>
+<br>
+Şi-n giurul vostru vase cu flori mirositoare<br>
+<br>
+Vă-mbată de miros;<br>
+<br>
+Când ochii vi se pierde pe mese încărcate<br>
+<br>
+D-argint, de porţelane, cristale tot-săpate,<br>
+<br>
+C-un viu foc luminos;<br>
+<br>
+Şi când pe masa voastră cea plină de legume<br>
+<br>
+Ce globu-ntreg produce, d-esenţe şi de spume,<br>
+<br>
+De vinuri spumegând,<br>
+<br>
+Vedeţi îndestularea ce cară, grămădeşte,<br>
+<br>
+Ş-un şir de servi în prajmă ce-alerg, vă ocoleşte<br>
+<br>
+Punând şi ardicând;<br>
+<br>
+Atunci, atunci gândit-aţi că lângă casa voastră<br>
+<br>
+Este-o căsuţă veche şi spartă, mică, proastă;<br>
+<br>
+Şi crivăţu luând<br>
+<br>
+Hârtia din ferestre, un viscol o petrece,<br>
+<br>
+Bagă în ea zăpada; e frig într-însa, rece,<br>
+<br>
+Căci toată e în vânt!<br>
+<br>
+Gândit-aţi vre o dată c-aci-n astă cocioabă,<br>
+<br>
+O văduvă săracă, bolnavă, goală, slabă,<br>
+<br>
+Cu şase copilaşi,<br>
+<br>
+Stau în ocol pre vatra abia cu un tăciune!<br>
+<br>
+L-e frig, l-e somn, l-e foame şi pic de slăbiciune,<br>
+<br>
+O, mult sunt drăgălaşi!<br>
+<br>
+Când unul dintre dânşii ardic-o mânuşiţă<br>
+<br>
+Scuţ roşie ca racu, şi-i zice: &quot;Măiculiţă,<br>
+<br>
+Te scoal&#x27;, nu mai dormi!<br>
+<br>
+N-e frig şi ne e foame; te scoal&#x27;! fă focu mare!<br>
+<br>
+Dă-mi pâine! Pune masa!&#x27; şi ea,-n delir, tresare!<br>
+<br>
+Nu poate a-i mai minţi.<br>
+<br>
+Se scoală,-şi smulge părul şi iese pe zăpadă,<br>
+<br>
+Şi vede casa voastră în veci tot în paradă,<br>
+<br>
+În veci în veselii:<br>
+<br>
+Ferestrile-ndoite ce crapă de lumină<br>
+<br>
+Şi vesela-vă umbră râzândă, dulce, lină,<br>
+<br>
+Săltând în bucurii...<br>
+<br>
+Curând! Daţi în genunche! Uitaţi! O! piară slava!<br>
+<br>
+Blăstemele s-azvârlă, precum s-azvârlă lava<br>
+<br>
+Ce-o varsă un vulcan!<br>
+<br>
+O! Tremuraţi! căci glasu-i în ceruri e puternic!<br>
+<br>
+Mai greu decât sentinţa cu care un nemernic<br>
+<br>
+Striveşte un sărman!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cezar Bolliac
+* **Temă:** casa, tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

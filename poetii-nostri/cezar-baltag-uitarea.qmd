@@ -1,0 +1,62 @@
+---
+title: "Uitarea"
+subtitle: "Cezar Baltag"
+author: "Doctor Shrink"
+date: "2026-12-12"
+categories: [poezie, spoken-word, amintire]
+image: "../images/themes/amintire.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/OoVuwg-05co" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+A fost un om<br>
+<br>
+care era eu însumi.<br>
+<br>
+Eu merg în locul lui.<br>
+<br>
+Și cel ce merge-n mine este golul.<br>
+<br>
+Privește încet acolo unde<br>
+<br>
+punctul țipă de lipsă de alb<br>
+<br>
+și ziua își<br>
+<br>
+caută seara și seara lipsește<br>
+<br>
+și somnul se devoră pe sine<br>
+<br>
+și nu adoarme<br>
+<br>
+și un deal lacom își tot înghite malurile.<br>
+<br>
+Oarbă se deschide soarelui<br>
+<br>
+cucuta nepăsătoare:<br>
+<br>
+Doamne, sunt nebună, nu poate fi adevărat,<br>
+<br>
+aici am fost eu, aici a fost drumul,<br>
+<br>
+femeia care își toarce părul<br>
+<br>
+la malul unui fluviu<br>
+<br>
+e marginea.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cezar Baltag
+* **Temă:** amintire
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,84 @@
+---
+title: "Plimbarea"
+subtitle: "Cezar Ivănescu"
+author: "Doctor Shrink"
+date: "2026-12-12"
+categories: [poezie, spoken-word, mama]
+image: "../images/themes/mama.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/AXv_3d4VvPg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+! trecea spirituală ca demența, când s-a apropiat<br>
+<br>
+și-am mirosit-o ca o pasăre frumusețea ei<br>
+<br>
+imposibilă te făcea să aluneci, văzul n-o putea<br>
+<br>
+pătrunde, și-o asemenea frumusețe, îți dădeai seama<br>
+<br>
+nu era făcută pentru iubire - credința<br>
+<br>
+în alt decât în frumusețea ei ar fi urâțit-o, zeitate<br>
+<br>
+pe care o pierzi ca pe-o ființă la hotarul propriei<br>
+<br>
+morți. ce rațiune, ce suferință, ar fi putut-o născoci?<br>
+<br>
+Maica ei e blondă, ea e brună; cu maica ei mi-am<br>
+<br>
+lipit trupul și ne-am iubit, are ochi triști... dar<br>
+<br>
+pe ea... oh, și-această insuficiență-a cărnii,<br>
+<br>
+căderea mea-n valul roșu de sânge care-mi sufocă...<br>
+<br>
+soarele devenind fierbinte în pavajul din care-mi<br>
+<br>
+culeg sângele... din nou pupilele adorm... revăzând-o<br>
+<br>
+cândva mi s-a părut urâțică și mă bucuram (murise<br>
+<br>
+în mine). oboseala. când, văzând că e vie, am urlat<br>
+<br>
+printre vânzătorii de pepeni:<br>
+<br>
+uitați-vă, plevușcă, picioarele ei se ridică precum<br>
+<br>
+brațele lui Isus ținând capul părintesc al lui<br>
+<br>
+Dumnezeu adumbrit de gene sângerând!<br>
+<br>
+iau un pumn din țărâna mamei să i-l arunc pe<br>
+<br>
+trup ca un sărut! căzând ca un țipăt de gladiator<br>
+<br>
+mort. orb în spațiul orb ce se adâncește, hostie<br>
+<br>
+îmi mângâi pieptul de un sidefiu carnal, a cărui<br>
+<br>
+existență se suge-ntr-una-n spațiul orb;<br>
+<br>
+suferă trup ! (trupul nu mai poate suferi) ca un rac roșu,<br>
+<br>
+ca un rac roșu de sânge dă inima-napoi și groaza-mi<br>
+<br>
+suge fericită mintea și groaza-mi atinge din toate<br>
+<br>
+părțile mintea...!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cezar Ivănescu
+* **Temă:** mama
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,58 @@
+---
+title: "Doina (Dor de moarte)"
+subtitle: "Cezar Ivănescu"
+author: "Doctor Shrink"
+date: "2026-12-12"
+categories: [poezie, spoken-word, dor]
+image: "../images/themes/dor.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/b4x4bXaqeYU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+!mai duceți-mă-n sicriu de ceață,<br>
+<br>
+mai duceți-mă-n sicriu de fum,<br>
+<br>
+sufletul meu vecinic nu se-nvață<br>
+<br>
+cu-ngreita inimă de-acum,<br>
+<br>
+mai duceți-mă-n sicrie, îngeri,<br>
+<br>
+mai duceți-mă-n sicrii de foc,<br>
+<br>
+m-am hrănit de scrîsnete și plîngeri<br>
+<br>
+plin mi-s de pustiu și nenoroc!<br>
+<br>
+!rob unei științe vechi, maithuna,<br>
+<br>
+floarea mea de carne, liturghii<br>
+<br>
+luminate Soarele și Luna<br>
+<br>
+ți-au turnat în floarea cărnii vii,<br>
+<br>
+Clara mea Lumină, Sunyatha,<br>
+<br>
+către tine vin, în tine-am fost,<br>
+<br>
+ictus blînd mă vei scăpa de Roata<br>
+<br>
+vietuirilor fără de rost!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cezar Ivănescu
+* **Temă:** dor
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
