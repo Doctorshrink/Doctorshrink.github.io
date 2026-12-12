@@ -1,0 +1,44 @@
+---
+title: "Moartea săracilor"
+subtitle: "Charles Baudelaire"
+author: "Doctor Shrink"
+date: "2026-12-13"
+categories: [poezie, spoken-word, moarte]
+image: "../images/themes/moarte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/mb58tSKGU6E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Doar moartea mai e-n stare în viață să ne ție<br>
+Și ea ni-i scopul vieții, speranța ce de-acum<br>
+Ca un balsam puternic ne-mbată, dă tărie,<br>
+Făcând ca până seara să-ntârziem pe drum.<br>
+<br>
+Prin frig și prin  zăpadă și-a vântului mânie<br>
+Ea-i singura lumină din zarea-ne de scrum,<br>
+E hanul ce primește mereu în ospeție,<br>
+Unde te așezi și-n față bucate ți se pun<br>
+<br>
+E-un înger care ține-ntre degetele sale<br>
+Întregul somn și visul ca pe un dar extatic<br>
+Ce culcușește-ntruna cu oamenii pauperi.<br>
+<br>
+E-o glorie zeiască, îmbelșugat hambar e<br>
+Pentru sărac e punga și leagănul lui antic,<br>
+Portic ce se deschide de-a dreptul către cer.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Charles Baudelaire
+* **Temă:** moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

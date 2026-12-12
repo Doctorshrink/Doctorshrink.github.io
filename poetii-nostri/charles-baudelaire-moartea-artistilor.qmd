@@ -1,0 +1,44 @@
+---
+title: "Moartea artiştilor"
+subtitle: "Charles Baudelaire"
+author: "Doctor Shrink"
+date: "2026-12-13"
+categories: [poezie, spoken-word, moarte]
+image: "../images/themes/moarte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Ya8OYd4wwrM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+De câte să scutur din clopoței, râzând,<br>
+Și să-ți sărut obrazul ursuz, caricatură?<br>
+Spre-a-mi săgeta idealul, cu mistica-i natură,<br>
+Din tolba-mi câte suliți voi mai avea de frânt?<br>
+<br>
+Da, spiritele noastre vor complota oricând<br>
+Și vom dărma cu sigur nu doar o armatură<br>
+Pâna-a nu da cu ochii de marea Creatură.<br>
+Cu pofta-i infernală, suspin în noi iscând<br>
+<br>
+Unii nu știu ce Idol îi poartă și cășună,<br>
+Dar scuptorii aceștia damnați, stigmatizați,<br>
+Ce merg izbindu-și pieptul și fruntea cu nesaț,<br>
+<br>
+Mai speră, tenebroasă și stranie fortună,<br>
+Ca Moartea, preschimbată-ntr-un soare arzător<br>
+Să risipeasca floarea din creierele lor.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Charles Baudelaire
+* **Temă:** moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,76 @@
+---
+title: "Amintirea lui Ady"
+subtitle: "Attila József"
+author: "Doctor Shrink"
+date: "2026-12-13"
+categories: [poezie, spoken-word, amintire]
+image: "../images/themes/amintire.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Ld5eoqQm7f4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+(Ady emlékezete)<br>
+<br>
+– A murit? Atunci de ce-i zilnic ucis<br>
+<br>
+prin vorbă, prin tăcere şi prin faptă?<br>
+<br>
+De ce-i reduc mânia, afabil, perfid,<br>
+<br>
+până la nazuri-bombăneli de fată?<br>
+<br>
+Maghiaru-i la pământ şi-n pământ poetul,<br>
+<br>
+strânge bulgări în pumnul îndârjit,<br>
+<br>
+la cer se ridică norul din pieptul<br>
+<br>
+ce-şi duce revoluţiile, neoprit.<br>
+<br>
+În patria tainică a humei<br>
+<br>
+intrigă, n-are astâmpăr, nu uită.<br>
+<br>
+Strigă-n mii de pogoane, al mâniei<br>
+<br>
+vânt goneşte năvalnic pe pustă.<br>
+<br>
+Furtuni ce spulberă cu aristocrat<br>
+<br>
+capriciu fânul adunat deja,<br>
+<br>
+smulg din zăpadă-n satul îngropat<br>
+<br>
+snopii de pe casele gintei lui Doja.<br>
+<br>
+Trupul e-al humei. Al ţăranului<br>
+<br>
+sufletul, de aceea sapă-ntreg<br>
+<br>
+mormântu-i – lot pentru trei milioane<br>
+<br>
+de cerşetori, unde seamănă, culeg.<br>
+<br>
+E lege poemu-i şi-n ritmul dulce<br>
+<br>
+cad pietre, la castel zornăie geamul –<br>
+<br>
+plugul taie brazdă nouă-n glie,<br>
+<br>
+e floare şi viaţă, e veşnic poetul.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Attila József
+* **Temă:** amintire
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

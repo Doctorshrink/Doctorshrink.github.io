@@ -1,0 +1,42 @@
+---
+title: "Pădurile"
+subtitle: "Andrei Ciurunga"
+author: "Doctor Shrink"
+date: "2026-12-13"
+categories: [poezie, spoken-word, codru]
+image: "../images/themes/codru.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/FPhNnGSkIVk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Stă copac lângă copac,<br>
+<br>
+frunză lângă frunză cântă.<br>
+<br>
+Le despoaie, le frământă<br>
+<br>
+vântul - călător buimac.<br>
+<br>
+Vara mișună-n păduri<br>
+<br>
+,,muzicanții&#x27;&#x27; cu un cioc și coadă.<br>
+<br>
+Iarna umblă după pradă<br>
+<br>
+lupii slăbănogi și suri.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Andrei Ciurunga
+* **Temă:** codru
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

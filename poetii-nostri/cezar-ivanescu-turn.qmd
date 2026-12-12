@@ -1,0 +1,52 @@
+---
+title: "Turn"
+subtitle: "Cezar Ivănescu"
+author: "Doctor Shrink"
+date: "2026-12-13"
+categories: [poezie, spoken-word, mama]
+image: "../images/themes/mama.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/hBT1Iq4nHuQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+când m-am născut, mama<br>
+<br>
+pe-o masă, întinsă,<br>
+<br>
+cumplit suferea,<br>
+<br>
+mama mea cea bună<br>
+<br>
+pe-o masă;<br>
+<br>
+dar pe cealaltă,<br>
+<br>
+mama mea Moartea<br>
+<br>
+goală, lungită, surâdea<br>
+<br>
+atât de frumoasă,<br>
+<br>
+mama mea Moartea<br>
+<br>
+surâdea<br>
+<br>
+căci copilul ei mă nășteam<br>
+<br>
+fără ca ea să sufere!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cezar Ivănescu
+* **Temă:** mama
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

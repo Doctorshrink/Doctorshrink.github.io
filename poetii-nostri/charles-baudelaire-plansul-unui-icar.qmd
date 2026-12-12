@@ -1,0 +1,58 @@
+---
+title: "Plânsul unui Icar"
+subtitle: "Charles Baudelaire"
+author: "Doctor Shrink"
+date: "2026-12-13"
+categories: [poezie, spoken-word, lacrimi]
+image: "../images/themes/lacrimi.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/faqSLYHAx94" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Iubiții-atâtor desfrânate<br>
+<br>
+Sunt fericiți, sătui, ușori;<br>
+<br>
+Eu, brațele ce-au strâns doar nori<br>
+<br>
+Le simt acuma sfărâmate.<br>
+<br>
+Și din toți aștrii neatinși<br>
+<br>
+Ce mi-au sclipit din înălțime<br>
+<br>
+Prin ochii-mi stinși de-ntunecime<br>
+<br>
+Trec amintiri de sori aprinși.<br>
+<br>
+Zadarnic bolta nesfârșită<br>
+<br>
+Crezui s-o vântur cu noroc;<br>
+<br>
+Sub nu știu care ochi de foc<br>
+<br>
+Aripa mi-a căzut topită;<br>
+<br>
+Și ars de dorul de frumos,<br>
+<br>
+N-am fost măcar slăvit ca unii,<br>
+<br>
+Să-mi dărui numele genunii<br>
+<br>
+Ce mi-a deschis mormântul jos.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Charles Baudelaire
+* **Temă:** lacrimi
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
