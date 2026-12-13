@@ -1,0 +1,70 @@
+---
+title: "Demontînd tăcerea"
+subtitle: "Charles Simic"
+author: "Doctor Shrink"
+date: "2026-12-14"
+categories: [poezie, spoken-word, singuratate]
+image: "../images/themes/singuratate.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/u4JoW3_n7Bs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Demontând tăcerea<br>
+<br>
+De Charles Simic<br>
+<br>
+Îndepărtează-i mai întâi urechile,<br>
+<br>
+cu grijă, ca să nu se verse<br>
+<br>
+Cu un șuierat puternic deschide-i vintrele.<br>
+<br>
+Dacă are cenușă înăuntru, închide ochii<br>
+<br>
+și suflă până acolo unde vântul poate ajunge.<br>
+<br>
+Dacă găsești apă, ape calme,<br>
+<br>
+adu rădăcina unei flori nebăute de o lună.<br>
+<br>
+Când dai de oase<br>
+<br>
+și nu ai alături un câine<br>
+<br>
+și nu ai un sicriu de pin<br>
+<br>
+și o căruță trasă de boi pentru a le face să sune,<br>
+<br>
+glisează-le repede sub pielea ta.<br>
+<br>
+Data următoare când curbezi umerii<br>
+<br>
+le vei simți apăsând peste oasele tale.<br>
+<br>
+De-acum este o noapte întunecată.<br>
+<br>
+Încet și cu răbdare<br>
+<br>
+caută-i inima. Vei avea nevoie<br>
+<br>
+să te târăști până departe la cerurile pustii<br>
+<br>
+pentru a-i auzi bătăile.<br>
+<br>
+GeorgeP
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Charles Simic
+* **Temă:** singuratate
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

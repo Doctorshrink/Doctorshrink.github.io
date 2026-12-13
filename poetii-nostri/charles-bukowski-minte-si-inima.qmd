@@ -1,0 +1,134 @@
+---
+title: "Minte şi inimă"
+subtitle: "Charles Bukowski"
+author: "Doctor Shrink"
+date: "2026-12-14"
+categories: [poezie, spoken-word, inima]
+image: "../images/themes/inima.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/YTKJRLdgjuA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+suntem inexplicabil de singuri,<br>
+<br>
+pentru totdeauna singuri,<br>
+<br>
+aşa a fost planificat<br>
+<br>
+să fie,<br>
+<br>
+niciodată nu s-a dorit<br>
+<br>
+ca lucrurile să fie altminteri –<br>
+<br>
+iar când va începe<br>
+<br>
+lupta cu moartea<br>
+<br>
+ultimul lucru pe care vreau să-l văd<br>
+<br>
+este<br>
+<br>
+un cerc de feţe omeneşti<br>
+<br>
+aplecat deasupra mea –<br>
+<br>
+mai bine să se afle acolo<br>
+<br>
+doar vechii mei prieteni<br>
+<br>
+şi zidurile sinelui meu.<br>
+<br>
+am fost adeseori singur, dar rar<br>
+<br>
+însingurat,<br>
+<br>
+mi-am potolit setea<br>
+<br>
+la fântâna<br>
+<br>
+sinelui meu,<br>
+<br>
+iar vinul a fost bun,<br>
+<br>
+cel mai bun pe care l-aş fi putut avea,<br>
+<br>
+iar în noaptea asta<br>
+<br>
+stând,<br>
+<br>
+privind în beznă,<br>
+<br>
+înţeleg în sfârşit<br>
+<br>
+întunericul şi<br>
+<br>
+lumina şi tot ce se află<br>
+<br>
+între ele.<br>
+<br>
+pacea minţii şi-a inimii<br>
+<br>
+soseşte<br>
+<br>
+când acceptăm ceea ce<br>
+<br>
+este:<br>
+<br>
+fiind născuţi<br>
+<br>
+în această<br>
+<br>
+viaţă ciudată,<br>
+<br>
+trebuie să acceptăm<br>
+<br>
+pariul pierdut<br>
+<br>
+şi zilele pierdute<br>
+<br>
+şi să găsim un pic de mulţumire<br>
+<br>
+în plăcerea de<br>
+<br>
+a le lăsa pe toate<br>
+<br>
+în urmă.<br>
+<br>
+bea din fântâna<br>
+<br>
+sinelui tău,<br>
+<br>
+nu plânge pentru mine.<br>
+<br>
+citeşte ce-am scris,<br>
+<br>
+apoi<br>
+<br>
+uită<br>
+<br>
+totul.<br>
+<br>
+bea din fântâna<br>
+<br>
+sinelui tău<br>
+<br>
+şi începe<br>
+<br>
+totul iarăşi de la capăt.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Charles Bukowski
+* **Temă:** inima
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

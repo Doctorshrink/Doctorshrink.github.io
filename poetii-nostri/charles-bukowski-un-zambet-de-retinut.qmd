@@ -1,0 +1,68 @@
+---
+title: "Un zâmbet de reținut"
+subtitle: "Charles Bukowski"
+author: "Doctor Shrink"
+date: "2026-12-14"
+categories: [poezie, spoken-word, mama, tata]
+image: "../images/themes/mama.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/bOvwQ3vbsVg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+am avut aur și am circulat în jurul nostru<br>
+<br>
+în castronul de pe masă, lângă draperiile grele<br>
+<br>
+care acoperă fereastra de imagine și<br>
+<br>
+mama, mereu zâmbind, ne-a dorit pe toți<br>
+<br>
+să fiu fericit, mi-a spus: &quot;Fii fericit, Henry!&quot;<br>
+<br>
+și avea dreptate: e mai bine să fii fericit dacă tu poți să<br>
+<br>
+dar tatăl meu a continuat să o bată pe ea și pe mine de mai multe ori pe săptămână<br>
+<br>
+furios în interiorul cadrului său de 6 metri pentru că nu putea<br>
+<br>
+să înțeleagă ce-l atacă din interior.<br>
+<br>
+mama mea, peștele sărac,<br>
+<br>
+care dorea să fim fericiți, bătut de două sau de trei ori a<br>
+<br>
+săptămâna, spunându-mi să fiu fericit: &quot;Henry, zâmbește!<br>
+<br>
+de ce nu zâmbești vreodată?<br>
+<br>
+și apoi ea ar zâmbi, să-mi arate cum, și a fost<br>
+<br>
+cel mai trist zâmbet pe care l-am văzut vreodată<br>
+<br>
+într-o zi a murit aurul, toți cei cinci,<br>
+<br>
+pluteau pe apă, pe laturile lor, pe ei<br>
+<br>
+ochii încă deschiși,<br>
+<br>
+și când tatăl meu a ajuns acasă, ia aruncat la pisică<br>
+<br>
+acolo pe podeaua bucătăriei și am privit pe mama mea<br>
+<br>
+zâmbind
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Charles Bukowski
+* **Temă:** mama, tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

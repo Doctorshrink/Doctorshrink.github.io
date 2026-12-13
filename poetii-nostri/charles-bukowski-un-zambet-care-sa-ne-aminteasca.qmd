@@ -1,0 +1,51 @@
+---
+title: "Un zâmbet care să ne amintească"
+subtitle: "Charles Bukowski"
+author: "Doctor Shrink"
+date: "2026-12-14"
+categories: [poezie, spoken-word, mama, tata]
+image: "../images/themes/mama.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/PUZ2Ki2RDx8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+aveam peștișori aurii și ei se roteau în bolul de pe masă<br>
+din apropierea draperiilor grele care acoperau fereastra<br>
+mama mea, mereu zâmbind, dorind ca noi toți<br>
+să fim fericiți, mi-a spus: fii fericit, Henry!<br>
+și avea dreptate. este mai bine să fii fericit dacă<br>
+poți.<br>
+dar tata continua să o bată pe ea să mă bată pe mine de câteva ori pe săptămână<br>
+în timp ce urla din rama lui de 6 pe 2 cm<br>
+pentru că nu putea înțelege<br>
+ce îl ataca din interior.<br>
+<br>
+mama mea, biet pește,<br>
+dorind să fie fericită, bătută de 2 sau 3 ori pe săptămână<br>
+spunându-mi să fiu fericit. Henry, zâmbește!<br>
+de ce nu zâmbești niciodată?<br>
+<br>
+apoi ea a zâmbit ca să-mi arate cum<br>
+și acela a fost cel mai trist zâmbet pe care l-am văzut vreodată<br>
+<br>
+într-o zi peștii au murit, toți 5,<br>
+au plutit, pe o parte, aveau ochii încă deschiși.<br>
+când tata a ajuns acasă, i-a aruncat pisicii<br>
+acolo, pe podea, și noi am privit cum mama<br>
+zâmbea.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Charles Bukowski
+* **Temă:** mama, tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,66 @@
+---
+title: "Inima care râde"
+subtitle: "Charles Bukowski"
+author: "Doctor Shrink"
+date: "2026-12-14"
+categories: [poezie, spoken-word, inima]
+image: "../images/themes/inima.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jt0bLsxy1eQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+viaţa ta este viaţa ta<br>
+<br>
+nu-o lăsa să fie îngenuncheată în mocirlă<br>
+<br>
+stai de veghe<br>
+<br>
+sunt multe uşi deschise<br>
+<br>
+există o lumină undeva<br>
+<br>
+s-ar putea să nu fie foarte strălucitoare dar<br>
+<br>
+ea învinge întunericul<br>
+<br>
+stai de veghe<br>
+<br>
+zeii îţi vor oferi şanse<br>
+<br>
+cunoaşte-le<br>
+<br>
+profită de ele<br>
+<br>
+nu poţi înfrânge moartea dar<br>
+<br>
+uneori o poţi învinge rămânând în viaţă<br>
+<br>
+şi cu cât înveţi să faci asta mai des<br>
+<br>
+cu atât va fi mai multă lumină<br>
+<br>
+viaţa ta este viaţa ta<br>
+<br>
+cunoaşte-o cât timp o ai<br>
+<br>
+eşti nemaipomenit<br>
+<br>
+zeii aşteptă să se bucure<br>
+<br>
+de tine
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Charles Bukowski
+* **Temă:** inima
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

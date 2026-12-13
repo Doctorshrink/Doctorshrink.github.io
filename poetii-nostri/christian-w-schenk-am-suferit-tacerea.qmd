@@ -1,0 +1,52 @@
+---
+title: "Am suferit tăcerea"
+subtitle: "Christian W. Schenk"
+author: "Doctor Shrink"
+date: "2026-12-14"
+categories: [poezie, spoken-word, durere, singuratate]
+image: "../images/themes/durere.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/uPiaGUHw7sk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Am revenit pe planetă născut dintr-o moarte<br>
+<br>
+A unui despotic rege bătrân,<br>
+<br>
+Cu mâini desperecheate de-atâtea  despărţiri<br>
+<br>
+Cu o coroană ruptă şi-nfiptă între tâmple<br>
+<br>
+Cu picuri grei de sânge scurgându-mi pe obraz.<br>
+<br>
+Nu vreau s-adulmec noaptea trăirilor trecute<br>
+<br>
+Nici vreau să duc abisul gândirilor ce-au fost<br>
+<br>
+Pe culmea voastră sfântă de-atâta inocenţă,<br>
+<br>
+Vreau doar să stau la umbra cuvintelor nescrise.<br>
+<br>
+Am suferit tăcerea luminii-n miez de noapte<br>
+<br>
+Am călărit pe caii ce mi i-aţi dat odată<br>
+<br>
+Pe caii care însă nu i-aţi hrănit de-atunci<br>
+<br>
+Iar eu n-aveam nici apă şi nici n-aveam ovăz.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Christian W. Schenk
+* **Temă:** durere, singuratate
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
