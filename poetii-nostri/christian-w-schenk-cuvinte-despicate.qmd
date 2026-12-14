@@ -1,0 +1,54 @@
+---
+title: "Cuvinte despicate"
+subtitle: "Christian W. Schenk"
+author: "Doctor Shrink"
+date: "2026-12-15"
+categories: [poezie, spoken-word, cuvant]
+image: "../images/themes/cuvant.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GbTTgozofCQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Amorfe muribunde tâmple<br>
+<br>
+în fluvii de metafore<br>
+<br>
+fecundează<br>
+<br>
+fecioria rarelor cuvinte.<br>
+<br>
+Țin pumnii strânși<br>
+<br>
+sub mreaja de cuvinte<br>
+<br>
+și cat cu dinții<br>
+<br>
+încleștați<br>
+<br>
+în rădăcini de oratori genetici.<br>
+<br>
+Fraze siameze dau din aripi<br>
+<br>
+tomnaticelor frunze dând armuri<br>
+<br>
+de glorii despicate în cuvinte.<br>
+<br>
+Trecerea e fecundă;<br>
+<br>
+timpul mort!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Christian W. Schenk
+* **Temă:** cuvant
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

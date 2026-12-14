@@ -1,0 +1,100 @@
+---
+title: "Așa cum inima"
+subtitle: "Christian W. Schenk"
+author: "Doctor Shrink"
+date: "2026-12-15"
+categories: [poezie, spoken-word, inima]
+image: "../images/themes/inima.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Sf24s0f28uY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Soarele se-ascunde după gene,<br>
+<br>
+norii cad uscați pe tâmple,<br>
+<br>
+vântul amorțit privește amurgul,<br>
+<br>
+ploaia stă-n cătușe lângă grajd…<br>
+<br>
+Visul meritat mă poartă<br>
+<br>
+peste lumi din poartă-n poartă,<br>
+<br>
+aripi albe duc cu mine<br>
+<br>
+și îmi vine atât de bine<br>
+<br>
+să-mi simt pașii pe pământul<br>
+<br>
+unde ploaia-și suflă vântul,<br>
+<br>
+unde soarele se scurge<br>
+<br>
+din văzduhuri demiurge.<br>
+<br>
+Lumea toată stă-ntr-o carte,<br>
+<br>
+literele le împarte<br>
+<br>
+în grămezi de limbi și semne<br>
+<br>
+toate mândre, toate demne,<br>
+<br>
+cu-acel sâmbure de sine<br>
+<br>
+ce mă-ndeamnă și pe mine<br>
+<br>
+a uita că viața-ntreagă<br>
+<br>
+mi-a fost crudă și pribeagă.<br>
+<br>
+Zorile mijesc din noapte<br>
+<br>
+încâlcind din neguri șoapte,<br>
+<br>
+încâlcind din vis cuvinte<br>
+<br>
+înțelese dinainte.<br>
+<br>
+M-am trezit în poala zilei<br>
+<br>
+strâns ca-n menghina de tâmple.<br>
+<br>
+Soarele scurgându-și raza<br>
+<br>
+pe cenușa unei pagini<br>
+<br>
+bate fierul pentru fiare,<br>
+<br>
+pentru tâmple,<br>
+<br>
+pentru limbi,<br>
+<br>
+pentru tot ce vinzi și schimbi.<br>
+<br>
+Iarba își descalță roua<br>
+<br>
+nopților pline de pagini;<br>
+<br>
+Nebunia e portarul<br>
+<br>
+visurilor împietrite:<br>
+<br>
+Ploaia lumii stă-n cătușe!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Christian W. Schenk
+* **Temă:** inima
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

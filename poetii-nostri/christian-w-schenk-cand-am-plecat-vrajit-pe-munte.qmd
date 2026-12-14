@@ -1,0 +1,70 @@
+---
+title: "Când am plecat vrăjit pe munte"
+subtitle: "Christian W. Schenk"
+author: "Doctor Shrink"
+date: "2026-12-15"
+categories: [poezie, spoken-word, munte]
+image: "../images/themes/munte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/YNDzfkOqMWE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Timpul  oprit ondulează prezentul<br>
+<br>
+În care mă-mpiedic<br>
+<br>
+În care mă-nec<br>
+<br>
+Şi pauza secundelor<br>
+<br>
+Fecundă cezura<br>
+<br>
+De care mă-mpiedic<br>
+<br>
+În care mă-nec .<br>
+<br>
+Un pumn plin de gene<br>
+<br>
+Îmi scoate lumina<br>
+<br>
+Şi orb trec spre culmea<br>
+<br>
+Muntelui vrăjit.<br>
+<br>
+Lacrimile puse pază<br>
+<br>
+Pe mărgele de sub lacrimi<br>
+<br>
+Se sfărâmă de metalul<br>
+<br>
+Zăbrelitei mele vieţi.<br>
+<br>
+Sunt uitat şi de-ntuneric<br>
+<br>
+Şi de iad şi de păgâni<br>
+<br>
+Şi de mintea-mi dusă-n veghea<br>
+<br>
+Negurilor ce se-ntind<br>
+<br>
+Peste ochi, peste simţire,<br>
+<br>
+Amintiri neamintite<br>
+<br>
+Şi prieteni peste voi.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Christian W. Schenk
+* **Temă:** munte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

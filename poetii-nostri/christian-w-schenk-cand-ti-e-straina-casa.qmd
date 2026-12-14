@@ -1,0 +1,78 @@
+---
+title: "Când ți-e străină casa"
+subtitle: "Christian W. Schenk"
+author: "Doctor Shrink"
+date: "2026-12-15"
+categories: [poezie, spoken-word, casa]
+image: "../images/themes/casa.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/PikaOLDm2nM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Străin ți-e drumul pe care luni întregi<br>
+<br>
+te-ai dus lăsând urme de vise,<br>
+<br>
+și anii ce-au trecut sunt mulți, străini<br>
+<br>
+și anii ce ți-au șters din ochi lumina<br>
+<br>
+rămasă-n jar sub patina de vatră<br>
+<br>
+Nu-ți amintești poteca ce-ai călcat-o<br>
+<br>
+în fiecare zi urmându-ţi noaptea,<br>
+<br>
+acea frumoasă neagră de acasă,<br>
+<br>
+acum o umbră doar pe drumul ce-l străbați.<br>
+<br>
+Ce-ți mai rămâne din merindea pusă<br>
+<br>
+într-un batic purtat cu tine-n lume?<br>
+<br>
+O firmitură râncedă și rece<br>
+<br>
+ca pieptul unde a tăcut plecarea.<br>
+<br>
+Nu te uita ce vei lăsa în urmă<br>
+<br>
+acolo din înstrăinarea tristă<br>
+<br>
+de care fugi de când ai pus pe foc<br>
+<br>
+ultimul lemn din ultima speranță.<br>
+<br>
+Acum te-ai regăsit, dar unde-s ceilalți<br>
+<br>
+ce ți-au stropit cu lacrimi drumu-n lume?<br>
+<br>
+Sunt toți acolo dar cu ochii mari<br>
+<br>
+se uită la străinul fără lacrimi<br>
+<br>
+cu ochii-ntorși spre ce n-a regăsit.<br>
+<br>
+Ce trist e pomul plin de fructe coapte<br>
+<br>
+dar fără muguri când îl prinde ziua<br>
+<br>
+cu zori primăvărateci fără rădăcini:<br>
+<br>
+Un pom de iarnă... doar un pom de iarnă –
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Christian W. Schenk
+* **Temă:** casa
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

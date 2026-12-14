@@ -1,0 +1,50 @@
+---
+title: "Crucea lui isus la râu"
+subtitle: "Christian W. Schenk"
+author: "Doctor Shrink"
+date: "2026-12-15"
+categories: [poezie, spoken-word, apa]
+image: "../images/themes/apa.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/-BZPUKhIxcQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Pe margine de râu se lasă<br>
+<br>
+Funinginea părerilor de bine<br>
+<br>
+Și-a nopții liniște apasă<br>
+<br>
+Pe luciul apelor rubine.<br>
+<br>
+O cruce dintre trestii se ridică<br>
+<br>
+Adulmecând tăcutele cuvinte<br>
+<br>
+Și-n voia vremii cuiele-i despică<br>
+<br>
+Fraze-de-noi și frazele de minte.<br>
+<br>
+Suspinul clipei crezul a-nvățat<br>
+<br>
+Rupând din cântec dansul lui pe loc<br>
+<br>
+Și a rămas sub dragoste-ngropat,<br>
+<br>
+Cu fluierele prinse-n joc…
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Christian W. Schenk
+* **Temă:** apa
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
