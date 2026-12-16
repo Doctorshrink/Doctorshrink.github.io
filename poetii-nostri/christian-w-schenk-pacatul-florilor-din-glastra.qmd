@@ -1,0 +1,84 @@
+---
+title: "Păcatul florilor din glastră"
+subtitle: "Christian W. Schenk"
+author: "Doctor Shrink"
+date: "2026-12-17"
+categories: [poezie, spoken-word, tata]
+image: "../images/themes/tata.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/sPpgxY7vbvo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Fiul plecat încă n-a revenit<br>
+<br>
+căci tatăl nu i-a spus să vină –<br>
+<br>
+și rătăcește-n lume<br>
+<br>
+mult prea singur<br>
+<br>
+îngreuiat de pacostea<br>
+<br>
+ce-o poartă.<br>
+<br>
+Îl dor copitele de cai nepotcoviți,<br>
+<br>
+de aripile păsărilor ciunge,<br>
+<br>
+de florile câmpiilor în glastră,<br>
+<br>
+de ușurința noastră de-a păși.<br>
+<br>
+E-un fiu rătăcitor ce bate<br>
+<br>
+din poartă-n poartă;<br>
+<br>
+nimeni nu-l poftește<br>
+<br>
+la masa lui,<br>
+<br>
+la apa din fântână,<br>
+<br>
+o mână<br>
+<br>
+nu-i întinde nimeni<br>
+<br>
+căci au uitat toți cine e acela<br>
+<br>
+ce poartă gârbovit povara lumii.<br>
+<br>
+O poartă singur<br>
+<br>
+așteptat de tatăl<br>
+<br>
+ce speră să i se deschidă poarta,<br>
+<br>
+dar mâinile despreunate sunt!<br>
+<br>
+Doar noaptea<br>
+<br>
+când pe străzi colindă vântul<br>
+<br>
+o mână se apropie de alta<br>
+<br>
+în amintirea unui vis plecat,<br>
+<br>
+nerevenit<br>
+<br>
+în rătăcirea noastră!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Christian W. Schenk
+* **Temă:** tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

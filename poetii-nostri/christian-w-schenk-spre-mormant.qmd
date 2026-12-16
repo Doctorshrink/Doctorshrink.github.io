@@ -1,0 +1,52 @@
+---
+title: "Spre mormânt"
+subtitle: "Christian W. Schenk"
+author: "Doctor Shrink"
+date: "2026-12-17"
+categories: [poezie, spoken-word, mama, moarte]
+image: "../images/themes/mama.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/MV7V-v99KuA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Pe mormântul mamei sfinte<br>
+<br>
+Hiacintul e în floare,<br>
+<br>
+Totuși nu are culoare<br>
+<br>
+Cum avea mult mai-nainte.<br>
+<br>
+Nu-i nici apă în izvoare,<br>
+<br>
+Și în jur numai morminte<br>
+<br>
+Ș-amintirea mamei sfinte<br>
+<br>
+E un cer fără de soare.<br>
+<br>
+Sunt pe drumul ce mă doare,<br>
+<br>
+Traista-i plină de cuvinte:<br>
+<br>
+Amintiri vor s-alinte...<br>
+<br>
+Hiacintul e în floare<br>
+<br>
+pe mormântul mamei sfinte.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Christian W. Schenk
+* **Temă:** mama, moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

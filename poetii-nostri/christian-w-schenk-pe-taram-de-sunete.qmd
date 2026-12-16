@@ -1,0 +1,110 @@
+---
+title: "Pe tărâm de sunete"
+subtitle: "Christian W. Schenk"
+author: "Doctor Shrink"
+date: "2026-12-17"
+categories: [poezie, spoken-word, tara]
+image: "../images/themes/tara.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/UxUnPbTr1Jw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Ochii şi-au pierdut încrederea în noi!<br>
+<br>
+Pe tărâm de sunete<br>
+<br>
+orbecăim prin carnea crudă<br>
+<br>
+a ultimelor dialoguri aflate sau neaflate;<br>
+<br>
+Ochii şi-au pierdut încrederea în noi!<br>
+<br>
+Lumina se preschimbă în creiere<br>
+<br>
+în cuvinte, în potcoave tropăind pe fraze;<br>
+<br>
+Cuvintele şi-au pierdut încrederea în noi<br>
+<br>
+de când am propoziţia întocmită<br>
+<br>
+de primele cuvinte:<br>
+<br>
+- încetaţi a spune ce n-aţi auzit;<br>
+<br>
+ceea ce orbiţi<br>
+<br>
+aţi aflat deja prin fulgere!<br>
+<br>
+- Joc de gânduri -<br>
+<br>
+Împreunaţi-vă ochii plini de ziuă<br>
+<br>
+înspre noaptea sugrumată de zori.<br>
+<br>
+Seara se iveşte bătând copitele în aer<br>
+<br>
+cu aripile ascunse-n jar de tropăit!<br>
+<br>
+Degetele şi-au pierdut încrederea în noi!<br>
+<br>
+Laşi ne furişăm după miresmele crezute veştejite<br>
+<br>
+sub buzele Lui,<br>
+<br>
+pe ochii Lui<br>
+<br>
+pe fruntea Lui<br>
+<br>
+sub inimile noastre putrezite:<br>
+<br>
+şi spunem: - priveşte tunetul culorilor<br>
+<br>
+şi spunem: - simte fulgerul tăcerilor<br>
+<br>
+şi spunem: - crede-Ne, o Doamne!<br>
+<br>
+- Orbire de vis -<br>
+<br>
+ziua răsare<br>
+<br>
+împreunată<br>
+<br>
+plină de noapte:<br>
+<br>
+Şi totuşi ne încredem ochilor fără de lumină<br>
+<br>
+degetelor fără de burice,<br>
+<br>
+dar El ne urmăreşte orbecăirea.<br>
+<br>
+Ochii ne jelesc făţărnicia,<br>
+<br>
+urechile rămân mute<br>
+<br>
+iar propoziţiile se cufundă în sunetul<br>
+<br>
+din care s-a ivit lumina<br>
+<br>
+cândva<br>
+<br>
+odată<br>
+<br>
+peste noi:<br>
+<br>
+in principio…
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Christian W. Schenk
+* **Temă:** tara
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,44 @@
+---
+title: "Pe caldarâmul sunetelor rare"
+subtitle: "Christian W. Schenk"
+author: "Doctor Shrink"
+date: "2026-12-17"
+categories: [poezie, spoken-word, caldura]
+image: "../images/themes/caldura.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/2hyBNGHAJEo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Te rog să nu mă mai iubești când plouă,<br>
+<br>
+Când vâlvătaia amurgului se-nclină<br>
+<br>
+Spre toamnă!<br>
+<br>
+Iubește-mă doar când umbrarul<br>
+<br>
+Mai lasă raza frunții să răsară<br>
+<br>
+Deasupra ochilor înlăcrimați -<br>
+<br>
+Sau, chiar mai bine, nu mă iubi de loc<br>
+<br>
+În trecerea prin umbrele lăsate<br>
+<br>
+Pe caldarâmul sunetelor rare!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Christian W. Schenk
+* **Temă:** caldura
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
