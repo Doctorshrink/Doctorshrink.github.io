@@ -1,0 +1,68 @@
+---
+title: "Bradul și firul de iarbă"
+subtitle: "Cincinat Pavelescu"
+author: "Doctor Shrink"
+date: "2026-12-18"
+categories: [poezie, spoken-word, codru]
+image: "../images/themes/codru.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/XnylWADUnp0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Un brad înalt, semeț, voinic,<br>
+<br>
+Privind un fir de iarbă mic,<br>
+<br>
+Zicea-ngâmfat: În zece ani cât m-am suit,<br>
+<br>
+Sărmane fir nenorocit,<br>
+<br>
+Și tu ești tot cum te-am lăsat<br>
+<br>
+Pe când alături petreceam;<br>
+<br>
+În umbra ta necunoscută,<br>
+<br>
+Abia c-o palmă te-ntreceam<br>
+<br>
+Și astăzi te întrec c-o sută.<br>
+<br>
+Și vezi, sunt bun că-mi amintesc<br>
+<br>
+Și-am drept să fiu orgolios,<br>
+<br>
+Căci ai rămas atât de jos,<br>
+<br>
+Abia, abia te mai zăresc.<br>
+<br>
+Firul de iarbă îi zise: Bine,<br>
+<br>
+Ești mai înalt, e drept, vecine,<br>
+<br>
+Și totuși între noi, îmi pare<br>
+<br>
+Că e grozavă-asemănare:<br>
+<br>
+Oricât te-ai înălța în vânt,<br>
+<br>
+Cu fruntea-n nori sau în lumină,<br>
+<br>
+O, nu uita ai rădăcină<br>
+<br>
+Tot ca și mine, în pământ.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cincinat Pavelescu
+* **Temă:** codru
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

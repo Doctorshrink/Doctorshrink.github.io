@@ -1,0 +1,54 @@
+---
+title: "Un vers si… numai ziuă"
+subtitle: "Christian W. Schenk"
+author: "Doctor Shrink"
+date: "2026-12-18"
+categories: [poezie, spoken-word, cuvant]
+image: "../images/themes/cuvant.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/yiHfuTHzlCI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Un vers si… numai ziuă<br>
+<br>
+Fratele umblă desculţ<br>
+<br>
+printre cioburi<br>
+<br>
+din frazele sparte<br>
+<br>
+al greului spus,<br>
+<br>
+el umblă de parcă<br>
+<br>
+pe tălpi poartă blana<br>
+<br>
+poemului veşnic<br>
+<br>
+neprins în cuvinte.<br>
+<br>
+Dar calcă din ziuă<br>
+<br>
+în ziuă<br>
+<br>
+şi iar…<br>
+<br>
+Noaptea<br>
+<br>
+e pauza dintre cuvinte!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Christian W. Schenk
+* **Temă:** cuvant
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,64 @@
+---
+title: "Un vers cu șapte note"
+subtitle: "Christian W. Schenk"
+author: "Doctor Shrink"
+date: "2026-12-18"
+categories: [poezie, spoken-word, cuvant]
+image: "../images/themes/cuvant.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/tyEUbdkffvw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+O toamnă veșnică compune<br>
+<br>
+un vers cu șapte note<br>
+<br>
+și versurile le îngân<br>
+<br>
+cu pleoape-ngreuiate<br>
+<br>
+de toamna veșnică ce-o port<br>
+<br>
+sub genele-mi morbide<br>
+<br>
+de-atâta ploaie<br>
+<br>
+și de-un vânt<br>
+<br>
+ce-mi fulgeră sub tâmple.<br>
+<br>
+Un vers cu șapte note-mi cânt<br>
+<br>
+dar uit că-s șapte note;<br>
+<br>
+la fiecare nou cântat<br>
+<br>
+mai moare câte-o notă.<br>
+<br>
+În toamna veșnică s-a dus<br>
+<br>
+și versul și solfegiul.<br>
+<br>
+A mai rămas doar un cuvânt,<br>
+<br>
+și-a mai rămas o notă<br>
+<br>
+în toamna veșnică ce-o-ngân<br>
+<br>
+c-o literă crispată.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Christian W. Schenk
+* **Temă:** cuvant
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

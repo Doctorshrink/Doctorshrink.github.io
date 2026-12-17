@@ -1,0 +1,220 @@
+---
+title: "Apologia dracului"
+subtitle: "Cincinat Pavelescu"
+author: "Doctor Shrink"
+date: "2026-12-18"
+categories: [poezie, spoken-word, tata]
+image: "../images/themes/tata.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0IbuPwUb4h0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Tatălui meu<br>
+<br>
+O, da! eu sunt urâtul, învinsul, blestematul.<br>
+<br>
+El marele, eu micul, el totul, eu nimic;<br>
+<br>
+El zis-a că prin mine născutu-s-a păcatul,<br>
+<br>
+Dar eu vă sunt amic.<br>
+<br>
+El zis-a că-nșelat-am pe întâiul vostru tată,<br>
+<br>
+Dar dulce era mărul oprit, și l-a gustat,<br>
+<br>
+Gând raiul i se smulse în ora blestemată,<br>
+<br>
+Tot eu l-am ajutat.<br>
+<br>
+I-am spus: ți se închide grădina nemuririi;<br>
+<br>
+Supremul te gonește din sântul paradis,<br>
+<br>
+Dar vino, căci în lume, locaș al fericirii<br>
+<br>
+Un altul ți-am deschis.<br>
+<br>
+Voind apoi să vadă pe oameni în durere<br>
+<br>
+Le zise: pâinea-n lacrimi muiați-o s-o mâncați;<br>
+<br>
+Atunci le-am dat speranță, răbdare și putere,<br>
+<br>
+Și ei au fost scăpați.<br>
+<br>
+Pe om dorind să-l vadă urât de-a lui soție,<br>
+<br>
+Să nască hotărât-a femeia în suspin,<br>
+<br>
+Iar eu le-am dat plăcerea, izvor de poezie,<br>
+<br>
+Să-și uite orice chin.<br>
+<br>
+Când dânsa îl va strânge la pieptul ce palpită,<br>
+<br>
+Când buzele pe buze șopti-vor amoros,<br>
+<br>
+Eternul din a slavei lumină strălucită<br>
+<br>
+Chiar el va fi gelos.<br>
+<br>
+Și ce-am promis ținut-am: plăcere, fericire,<br>
+<br>
+Amor, surâsul fraged de prunc nevinovat,<br>
+<br>
+Și lungile extaze, și veșnica iubire,<br>
+<br>
+Pe toate vi le-am dat.<br>
+<br>
+Poruncile înalte au fost zădărnicite.<br>
+<br>
+Trimise să vă-nece potopul său divin,<br>
+<br>
+Dar eu, scurgându-i apa prin viile-nverzite,<br>
+<br>
+Am scos dintr-însa vin.<br>
+<br>
+El vru să vă apese sub neagra ignoranță,<br>
+<br>
+Dar eu v-am dat știința și artele și tot.<br>
+<br>
+În suflete aprins-am focare de speranță,<br>
+<br>
+Din noapte să vă scot.<br>
+<br>
+V-am dat, să-nvingeți bezna, a flăcării lumină,<br>
+<br>
+V-am dat și fier, și aur, și regnul animal,<br>
+<br>
+Știința, dacă este, prin mine e regină<br>
+<br>
+Cu sceptru imortal.<br>
+<br>
+Voit-a să vă-mpingă de sus, în adâncimea<br>
+<br>
+Noptoasei neștiințe, prin orișice mijloc,<br>
+<br>
+Dar eu v-am smuls urgiei spărgând întunecimea<br>
+<br>
+Cu degete de foc.<br>
+<br>
+Poetul, înțeleptul, tot fiul cugetării<br>
+<br>
+Ce lumea mărmurit-a prin faptă și cuvânt,<br>
+<br>
+De unde-avu pe frunte lumina inspirării<br>
+<br>
+Și-n sufletu-i avânt?<br>
+<br>
+Eu, eu vibrez în toată ființa revoltată,<br>
+<br>
+În geniul ce-nfruntă batjocura mereu,<br>
+<br>
+Eu, eu sunt Cain, monstru cu mâna sângerată,<br>
+<br>
+Și eu sunt Prometeu.<br>
+<br>
+În Shakespeare ce creat-a o lume ideală,<br>
+<br>
+În Dante, Goethe, Schiller și-n câți au strălucit,<br>
+<br>
+În Gutenberg, în toată pleiada genială,<br>
+<br>
+În toți eu am trăit.<br>
+<br>
+Prin mine stăpânit-ați materia-n mișcare,<br>
+<br>
+Pâtrunserăți prin mine misterurile ei,<br>
+<br>
+Puterea ce v-am dat-o a fost atât de mare<br>
+<br>
+Încât sunteți chiar zei.<br>
+<br>
+Străpunserăți chiar munții, titanici prin voință,<br>
+<br>
+Pe mări vă legănarăți orașe-ați ridicat,<br>
+<br>
+Pământul prin răbdare, sudori și iscusință,<br>
+<br>
+Mereu l-ați preschimbat.<br>
+<br>
+Din fiecare taină făcurăți câte-o sclavă,<br>
+<br>
+Supus vă este totul, chiar trăsnetul l-ați prins.<br>
+<br>
+Ați dus pe-ai voștri umeri o sarcină grozavă;<br>
+<br>
+A vieții și-ați învins.<br>
+<br>
+Puțină vreme însă și pe-aripi glorioase<br>
+<br>
+Prin aer veți străbate în zbor nestăvilit;<br>
+<br>
+Baloanele purta-vor, ca flamuri luminoase,<br>
+<br>
+Un fulger strălucit.<br>
+<br>
+Trăsnit am fost de ceruri, da! însă fericirea<br>
+<br>
+Eu, eu v-am dat-o-n schimbul acestei urgisiri;<br>
+<br>
+Sunt răul, necuratul, dar sunt și mântuirea<br>
+<br>
+Întregii omeniri.<br>
+<br>
+Da! sunt orgoliosul învins. Dar răzbunarea<br>
+<br>
+Mi-o aflu pe nemernic din tină să-l ridic,<br>
+<br>
+Săracului ce plânge îi caut demâncarea,<br>
+<br>
+Dar el nu-i dă nimic.<br>
+<br>
+Iubește-mă pe mine, om, oaspe al naturii,<br>
+<br>
+Veniți, veniți la mine, sărmani dezmoșteniți,<br>
+<br>
+În vinul răzbunării muia-veți pâinea urii,<br>
+<br>
+Și fi-veți fericiți.<br>
+<br>
+Veniți! a voastră frunte înalțe-se trufașă,<br>
+<br>
+Veniți! din nou clădi-vom un Babel colosal;<br>
+<br>
+Veniți! vom reîncepe o luptă uriașă<br>
+<br>
+Cu veșnicul rival.<br>
+<br>
+Degrab&#x27;, încoa, e timpul asaltului din urmă;<br>
+<br>
+Eternul început-a să tremure de-acum;<br>
+<br>
+El simte că domnia fatală i se curmă,<br>
+<br>
+Și noi vom face-o scrum.<br>
+<br>
+Om, dulcele meu frate, urmează-mă! cutează!<br>
+<br>
+A sparge firmamentul din nou voi îndrăzni;<br>
+<br>
+Urca-vom și, smulgându-l de unde el tronează,<br>
+<br>
+În locu-i vom domni.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cincinat Pavelescu
+* **Temă:** tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

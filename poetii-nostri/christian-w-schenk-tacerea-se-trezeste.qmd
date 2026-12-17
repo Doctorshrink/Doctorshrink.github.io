@@ -1,0 +1,48 @@
+---
+title: "Tăcerea se trezește"
+subtitle: "Christian W. Schenk"
+author: "Doctor Shrink"
+date: "2026-12-18"
+categories: [poezie, spoken-word, singuratate]
+image: "../images/themes/singuratate.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/kKMTH_fLhmI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Pe liniște plutește-acel cuvânt<br>
+<br>
+ce se va naște pentru prima oară<br>
+<br>
+sub genele acelui ce-a venit<br>
+<br>
+să ispășească-n fiecare zi<br>
+<br>
+păcatele în care ne simțim<br>
+<br>
+- în urletele noastre –<br>
+<br>
+fericiți.<br>
+<br>
+Tăcerea<br>
+<br>
+se trezește-n zori de noapte<br>
+<br>
+ca-n miez de zi<br>
+<br>
+să-i sufocăm speranța.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Christian W. Schenk
+* **Temă:** singuratate
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

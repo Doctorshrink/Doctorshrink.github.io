@@ -1,0 +1,58 @@
+---
+title: "Uitarea va veni"
+subtitle: "Christian W. Schenk"
+author: "Doctor Shrink"
+date: "2026-12-18"
+categories: [poezie, spoken-word, amintire]
+image: "../images/themes/amintire.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/vIILA4xq5Yc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Mai bat frunze de toamnă peste valuri<br>
+<br>
+un tact uitat de nopţi şi de lumină<br>
+<br>
+cătând în umbre inocenta vină<br>
+<br>
+a viselor ce-au adormit la geamuri.<br>
+<br>
+Înmormântate – orele în tină –<br>
+<br>
+orbecăiesc pe liniştea de maluri<br>
+<br>
+în somnambule cruci de idealuri<br>
+<br>
+născute dincolo de clipa androgină.<br>
+<br>
+Un bob de toamnă picură pe unde<br>
+<br>
+născând din briză numai o părere<br>
+<br>
+ce-n grabă printre scoici se-ascunde.<br>
+<br>
+Oceanul se despică de durere<br>
+<br>
+şi tot ce E în pântecu-i pătrunde<br>
+<br>
+născând apoi ce n-a fost încă: Vrere.<br>
+<br>
+Uitarea va veni - mult mai târziu –<br>
+<br>
+când morţii-şi vor jertfi întâiul fiu!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Christian W. Schenk
+* **Temă:** amintire
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
