@@ -1,0 +1,66 @@
+---
+title: "Mamei"
+subtitle: "Cincinat Pavelescu"
+author: "Doctor Shrink"
+date: "2026-12-19"
+categories: [poezie, spoken-word, mama]
+image: "../images/themes/mama.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/N8OUF16LBPk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Astă-seară simt în mine<br>
+<br>
+Clocotind trecutul mort:<br>
+<br>
+Lacrimi, visuri, tot amarul<br>
+<br>
+Ce în gând și-n suflet port.<br>
+<br>
+Astă-seară moartea rece<br>
+<br>
+Mi-e atâta de aproape...<br>
+<br>
+Ca și lacrima ce-mi trece<br>
+<br>
+Arzătoare printre pleoape.<br>
+<br>
+Obosit de râsul farsei<br>
+<br>
+Și scârbit de plânsul dramei,<br>
+<br>
+Văd cum alb, din întuneric,<br>
+<br>
+Se desprinde chipul mamei.<br>
+<br>
+Numai ea pricepe zborul<br>
+<br>
+Sufletului meu, ce strâns-a<br>
+<br>
+Într-o lacrimă tot dorul<br>
+<br>
+De-a fi iarăși lângă dânsa,<br>
+<br>
+Și de ce iert, în tăcere,<br>
+<br>
+Anul stins care mă-ndreaptă<br>
+<br>
+Și spre noaptea ce mă cere,<br>
+<br>
+Și spre mama ce așteaptă...
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cincinat Pavelescu
+* **Temă:** mama
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

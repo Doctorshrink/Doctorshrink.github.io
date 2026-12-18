@@ -1,0 +1,56 @@
+---
+title: "Târziu, când vei dormi..."
+subtitle: "Cincinat Pavelescu"
+author: "Doctor Shrink"
+date: "2026-12-19"
+categories: [poezie, spoken-word, dor]
+image: "../images/themes/dor.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/FJBXH1VpMMA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Târziu, când vei dormi sub trandafirul<br>
+<br>
+Din cimitirul<br>
+<br>
+Unde te vor duce,<br>
+<br>
+Ca să rămâi, un nume pe o cruce,<br>
+<br>
+S-o veşteji în ochii tăi safirul<br>
+<br>
+Ce-ţi lumina privirea nenţeleasă,<br>
+<br>
+Iubita mea mireasă!<br>
+<br>
+Eu voi fi mort cu mult mai înainte.<br>
+<br>
+Şi mă-nfior, gândind că n-o să fie<br>
+<br>
+Măcar un gând, un gând în lumea vie,<br>
+<br>
+Să spuie iar, cu-a florilor cuvinte<br>
+<br>
+Din poezii, divina-ţi frumuseţe,<br>
+<br>
+Căci vai, uitarea neagră o să-ngheţe,<br>
+<br>
+Când voi dormi în tristul meu sicriu,<br>
+<br>
+Chiar amintirea strofelor ce-ţi scriu!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cincinat Pavelescu
+* **Temă:** dor
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

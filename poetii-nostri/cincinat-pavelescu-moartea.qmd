@@ -1,0 +1,74 @@
+---
+title: "Moartea"
+subtitle: "Cincinat Pavelescu"
+author: "Doctor Shrink"
+date: "2026-12-19"
+categories: [poezie, spoken-word, moarte]
+image: "../images/themes/moarte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/tzciBXF1sLM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Moartea, crinul ce se-nalță<br>
+<br>
+Pe morminte-abia săpate...<br>
+<br>
+Stea ce râde matinală<br>
+<br>
+Bătrâneții-mpovărate.<br>
+<br>
+Poarta cerului și-a păcii...<br>
+<br>
+Drum ce-n taina-i o să poarte,<br>
+<br>
+Spre câmpiile veciei,<br>
+<br>
+Umbra sufletelor moarte.<br>
+<br>
+Babel sumbru ce atrage<br>
+<br>
+Toate neamurile-ntr-însul,<br>
+<br>
+Și pe toți ce-i înspăimântă<br>
+<br>
+Remușcările sau plânsul.<br>
+<br>
+Lac de umbră și uitare,<br>
+<br>
+Coasă rece-a tinereții,<br>
+<br>
+Mare-n care se revarsă<br>
+<br>
+Toate râurile vieții!<br>
+<br>
+Ia această carne, moarte!<br>
+<br>
+Lacrimi, visuri și argilă,<br>
+<br>
+Și prefă-o în țărână<br>
+<br>
+Fără formă, dar fertilă.<br>
+<br>
+Pierde-o-n totul tău himeric!<br>
+<br>
+Și sub tremurul de astre<br>
+<br>
+Din nimicu-i fă să crească<br>
+<br>
+Visul florilor albastre.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cincinat Pavelescu
+* **Temă:** moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

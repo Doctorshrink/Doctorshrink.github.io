@@ -1,0 +1,66 @@
+---
+title: "Cântec vesel"
+subtitle: "Cincinat Pavelescu"
+author: "Doctor Shrink"
+date: "2026-12-19"
+categories: [poezie, spoken-word, cantec]
+image: "../images/themes/cantec.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/f8O6kGjoj-c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+O, cântece, veniți &#x27;napoi!<br>
+<br>
+Acum din nou sunt fericit.<br>
+<br>
+Iubita iarăși mi-a zâmbit<br>
+<br>
+Și iar întreabă după voi.<br>
+<br>
+O, cântece, vă mulțumesc,<br>
+<br>
+Voi sunteți iarăși lângă mine,<br>
+<br>
+Ca și în zilele senine,<br>
+<br>
+Când îi spuneam că o iubesc.<br>
+<br>
+Eu vă simțeam neliniștirea,<br>
+<br>
+Căci sufereați necunoscute.<br>
+<br>
+Din fundul inimii tăcute<br>
+<br>
+Ieșiți! A re-nviat iubirea!<br>
+<br>
+Și sunteți dulci și sunteți multe,<br>
+<br>
+Adesea m-ați făcut să plâng,<br>
+<br>
+Dar azi din nou o să vă strâng<br>
+<br>
+Că are cine să v-asculte.<br>
+<br>
+Ea vă iubește și vă cheamă,<br>
+<br>
+Cătați-o iar frumos și blând,<br>
+<br>
+Ca să vă uite-așa curând<br>
+<br>
+Nu se putea, vă este mamă.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cincinat Pavelescu
+* **Temă:** cantec
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

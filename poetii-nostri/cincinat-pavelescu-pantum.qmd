@@ -1,0 +1,106 @@
+---
+title: "Pantum"
+subtitle: "Cincinat Pavelescu"
+author: "Doctor Shrink"
+date: "2026-12-19"
+categories: [poezie, spoken-word, lacrimi]
+image: "../images/themes/lacrimi.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wNc_2tVIzj8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Vântul smulge frunza moartă<br>
+<br>
+Pe pustiile cărări,<br>
+<br>
+Raza gândului mă poartă<br>
+<br>
+În albastre depărtări...<br>
+<br>
+Pe pustiile cărări<br>
+<br>
+Toamna zvântură nisipul,<br>
+<br>
+În albastre depărtări<br>
+<br>
+Parcă-i văd şi astăzi chipul.<br>
+<br>
+Toamna zvântură nisipul<br>
+<br>
+Presărat cu frunze d-aur,<br>
+<br>
+Parcă-i văd şi astăzi chipul<br>
+<br>
+Sub al buclelor tezaur...<br>
+<br>
+Presărat cu frunze d-aur<br>
+<br>
+Crângul plânge-al său noroc,<br>
+<br>
+Sub al buclelor tezaur<br>
+<br>
+Ochii ei păreau de foc.<br>
+<br>
+Crângul plânge-al său noroc,<br>
+<br>
+Plânge crângu-a pustiire...<br>
+<br>
+Ochii ei păreau de foc<br>
+<br>
+Când citeau a mea iubire!<br>
+<br>
+Plânge crângu-a pustiire,<br>
+<br>
+Vânturi aprige-l străpung...<br>
+<br>
+Când citea a mea iubire<br>
+<br>
+Mă strângea în braţe lung.<br>
+<br>
+Vânturi aprige-l străpung,<br>
+<br>
+Simte crângul c-o să moară.<br>
+<br>
+Mă strângea în braţe lung<br>
+<br>
+Nestatornica fecioară.<br>
+<br>
+Simte crângul c-o să moară,<br>
+<br>
+Pe când frunza-i plânge-n vânt...<br>
+<br>
+Nestatornica fecioară<br>
+<br>
+Mi-a făcut un jurământ; —<br>
+<br>
+Pe când frunza-i plânge-n vânt,<br>
+<br>
+Se-ntristează văi şi lunci,<br>
+<br>
+Mi-a făcut un jurământ...<br>
+<br>
+Unde-i vremea de atunci?<br>
+<br>
+Se-ntristează văi şi lunci<br>
+<br>
+Suferind aceeaşi soartă...<br>
+<br>
+Unde-i vremea de atunci?<br>
+<br>
+— Vântul smulge frunza moartă.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cincinat Pavelescu
+* **Temă:** lacrimi
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

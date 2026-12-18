@@ -1,0 +1,138 @@
+---
+title: "E-aşa de tristă aşteptarea"
+subtitle: "Cincinat Pavelescu"
+author: "Doctor Shrink"
+date: "2026-12-19"
+categories: [poezie, spoken-word, durere]
+image: "../images/themes/durere.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/zEovclXdXIQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+E-aşa de tristă aşteptarea când ştii c-aştepţi zadarnic!<br>
+<br>
+Şi-aşa de tristă e speranţa când ştii că n-ai la ce spera...<br>
+<br>
+Şi-aşa de jalnică-i chemarea când ştii că nu te poate-aude...<br>
+<br>
+Şi-aşa de grea e resemnarea<br>
+<br>
+Şi-aşa e chinul de amarnic,<br>
+<br>
+Când tot aştepţi, aştepţi zadarnic<br>
+<br>
+Şi ştii că n-ai ce aştepta...<br>
+<br>
+Încât de s-ar găsi cuvinte<br>
+<br>
+Să-exprimi a tale simţăminte,<br>
+<br>
+Să poţi aşterne pe hârtie<br>
+<br>
+Şi suferinţă,<br>
+<br>
+Şi durere,<br>
+<br>
+Şi lacrimile ce-n tăcere<br>
+<br>
+Le verşi amar<br>
+<br>
+Dar în zadar,<br>
+<br>
+În aşteptarea celui care<br>
+<br>
+Nu vrea să vie,<br>
+<br>
+Nici să scrie<br>
+<br>
+Şi nici să ştie<br>
+<br>
+Că tot aştepţi, aştepţi zadarnic ca să vie...<br>
+<br>
+De s-ar găsi cuvinte, zic,<br>
+<br>
+Să poţi aşterne pe hârtie<br>
+<br>
+Această mare tragedie<br>
+<br>
+Ce-unor-ar pare un nimic,<br>
+<br>
+Atuncea s-ar mişca şi munţii,<br>
+<br>
+Şi stâncile s-ar sfărâma;<br>
+<br>
+Şi stelele din cer s-ar rupe,<br>
+<br>
+Şi-oceanele ar îngheţa,<br>
+<br>
+Şi norii s-ar preface-n lacrimi,<br>
+<br>
+Şi toţi vulcanii ar erupe,<br>
+<br>
+Şi lava lor ar arunca<br>
+<br>
+Pe inimile reci ca gheaţa,<br>
+<br>
+Pe sufletele împietrite<br>
+<br>
+Şi pe conştiinţele-ncărcate<br>
+<br>
+De suferinţi pricinuite,<br>
+<br>
+De lacrimi,<br>
+<br>
+Din nopţi nedormite.<br>
+<br>
+Şi s-ar mişca întreaga lume!<br>
+<br>
+La fel un rege ca ţiganul...<br>
+<br>
+Şi ar lăsa din mână tocul<br>
+<br>
+Acel ce scrie;<br>
+<br>
+Şi ciocanul<br>
+<br>
+Acel ce bate;<br>
+<br>
+Şi ţăranul<br>
+<br>
+Ar zvârli din mâini toporul,<br>
+<br>
+Şi mosorul,<br>
+<br>
+Ţesătorul,<br>
+<br>
+Şi-ar merge fiecare<br>
+<br>
+Să-şi găsească acela care<br>
+<br>
+Plânge, plânge şi aşteaptă<br>
+<br>
+-- Tot zadarnic ca să vie<br>
+<br>
+Acela ce nu vrea să vie,<br>
+<br>
+Acela ce nu vrea să scrie,<br>
+<br>
+Acela ce nu vrea să ştie<br>
+<br>
+Că s-ar putea ca încă astăzi<br>
+<br>
+Să se despartă pe vecie.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cincinat Pavelescu
+* **Temă:** durere
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
