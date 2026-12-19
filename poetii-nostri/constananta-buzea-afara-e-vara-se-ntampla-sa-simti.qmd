@@ -1,0 +1,62 @@
+---
+title: "Afară e vară se-ntâmplă să simți"
+subtitle: "Constanţa Buzea"
+author: "Doctor Shrink"
+date: "2026-12-20"
+categories: [poezie, spoken-word, caldura]
+image: "../images/themes/caldura.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/uD5TVrryBRM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Mă cere, mă naște<br>
+<br>
+Și-n viață mă lasă<br>
+<br>
+Colina – această genune frumoasă.<br>
+<br>
+Nu știu ce se întâmplă, petreceri de taină,<br>
+<br>
+Tămâia din brazi o sorb frunzele pale,<br>
+<br>
+Asupra mea vine cu mâinile tale<br>
+<br>
+O umbră străină în vechea ta haină.<br>
+<br>
+Afară e vară – se-ntâmplă să simți<br>
+<br>
+Cu sângele rece,<br>
+<br>
+Cu frigul în dinți.<br>
+<br>
+Ca fructele-ciorchine stau pietrele-n val.<br>
+<br>
+Hotarnic e murmurul care le vine<br>
+<br>
+din morții închiși în ulcioare pe deal.<br>
+<br>
+Cu cât mă despart de putere, de zile,<br>
+<br>
+Câștigul se strînge-n pupile,<br>
+<br>
+Închide tu ochii<br>
+<br>
+Și trece-mi în somn<br>
+<br>
+Cu dor, răstignitul meu domn.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constanţa Buzea
+* **Temă:** caldura
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

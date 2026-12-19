@@ -1,0 +1,72 @@
+---
+title: "Leagăn (vol. Ape cu plute)"
+subtitle: "Constanţa Buzea"
+author: "Doctor Shrink"
+date: "2026-12-20"
+categories: [poezie, spoken-word, copilarie]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/M1toPQX8T0A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Când toate vocile sunt sfinte,<br>
+<br>
+Ca fără gură, fără simț,<br>
+<br>
+Și spiritul un cal cu prinț,<br>
+<br>
+Urmând neliniștii rănite<br>
+<br>
+De dinainte de păcat,<br>
+<br>
+Crengi cresc cum vinele de sânge<br>
+<br>
+În fătul încă nemișcat.<br>
+<br>
+Fratele meu din întuneric,<br>
+<br>
+Prădați de-am fi de-aceeași zi!<br>
+<br>
+Urmând neliniștii rănite,<br>
+<br>
+Cuvintele ne vor gândi.<br>
+<br>
+Zvârliți în astenia largă,<br>
+<br>
+În lume suferi-vom mult<br>
+<br>
+Deșertăciunea minții noastre,<br>
+<br>
+Tu să vorbești, eu să ascult.<br>
+<br>
+Urmând neliniștii rănite<br>
+<br>
+Eu cred în leagănul rămas,<br>
+<br>
+Unde tu vii ca să te chinui,<br>
+<br>
+Perechea mea fără de glas.<br>
+<br>
+Ce lume răpitoare, totuși,<br>
+<br>
+Câți iambi de aur ți-am trimis!<br>
+<br>
+Cât somn respiră poezia<br>
+<br>
+Din leșurile care-au scris!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constanţa Buzea
+* **Temă:** copilarie
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

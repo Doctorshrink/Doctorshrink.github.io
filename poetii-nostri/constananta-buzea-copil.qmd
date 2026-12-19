@@ -1,0 +1,66 @@
+---
+title: "Copil"
+subtitle: "Constanţa Buzea"
+author: "Doctor Shrink"
+date: "2026-12-20"
+categories: [poezie, spoken-word, copilarie]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZvlcxxLL0Hc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+cu degetele pline de ghimpi<br>
+<br>
+cu solzi și polen pe obraji<br>
+<br>
+te caut<br>
+<br>
+străbat un ținut foșnitor<br>
+<br>
+cu stoguri de iarbă pe loc<br>
+<br>
+și turme<br>
+<br>
+am buzele arse de vânt<br>
+<br>
+și părul meu dulce miroase<br>
+<br>
+a somn<br>
+<br>
+te simt liniștită răcoare<br>
+<br>
+prin tine visez să mă uit<br>
+<br>
+lună gri<br>
+<br>
+sunt greierii pe umerii mei<br>
+<br>
+crengi libere umbre sorb cer<br>
+<br>
+sunt tristă<br>
+<br>
+mi-e bine gândind cum se duc<br>
+<br>
+spirale de nori către nordul cu păsări<br>
+<br>
+va fi când va fi un extaz<br>
+<br>
+solemnă m-așez de pe-acum<br>
+<br>
+în genunchi
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constanţa Buzea
+* **Temă:** copilarie
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,42 @@
+---
+title: "Un cântec, numai unul..."
+subtitle: "Cincinat Pavelescu"
+author: "Doctor Shrink"
+date: "2026-12-20"
+categories: [poezie, spoken-word, cantec]
+image: "../images/themes/cantec.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/EqLdRD1Nae8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Un cântec, numai unul încă,<br>
+<br>
+Și-n urmă, inimă, tăcere;<br>
+<br>
+Aș vrea s-ascult a mea durere<br>
+<br>
+Cum plânge-n taina ei adâncă.<br>
+<br>
+Un cântec, numai unul încă,<br>
+<br>
+Dar blând ca și o mângâiere,<br>
+<br>
+Că poate va avea putere<br>
+<br>
+Să-nmoaie inima-i de stâncă.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cincinat Pavelescu
+* **Temă:** cantec
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

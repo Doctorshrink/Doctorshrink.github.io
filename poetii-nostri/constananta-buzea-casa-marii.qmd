@@ -1,0 +1,82 @@
+---
+title: "Casa mării"
+subtitle: "Constanţa Buzea"
+author: "Doctor Shrink"
+date: "2026-12-20"
+categories: [poezie, spoken-word, casa, mare]
+image: "../images/themes/casa.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CIoODI7zZP8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Zile mari de vara<br>
+Tarmul prelungeste<br>
+Cortul lor de-atâtea ori senin.<br>
+<br>
+Pe nisip, amara<br>
+Umbra unui peste zburator ?<br>
+Iluzie de chin.<br>
+<br>
+Valuri vin, si nouri<br>
+Ies din casa marii<br>
+Amintind corabii care-au fost.<br>
+<br>
+Una cu nisipul,<br>
+Noi gândim profilul lent imaginat<br>
+Si fara rost.<br>
+<br>
+Rasaritul, pârgul racoros<br>
+Ridica soarelui<br>
+Din ce în ce mai mic.<br>
+<br>
+Barcile par fixe-n ancore de piatra,<br>
+Duse prea departe<br>
+În nimic.<br>
+<br>
+Câteodata pacea<br>
+E atât de dulce,<br>
+Câteodata în amiezi astept<br>
+<br>
+Sa apara vântul<br>
+Ca un om albastru,<br>
+Transparent, cu mâinile pe piept.<br>
+<br>
+Dar se înmulteste<br>
+Serpuind în scurte tresariri<br>
+Caldura de nisip.<br>
+<br>
+Bronz de coif,<br>
+De platosa, de scuturi,<br>
+Ne înstraineaza vechiul chip.<br>
+<br>
+Plajele sunt linse,<br>
+Animalul marii<br>
+Parc-ar fi ranit si muritor,<br>
+<br>
+Se jeleste, vine<br>
+Pâna-n preajma noastra,<br>
+Lacrameaza, cere ajutor.<br>
+<br>
+Zile mari de vara<br>
+Seri în nemiscare<br>
+Pierd pe drum un timp de împrumut.<br>
+<br>
+Noptile sunt parca<br>
+O surpare neagra<br>
+De lumina arsa în trecut.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constanţa Buzea
+* **Temă:** casa, mare
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

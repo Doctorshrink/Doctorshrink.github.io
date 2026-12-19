@@ -1,0 +1,80 @@
+---
+title: "Copilul nemișcat (Țăranca)"
+subtitle: "Cintio Vitier"
+author: "Doctor Shrink"
+date: "2026-12-20"
+categories: [poezie, spoken-word, copilarie, sat, tara]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZHUGyaiIcOI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Și-atât de discret - în ciuda aburului<br>
+<br>
+de orez din cameră, pe care pasărea-l unduiește -<br>
+<br>
+am privit mâinile tale mari, țăranco<br>
+<br>
+cu piele fieroasă, căptușită de-o sclipire-adâncă<br>
+<br>
+ca floarea de aur; iar tu uscai<br>
+<br>
+întunecate și  neașteptate dezamăgiri,<br>
+<br>
+cu șorțul tău proaspăt, zburând; apoi, fixându-mă, mi-ai pus,<br>
+<br>
+în timp ce vântul freca osul subțire al stufului<br>
+<br>
+cu  unduirea sa, muzica pe care-o aud<br>
+<br>
+în sărăcie, ca o inimă-ndepărtată uneori.<br>
+<br>
+Și-atât de discret - în ciuda aburului<br>
+<br>
+de orez din cameră, pe care pasărea-l unduiește -<br>
+<br>
+mă gândesc la mâinile tale frumoase, țăranco, mereu.<br>
+<br>
+El niño inmóvil (Campesina)<br>
+<br>
+Y así calladamente contra el humo<br>
+<br>
+del arroz en el cuarto que el sinsonte tornasola,<br>
+<br>
+miré tus grandes manos, campesina<br>
+<br>
+férrea de piel, forrada súbita de chispa honda<br>
+<br>
+como la flor de oro; y tú secabas<br>
+<br>
+unas oscuras decepciones imprevistas<br>
+<br>
+con tu perenne delantal, volando; y fija me cogiste,<br>
+<br>
+mientras frotaba el hueso fino de la cañabrava<br>
+<br>
+con su rayo el viento, la música que oigo<br>
+<br>
+en mi penuria como un lejano corazón a veces.<br>
+<br>
+Y así calladamente contra el humo<br>
+<br>
+del arroz en el cuarto que el sinsonte tornasola,<br>
+<br>
+pienso en tus bellas manos, campesina, siempre.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Cintio Vitier
+* **Temă:** copilarie, sat, tara
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
