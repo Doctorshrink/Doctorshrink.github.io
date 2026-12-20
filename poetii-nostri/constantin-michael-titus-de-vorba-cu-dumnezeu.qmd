@@ -1,0 +1,84 @@
+---
+title: "De vorbă cu Dumnezeu"
+subtitle: "Constantin Michael-Titus"
+author: "Doctor Shrink"
+date: "2026-12-21"
+categories: [poezie, spoken-word, dumnezeu]
+image: "../images/themes/dumnezeu.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6ZMCZaljV0I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Când vei cunoaşte şi tu limba noastră, Doamne,<br>
+<br>
+ce mult ne vom iubi în ziua-aceea,<br>
+<br>
+cât bine nu vom risipi în fiecare faptă...<br>
+<br>
+Şi... te vei coborâ printre plăvanii gospodarilor<br>
+<br>
+năuci de muncă şi de arşiţa agrară,<br>
+<br>
+vei mângâia în vorba lor rudimentară şi domoală<br>
+<br>
+odihna boilor robuşti şi galeşi...<br>
+<br>
+Parcă te văd cu ţâncii doar în cămăşuţe<br>
+<br>
+strânşi ca la nuntă lângă porumbar,<br>
+<br>
+şi ba le dregi piciorul la păpuşă,<br>
+<br>
+ba le şopteşti<br>
+<br>
+povestea unui corcoduş.<br>
+<br>
+Când vei cunoaşte limba noastră, Doamne,<br>
+<br>
+ce multe vom avea ca să ne spunem...<br>
+<br>
+Vei învăţa să dormi în tren cu călătorii,<br>
+<br>
+să-mparţi cu ei o pâine din desagă<br>
+<br>
+şi să te miri când unul îţi va spune<br>
+<br>
+că l-a visat pe Dumnezeu pe-un tron de foc.<br>
+<br>
+Când vei cunoaşte limba noastră<br>
+<br>
+tu n-ai s-aştepţi ca să te cheme nimeni la icoane<br>
+<br>
+şi-ai să-nţelegi din zgomotul asurzitor al lumii<br>
+<br>
+toate cuvintele strigate sau şoptite<br>
+<br>
+de muritorii rătăciţi pe străzile aglomerate de popoare.<br>
+<br>
+Şi ai să fii acolo, râvnitor şi sincer...<br>
+<br>
+Vei fi ca mine,<br>
+<br>
+ca vecinul meu,<br>
+<br>
+ca tata,<br>
+<br>
+ca mulţimea...<br>
+<br>
+Aşa ai fi când ne-ai cunoaşte limba.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constantin Michael-Titus
+* **Temă:** dumnezeu
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,66 @@
+---
+title: "Piticii din pădure"
+subtitle: "Constanţa Buzea"
+author: "Doctor Shrink"
+date: "2026-12-21"
+categories: [poezie, spoken-word, codru]
+image: "../images/themes/codru.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/gFRc-s-txSs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Piticii din pădure<br>
+<br>
+Au case în ciuperci,<br>
+<br>
+Mănâncă fragi şi mure<br>
+<br>
+Şi-ncalecă pe melci.<br>
+<br>
+Piticii nu ştiu carte,<br>
+<br>
+Nu ştiu nici poezii,<br>
+<br>
+Şi melcii-i duc departe,<br>
+<br>
+În lungi călătorii.<br>
+<br>
+Îi urcă în copacii<br>
+<br>
+Cu coajă şi frunziş,<br>
+<br>
+Şi ochii lor, săracii,<br>
+<br>
+Se uită în cruciş.<br>
+<br>
+Şi melcii-i duc la şcoală<br>
+<br>
+La şcoala de pitici,<br>
+<br>
+În zori de zi îi scoală<br>
+<br>
+Ceasornicul arici.<br>
+<br>
+Ariciul are ace<br>
+<br>
+Mai multe ca un ceas<br>
+<br>
+Şi le dă bobârnace<br>
+<br>
+Piticilor în nas.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constanţa Buzea
+* **Temă:** codru
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,54 @@
+---
+title: "Un nas de copil"
+subtitle: "Constanţa Buzea"
+author: "Doctor Shrink"
+date: "2026-12-21"
+categories: [poezie, spoken-word, copilarie]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/tVKV-bldBFI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Povestea începe la prânz<br>
+<br>
+Sau ţine din zori până-n seară:<br>
+<br>
+Un nas de copil mi s-a plâns<br>
+<br>
+Că duce doi saci cu povară,<br>
+<br>
+Şi n-are măgari ca să-i care,<br>
+<br>
+Căci ei duc samarul cu sare,<br>
+<br>
+Şi n-are nici boi ca să-i ducă,<br>
+<br>
+Sunt boii în luncă, la muncă,<br>
+<br>
+Şi n-are nici cai ca să-i poarte,<br>
+<br>
+Sunt caii-n câmpie, departe,<br>
+<br>
+Şi n-are trăsură să-i plimbe,<br>
+<br>
+Nici alt nas cu care să-i schimbe.<br>
+<br>
+Povestea aceasta prea tristă<br>
+<br>
+Sfârşeşte precis în batistă.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constanţa Buzea
+* **Temă:** copilarie
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,84 @@
+---
+title: "Biografie strâmbă"
+subtitle: "Constantin Michael-Titus"
+author: "Doctor Shrink"
+date: "2026-12-21"
+categories: [poezie, spoken-word, copilarie]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/PKHewPGE0wg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Copilăria mea<br>
+<br>
+a adormit de pripas prin magazinele portului<br>
+<br>
+şi a polemizat în fiecare zi cu foamea.<br>
+<br>
+A învăţat să scrie alfabetul<br>
+<br>
+de la copiii căpitanului de port<br>
+<br>
+şi-a însemnat numele Grazzielei<br>
+<br>
+pe scândura smolită a unei magazii<br>
+<br>
+care-a fost prădată într-o noapte de hoţi.<br>
+<br>
+Copilăria mea<br>
+<br>
+a încărcat şi descărcat<br>
+<br>
+în echipa de hamali a lui nenea Mitru,<br>
+<br>
+un novac zdrenţăros cu inima de aur,<br>
+<br>
+care spunea că pe sfinţi<br>
+<br>
+i-au făcut cucoanele şi domnii<br>
+<br>
+ce veneau cu pekinezii la băi.<br>
+<br>
+Copilăria mea<br>
+<br>
+a iubit înainte pe Grazziela cu călcâiele crăpate<br>
+<br>
+dintr-un sat bulgăresc,<br>
+<br>
+apoi pe aceea care o slujea pe domnişoara Mary<br>
+<br>
+şi într-o zi<br>
+<br>
+copilăria mea<br>
+<br>
+s-a îndrăgostit de Grazziela unei limuzini<br>
+<br>
+ce venea din Bucureşti.<br>
+<br>
+De-atunci copilăria mea<br>
+<br>
+s-a întâlnit cu Grazziela<br>
+<br>
+în privirile spălăcite<br>
+<br>
+ale femeilor din speluncile porturilor<br>
+<br>
+şi răcnetul dezamăgirilor ei<br>
+<br>
+s-a sinucis în fiecare zi cu alcool...
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constantin Michael-Titus
+* **Temă:** copilarie
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

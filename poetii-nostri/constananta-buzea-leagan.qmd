@@ -1,0 +1,70 @@
+---
+title: "Leagăn"
+subtitle: "Constanţa Buzea"
+author: "Doctor Shrink"
+date: "2026-12-21"
+categories: [poezie, spoken-word, copilarie]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/JkGXlp9ibAc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+copil suit în alungit<br>
+<br>
+conturul flăcării comorii<br>
+<br>
+de ce nu te-aș fi dăruit<br>
+<br>
+unor mirări ale culorii<br>
+<br>
+în săli florale și umbroase<br>
+<br>
+tu chemi acele stări la care<br>
+<br>
+mortal de greu e de ajuns<br>
+<br>
+sufletul cărților miroase<br>
+<br>
+ca florile de mucegai<br>
+<br>
+și câte-o trăsătură zboară<br>
+<br>
+albind de-un praf imaginar<br>
+<br>
+la ruptă oră și amară<br>
+<br>
+când cu surâsul semănai<br>
+<br>
+al îngerilor din altar<br>
+<br>
+când pentru moarte mă decid<br>
+<br>
+în liniștea-ți voi face semn<br>
+<br>
+prin care ochii își închid<br>
+<br>
+pleoapele de untdelemn<br>
+<br>
+să pari a nu mă fi văzut<br>
+<br>
+te leagăn lin și te îndemn<br>
+<br>
+și eu la rândul meu părând<br>
+<br>
+a contempla același gând
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constanţa Buzea
+* **Temă:** copilarie
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

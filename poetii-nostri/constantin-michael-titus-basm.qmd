@@ -1,0 +1,74 @@
+---
+title: "Basm"
+subtitle: "Constantin Michael-Titus"
+author: "Doctor Shrink"
+date: "2026-12-21"
+categories: [poezie, spoken-word, copilarie]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jxdc7UTSZQs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Da,<br>
+<br>
+sunt copil şi beau smântâna din ulcică,<br>
+<br>
+mănânc dulceaţa din paharul cel mare al lui Dumnezeu.<br>
+<br>
+Da, sunt copil şi-mi este totdeauna foame:<br>
+<br>
+de sărutări, de mângâieri, de bucurii, de tine<br>
+<br>
+şi nu ajung nicicând să am destul.<br>
+<br>
+Da,<br>
+<br>
+sunt copil şi mă ascund în sânul feeriei<br>
+<br>
+pe care tu o izbuteşti cu ochii şi cu zâmbetul iubirii.<br>
+<br>
+Eu mă ascund în feeria ce mi-o faci<br>
+<br>
+şi te pătrund cu mângâieri,<br>
+<br>
+te fur şi-atunci plutim pe aripile visului<br>
+<br>
+pe care numai noi doi îl ştim<br>
+<br>
+şi amândoi ne contopim şi inimă şi corp<br>
+<br>
+acolo pe tărâmul unde tot ce-i vis e-adevărat.<br>
+<br>
+Da,<br>
+<br>
+sunt copil,<br>
+<br>
+iar tu eşti pentru mine lumea,<br>
+<br>
+un cer cu multe stele,<br>
+<br>
+luna,<br>
+<br>
+poveştile închipuite<br>
+<br>
+şi minunea...<br>
+<br>
+Eu ştiu că sunt adevărate<br>
+<br>
+pentru că sunt copil.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constantin Michael-Titus
+* **Temă:** copilarie
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
