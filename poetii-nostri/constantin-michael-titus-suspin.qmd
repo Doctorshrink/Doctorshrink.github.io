@@ -1,0 +1,64 @@
+---
+title: "Suspin"
+subtitle: "Constantin Michael-Titus"
+author: "Doctor Shrink"
+date: "2026-12-22"
+categories: [poezie, spoken-word, lacrimi]
+image: "../images/themes/lacrimi.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/mRHJtlamE_Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+De-atâta frig<br>
+<br>
+mi-ngheaţă gândurile-n creier<br>
+<br>
+ca lespezile albe din cavouri.<br>
+<br>
+A înserat demult în mine viaţa<br>
+<br>
+şi când îmi pic pe gânduri lacrimi rare,<br>
+<br>
+ecoul lor<br>
+<br>
+s-adună rece-n mine.<br>
+<br>
+În piept<br>
+<br>
+mi-a stat din umblet ceasul<br>
+<br>
+ce-a măsurat în clipe tinereţea;<br>
+<br>
+din miezul lui<br>
+<br>
+azi creşte-apocaliptic<br>
+<br>
+un bolovan din rocile-amintirii<br>
+<br>
+cu forma lui tocită de cădere.<br>
+<br>
+Pe tâmple-mi creşte<br>
+<br>
+bruma algă-a toamnei<br>
+<br>
+şi-aştept în fiecare clipă,<br>
+<br>
+să-mi ningă cerul<br>
+<br>
+fulgi pe bolovan.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constantin Michael-Titus
+* **Temă:** lacrimi
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

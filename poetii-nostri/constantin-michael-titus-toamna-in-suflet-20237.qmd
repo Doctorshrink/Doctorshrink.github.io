@@ -1,0 +1,64 @@
+---
+title: "Toamna în suflet"
+subtitle: "Constantin Michael-Titus"
+author: "Doctor Shrink"
+date: "2026-12-22"
+categories: [poezie, spoken-word, suflet, toamna]
+image: "../images/themes/suflet.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/2uc6XlGFKU8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Îmi fuge gândul rece printre frunze,<br>
+<br>
+De parc-ar vrea pe vânt să se răzbune;<br>
+<br>
+Din cer îmi pică umedă pe suflet<br>
+<br>
+O negură de vise ca un doliu.<br>
+<br>
+Aş vrea să fiu şi eu ca gândul toamnei;<br>
+<br>
+Să-mi îngenunche tot ce-mi iese-n cale,<br>
+<br>
+Să fiu temut de florile naturii,<br>
+<br>
+Să cuceresc puterea de-a ucide.<br>
+<br>
+Să fiu un rege peste regii lumii,<br>
+<br>
+Pe cap să port coroană blestemată,<br>
+<br>
+Iar trupul meu de ftizie să geamă,<br>
+<br>
+Contaminând de el o lume-ntreagă.<br>
+<br>
+M-aş logodi cu toamna ofticoasă,<br>
+<br>
+Aş îndrăgi obrazul prost fardat,<br>
+<br>
+I-aş săruta îngheţul de pe buze<br>
+<br>
+Şi-am construi pe lume cimitire...<br>
+<br>
+Nemuritori sub steaua morţii noastre,<br>
+<br>
+Am guverna o ţară de morminte;<br>
+<br>
+Pe cruci aş pune-o stemă sângerândă...
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constantin Michael-Titus
+* **Temă:** suflet, toamna
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

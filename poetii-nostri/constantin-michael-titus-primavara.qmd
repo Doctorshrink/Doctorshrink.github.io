@@ -1,0 +1,88 @@
+---
+title: "Primăvara"
+subtitle: "Constantin Michael-Titus"
+author: "Doctor Shrink"
+date: "2026-12-22"
+categories: [poezie, spoken-word, primavara]
+image: "../images/themes/primavara.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/M-icMfNT_5s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Primăvara mea<br>
+<br>
+ce năvălea în public<br>
+<br>
+depletită,<br>
+<br>
+zgomotoasă,<br>
+<br>
+ce Dumnezeu vărsa<br>
+<br>
+cu-atâta abundenţă<br>
+<br>
+pe străzile-mbrăcate cu sidef duminecal,<br>
+<br>
+era româncă<br>
+<br>
+şi se proptea cu umărul<br>
+<br>
+de fiecare casă.<br>
+<br>
+Primăvara mea<br>
+<br>
+mă-ntâmpina la fiecare colţ de stradă<br>
+<br>
+cu bulgări cristalini de râs dezordonat<br>
+<br>
+şi-mi flutura apoi în semn de pace<br>
+<br>
+cămaşa-i albă şi subţire ca un vis.<br>
+<br>
+Când uneori îi fugăream necuminţenia trupească<br>
+<br>
+mi se-ascundea în colţ de suflet<br>
+<br>
+şi-apoi pe negândite mă îmbrăţişa<br>
+<br>
+cu gustul amărui de mugur verde<br>
+<br>
+al buselor de cocaină roşie ca o jertfă.<br>
+<br>
+Dar primăvara mea<br>
+<br>
+este acum cenuşie ca o tristeţe<br>
+<br>
+şi n-o mai întâlnesc la nici un colţ de stradă.<br>
+<br>
+O caut şi-o găsesc la marginea oraşului<br>
+<br>
+pe maidanele buburoase<br>
+<br>
+într-o rochie decolorată,<br>
+<br>
+cu părul strâns sub basma<br>
+<br>
+şi puţin îmbătrânită.<br>
+<br>
+Acolo primăvara mea<br>
+<br>
+se joacă de-a casa<br>
+<br>
+cu copiii care toată iarna au adunat surcele.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constantin Michael-Titus
+* **Temă:** primavara
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

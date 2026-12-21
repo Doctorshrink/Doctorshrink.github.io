@@ -1,0 +1,96 @@
+---
+title: "Rugăciune"
+subtitle: "Constantin Michael-Titus"
+author: "Doctor Shrink"
+date: "2026-12-22"
+categories: [poezie, spoken-word, dumnezeu, tata]
+image: "../images/themes/dumnezeu.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/F9vFyyaTEpM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Din pete luminoase de suflet<br>
+<br>
+şi din colţuri ascuţite de gândire,<br>
+<br>
+te-am adunat, Doamne,<br>
+<br>
+şi te-am numit “Tatăl Nostru”.<br>
+<br>
+“Tatăl Nostru carele eşti în ceruri”...<br>
+<br>
+care ne-ai dăruit mântuirea,<br>
+<br>
+ţi-au spus bătrânii noştri.<br>
+<br>
+Care ai purtat pe osândiţi pe câmpul de luptă<br>
+<br>
+şi care nu mai poţi lăcrima niciodată,<br>
+<br>
+îţi spunem noi,<br>
+<br>
+pentru că,<br>
+<br>
+de când te-am adunat, Doamne,<br>
+<br>
+tu ai uitat că eşti fiul nostru,<br>
+<br>
+noi, oamenii<br>
+<br>
+pe care ne-ai stăpânit ca tată<br>
+<br>
+dăruit de generaţia întâia a lumii.<br>
+<br>
+Când ne-ai certat<br>
+<br>
+cuvântul tău avea chip de osândă,<br>
+<br>
+iar când de pe pământ am murmurat:<br>
+<br>
+“Şi ne iartă nouă greşelile noastre”,<br>
+<br>
+tu ne-ai dat răzbunare<br>
+<br>
+căci am făcut din chipul tău<br>
+<br>
+de fiu al omului<br>
+<br>
+asemănat cu omul<br>
+<br>
+un Dumnezeu de foc<br>
+<br>
+cu inima de jar ca iadul,<br>
+<br>
+care-a topit cuvântul nostru<br>
+<br>
+în vidul incandescent al inimii sale<br>
+<br>
+şi ne-a bătut libertatea în cuie la icoane.<br>
+<br>
+Te-am răstignit ca să nu mai semeni cu noi<br>
+<br>
+şi-apoi te-am înviat şi te-am urcat la ceruri<br>
+<br>
+ca pe zburătorul din poveste.<br>
+<br>
+...............................................<br>
+<br>
+Te-am ajutat aşa<br>
+<br>
+să nu uiţi că eşti fiul nostru...
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constantin Michael-Titus
+* **Temă:** dumnezeu, tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

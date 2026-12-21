@@ -1,0 +1,90 @@
+---
+title: "Singurătate"
+subtitle: "Constantin Michael-Titus"
+author: "Doctor Shrink"
+date: "2026-12-22"
+categories: [poezie, spoken-word, singuratate]
+image: "../images/themes/singuratate.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ojDoJFqCgaI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Singurătate,<br>
+<br>
+vino,<br>
+<br>
+şi-ai să găseşti la mine doar pereţii...<br>
+<br>
+Dar nu cumva să treci pe strada mare<br>
+<br>
+căci te-ar cunoaşte de departe presimţirea<br>
+<br>
+şi-ar suferi.<br>
+<br>
+Să vii prin dos.<br>
+<br>
+Sări peste gardul putred din grădină,<br>
+<br>
+fă-ţi loc prin bălăriile crescute<br>
+<br>
+pe lângă cuşca-n care ştii un câine;<br>
+<br>
+n-o să te latre,<br>
+<br>
+nu mai este...<br>
+<br>
+Am să te port prin camerele goale,<br>
+<br>
+în beci,<br>
+<br>
+în pod<br>
+<br>
+şi-afară pe terasă,<br>
+<br>
+ca un samsar în casă de vânzare.<br>
+<br>
+Dar tu<br>
+<br>
+să nu ţii seamă<br>
+<br>
+dac-ai să vezi păianjeni mari cu cruce<br>
+<br>
+în colţuri de tavan şi geamuri,<br>
+<br>
+stafii şi umbre, haşurând pereţii,<br>
+<br>
+să nu le-alungi, loc vei avea destul.<br>
+<br>
+Gustând parfumul funerar<br>
+<br>
+din hainele lor lungi şi negre<br>
+<br>
+vei îndrăgi muţenia şi dansul,<br>
+<br>
+cum am făcut şi eu când m-am mutat.<br>
+<br>
+Treceau uşor:<br>
+<br>
+prin carnea mea,<br>
+<br>
+prin păr,<br>
+<br>
+prin suflet,<br>
+<br>
+purtând în paşi ecoul fără zgomot.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constantin Michael-Titus
+* **Temă:** singuratate
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
