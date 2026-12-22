@@ -1,0 +1,54 @@
+---
+title: "Neamurile proaste"
+subtitle: "Corneliu Vadim Tudor"
+author: "Doctor Shrink"
+date: "2026-12-23"
+categories: [poezie, spoken-word, tara]
+image: "../images/themes/tara.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/5ehCE4KafiE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Cîte neamuri proaste în această ţară!<br>
+<br>
+Suflete de slugă, lepre, mitocani<br>
+<br>
+Se întrec în vile, au maşini la scară<br>
+<br>
+Ştiu doar o deviză: bani şi iarăşi bani!<br>
+<br>
+N-au prea multă şcoală, cam de clasa IV-a,<br>
+<br>
+Dar au prins clişee la televizor<br>
+<br>
+Toţi au doctorate, să-i admire şatra<br>
+<br>
+Ţipă mahalaua în osînza lor.<br>
+<br>
+Şi ce morgă tîmpă! Ifose stupide!<br>
+<br>
+Ochelari de aur, ţoale de import!<br>
+<br>
+Fac pe francmasonii, intră prin partide…<br>
+<br>
+Ah, voi, neamuri proaste, nu vă mai suport<br>
+<br>
+Pentru mine sînteţi nişte linge blide<br>
+<br>
+Ouă de năpîrcă, ce duhnesc a mort.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Corneliu Vadim Tudor
+* **Temă:** tara
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,118 @@
+---
+title: "Mămăliga tot va exploda"
+subtitle: "Corneliu Vadim Tudor"
+author: "Doctor Shrink"
+date: "2026-12-23"
+categories: [poezie, spoken-word, mama]
+image: "../images/themes/mama.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/xW16J3XUmcY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Motto: „Cu rău să-i pierdem pe cei răi”…<br>
+<br>
+(TUDOR VLADIMIRESCU)<br>
+<br>
+Dacă asta-i criza, e mai rea ca moartea!<br>
+<br>
+Toate o iau razna, lumea n-are bani.<br>
+<br>
+N-au probleme hoţii, care îşi fac partea<br>
+<br>
+Ţara e condusă doar de şarlatani.<br>
+<br>
+Noi trăim o criză dublă: cea externă<br>
+<br>
+Şi cea provocată de cîţiva rechini.<br>
+<br>
+Iau executorii fulgii de la pernă<br>
+<br>
+Iau chiar şi icoana la care te-nchini.<br>
+<br>
+Te aruncă-n stradă cîte o golancă<br>
+<br>
+Are ajutoare: poliţişti, notari<br>
+<br>
+Banca azi te face chiar să dormi pe-o bancă<br>
+<br>
+Într-un Circ al Foamei, printre boschetari.<br>
+<br>
+Nu se mai respectă nici o Lege-n ţară<br>
+<br>
+Numai Legea Junglei, parcă ne-am tîmpit<br>
+<br>
+Pasărea speranţei este tot mai rară<br>
+<br>
+Ţara asta blîndă s-a sălbăticit.<br>
+<br>
+Se ascund bogaţii, fug ca şobolanii<br>
+<br>
+Numărul şi-l schimbă des la telefon<br>
+<br>
+Harpagoni balcanici îşi îngroapă banii<br>
+<br>
+Necrofori ai crizei, inimi de carton.<br>
+<br>
+Nimeni nu ajută, nu întinde-o mînă<br>
+<br>
+Celui care n-are, sau e grav bolnav.<br>
+<br>
+Nu credeam că poate fi aşa hapsînă<br>
+<br>
+Ţara ce-a dat lumii un Orpheu moldav.<br>
+<br>
+Ţara Mioriţei şi-a lui Ars Amandi<br>
+<br>
+Ţara creştinată de Andrei, cîndva.<br>
+<br>
+India renaşte prin Mahatma Gandhi –<br>
+<br>
+Dar pe noi, românii, cine ne-o salva?<br>
+<br>
+Ne-am întors în peşteri, scapă cine poate<br>
+<br>
+Ne-a fugit şi vechiul înger păzitor.<br>
+<br>
+Liftele spurcate, rupte-n fund şi-n coate<br>
+<br>
+Fac averi în spume, căci e vremea lor.<br>
+<br>
+Din această criză nimeni n-o să iasă<br>
+<br>
+Decît cu tămîie şi cu vată-n nas.<br>
+<br>
+Sau, mai ştii minunea? O măciucă groasă<br>
+<br>
+Hercule ne spune că ne-a mai rămas.<br>
+<br>
+Nu-i lăsaţi pe ciocli să vă bage-n comă<br>
+<br>
+Hai, reanimarea! Inventaţi ceva!<br>
+<br>
+Noi sîntem Poporul! Criza-i o fantomă!<br>
+<br>
+Mîine, mămăliga tot va exploda!<br>
+<br>
+Toţi săracii lumii strigă, se răscoală<br>
+<br>
+Pîrîie Planeta de revolta lor.<br>
+<br>
+Deşteptarea, Ţară! Scoală-te din boală!<br>
+<br>
+Jos cu mafioţii şi ia-i la omor!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Corneliu Vadim Tudor
+* **Temă:** mama
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

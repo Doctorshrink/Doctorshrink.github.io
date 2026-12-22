@@ -1,0 +1,66 @@
+---
+title: "Dumnezeu e nihilist"
+subtitle: "Constantin Mille"
+author: "Doctor Shrink"
+date: "2026-12-23"
+categories: [poezie, spoken-word, dumnezeu]
+image: "../images/themes/dumnezeu.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/fno0M7J1GnU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Popi cu pletele cărunte din Bizanţa sau din Roma,<br>
+<br>
+Tu ce porţi pe a ta frunte mitra scump´atâtor ţări,<br>
+<br>
+Voi portarii sfinţi ai groapei prea sfinţitei Învieri,<br>
+<br>
+Ce cu fumul de tămâie şi cu ruga şi aroma<br>
+<br>
+Cătră cerurile´nalte strigaţi numele lui Crist,<br>
+<br>
+Plecaţi fruntea, plecaţi fruntea, Domnul vostru-i nihilist.<br>
+<br>
+Şi când Domnul e cu-aceia care lupt´ pentru dreptate,<br>
+<br>
+Slugile nu trebui oare ca să fie ca şi el?<br>
+<br>
+Dumnezeu aruncă astăzi în tiranele palate<br>
+<br>
+Roşul fulger al mâniei – să ucidă un mişel.<br>
+<br>
+El aprobă-asasinatul, Dumnezeu e nihilist,<br>
+<br>
+Plecaţi fruntea, slugi vrăjmaşe, falşi apostoli ai lui Crist.<br>
+<br>
+Popi cu pletele cărunte, o, voi slugi necredincioase,<br>
+<br>
+Vă ascundeţi faţa voastră, Dumnezeu e mâniat,<br>
+<br>
+Iar tu, fiară omenească, cu gândiri neomeneoase,<br>
+<br>
+Avortor, te uită – astăzi ceasul morţii ţi-a sunat.<br>
+<br>
+Tu, mulţime flămânzită, ce de veacuri ţii pe spate<br>
+<br>
+Temelia lumii care drept răsplată-ţi dă venin,<br>
+<br>
+Te deşteaptă, vezi şi cerul l´a ta luptă cum ia parte:<br>
+<br>
+Cerul fulgere posede – ţie bombele-ţi rămân.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constantin Mille
+* **Temă:** dumnezeu
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

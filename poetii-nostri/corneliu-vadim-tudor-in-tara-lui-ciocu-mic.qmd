@@ -1,0 +1,72 @@
+---
+title: "În țara lui Ciocu-mic"
+subtitle: "Corneliu Vadim Tudor"
+author: "Doctor Shrink"
+date: "2026-12-23"
+categories: [poezie, spoken-word, tara]
+image: "../images/themes/tara.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/eBRtb7vuEZs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+În ţara lui Ciocu&#x27; mic<br>
+<br>
+S-a pus bir şi pe nimic<br>
+<br>
+Şi se minte, şi se fură<br>
+<br>
+Iar românul mult îndură.<br>
+<br>
+Vlad Ţepeş, Măria Ta,<br>
+<br>
+Ieşi din groapă, nu mai sta<br>
+<br>
+Şi trage-i pe hoţi în ţeapă<br>
+<br>
+Trece-i prin foc şi prin apă<br>
+<br>
+Fiindcă prea s-au îmbuibat<br>
+<br>
+Şi-au scos ţara la mezat.<br>
+<br>
+Ni se sinucid bătrînii<br>
+<br>
+Mamelor le seacă sînii<br>
+<br>
+Mor copiii prin spitale<br>
+<br>
+Peste tot e numai jale.<br>
+<br>
+Arză-i-ar focul de hoţi,<br>
+<br>
+De bandiţi şi mafioţi,<br>
+<br>
+Să-i ferească Dumnezeu<br>
+<br>
+Să mai stea în drumul meu<br>
+<br>
+Le dau vilă-n Periprava<br>
+<br>
+Şi piscină la Jilava.<br>
+<br>
+Le confisc averea toată<br>
+<br>
+Jos cu tagma lor spurcată<br>
+<br>
+Bată-i Dumnezeu să-i bată!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Corneliu Vadim Tudor
+* **Temă:** tara
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

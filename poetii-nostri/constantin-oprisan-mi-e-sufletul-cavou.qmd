@@ -1,0 +1,68 @@
+---
+title: "Mi-e sufletul cavou"
+subtitle: "Constantin Oprişan"
+author: "Doctor Shrink"
+date: "2026-12-23"
+categories: [poezie, spoken-word, suflet]
+image: "../images/themes/suflet.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/dLZJ7a3VR94" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Mi-e sufletul cavou de gheață,<br>
+<br>
+În care doarme-ntins un mire<br>
+<br>
+Ucis în fapt de dimineață,<br>
+<br>
+În ochi c-o altă amintire.<br>
+<br>
+În jur, fecioarele nebune<br>
+<br>
+Mai poartă candelele stinse;<br>
+<br>
+Le arde-n pieptul de cărbune<br>
+<br>
+Misterul vieții necuprinse.<br>
+<br>
+O noapte grea, materială,<br>
+<br>
+De nepătruns, încet se lasă,<br>
+<br>
+Prinzându-și aripa reală<br>
+<br>
+În părul moale de mătasă.<br>
+<br>
+Se lasă ceața prin unghere,<br>
+<br>
+Mai neagră negura se cerne<br>
+<br>
+Pe frunți de marmoră-n tăcere,<br>
+<br>
+Simbol al liniștii eterne.<br>
+<br>
+Le va-mpietri sub lespezi plânsul,<br>
+<br>
+În boabe mari cât diamantul,<br>
+<br>
+Ducând alăturea cu dânsul,<br>
+<br>
+În piept și-n inimă, neantul.<br>
+<br>
+(Preluat din Constantin Oprișan - Cărțile Spiritului și alte poezii, ediție îngrijită de Pr. Gheorghe Calciu, Marcel Petrișor, Răzvan Codrescu, Ed. Christiana, București 2009)
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Constantin Oprişan
+* **Temă:** suflet
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
