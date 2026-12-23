@@ -1,0 +1,61 @@
+---
+title: "Privind masca mortuară a lui Eminescu"
+subtitle: "Corneliu Vadim Tudor"
+author: "Doctor Shrink"
+date: "2026-12-24"
+categories: [poezie, spoken-word, moarte]
+image: "../images/themes/moarte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CeE5FbEDo_w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Să trec uşor cu palma pe masca mortuară<br>
+(eu nu credeam vreodată s-ajung a o privi)<br>
+prin fagii Bucovinei să fie primăvară<br>
+un recviem să curgă din corn în zori de zi<br>
+<br>
+Ţărăncilor din Putna le înflorească iia<br>
+să-i iasă dinainte ca unui voievod<br>
+căci pentru noi, românii, acesta e Mesia<br>
+cu tălpile în cuie şi sîngele pe rod<br>
+<br>
+Aşa cum stă de singur ca într-un metru antic<br>
+e ca o stea căzută în iarba altui veac<br>
+iar fruntea îşi frămîntă portalul ei gigantic<br>
+şi buzele a milă supremă se desfac<br>
+<br>
+L-a ferecat durerea pe stînca zînei Dochii<br>
+în raza lumînării pomeţii bat în mov<br>
+ca două pîini bătrîne i se afundă ochii<br>
+în somn îi supurează fîntînile lui Iov<br>
+<br>
+Efigie în aur şi diamanticale<br>
+profil ca munţii Lunii purificaţi prin foc<br>
+plîng spasmele genezei în cearcănele sale<br>
+îi muşcă lupii steaua cea fără de noroc<br>
+<br>
+Şi telegrama Havas întîrzie cu anii<br>
+peste Scrisoarea III-a sigiliul s-a răcit<br>
+de-un secol strigă Eli, oh, lama sabachtani<br>
+pe el uitarea noastră de azi l-a-nnebunit<br>
+<br>
+Ei îi dezmierd cu palma acest vulcan de cretă<br>
+un tei afumă cerul pe dealul din Copou<br>
+păziţi-i bine masca, e arma lui secretă<br>
+răzbunător şi rece, el va veni din nou!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Corneliu Vadim Tudor
+* **Temă:** moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

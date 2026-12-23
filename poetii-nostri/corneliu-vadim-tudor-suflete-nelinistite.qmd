@@ -1,0 +1,90 @@
+---
+title: "Suflete neliniștite"
+subtitle: "Corneliu Vadim Tudor"
+author: "Doctor Shrink"
+date: "2026-12-24"
+categories: [poezie, spoken-word, suflet]
+image: "../images/themes/suflet.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/DXkg0U9Bczo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Suflete neliniştite<br>
+<br>
+Ale oamenilor morţi<br>
+<br>
+De ce nu aveţi odihnă<br>
+<br>
+Şi ne bateţi azi la porţi?<br>
+<br>
+Triste ne intraţi în vise<br>
+<br>
+Fără-a spune un cuvînt<br>
+<br>
+Cine oare vă trimite<br>
+<br>
+De dincolo de mormînt?<br>
+<br>
+Nu aveţi îngăduinţa<br>
+<br>
+Să ne spuneţi, clar, ce vreţi<br>
+<br>
+Ochii voştri ne imploră:<br>
+<br>
+„Nu-nţelegeţi? Nu puteţi?”<br>
+<br>
+La fereastra minţii noastre<br>
+<br>
+Staţi o clipă şi plecaţi<br>
+<br>
+Aveţi buzele cusute -<br>
+<br>
+Ce mesaj vreţi să ne daţi?<br>
+<br>
+Alţii au trecut de vamă<br>
+<br>
+Rar se mai gîndesc la noi<br>
+<br>
+Doar voi n-aveţi paşaportul<br>
+<br>
+Pentru lumea de apoi.<br>
+<br>
+Suflete rătăcitoare<br>
+<br>
+Ce-aţi rămas aici zălog?<br>
+<br>
+Eu pentru iertarea voastră<br>
+<br>
+Îngenunchez şi mă rog<br>
+<br>
+Fii bun şi iartă-le, Doamne,<br>
+<br>
+Indiferent ce-au făcut<br>
+<br>
+Noi prin Valea Umbrei Morţii<br>
+<br>
+Mergem de cînd ne-am născut.<br>
+<br>
+Trece-le, Tu, Styxul, Doamne,<br>
+<br>
+La părinţii lor, Îţi cer<br>
+<br>
+Odihnească-se în pace<br>
+<br>
+E loc pentru toţi în cer.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Corneliu Vadim Tudor
+* **Temă:** suflet
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

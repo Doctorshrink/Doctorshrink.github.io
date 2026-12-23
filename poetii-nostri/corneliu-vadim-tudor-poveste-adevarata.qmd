@@ -1,0 +1,212 @@
+---
+title: "Poveste adevărată"
+subtitle: "Corneliu Vadim Tudor"
+author: "Doctor Shrink"
+date: "2026-12-24"
+categories: [poezie, spoken-word, copilarie]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/mIYIsH_443U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Amurg englez, cu ceaiul translucid,<br>
+<br>
+e ora cinci pe un cadran de iarbă<br>
+<br>
+când amfore de smirnă se deschid<br>
+<br>
+tăcuţii elfi ai mării să le soarbă.<br>
+<br>
+Când diligenţe vin dinspre infern<br>
+<br>
+chemate prin formule alchimiste<br>
+<br>
+şi când pe ţărm năvoadele aştern<br>
+<br>
+sirene reci, cu ochi de ametiste.<br>
+<br>
+Ce molcom cad fuioarele de spleen<br>
+<br>
+pe cărămida vechilor castele,<br>
+<br>
+nervuri din Evul Mediu sanguin<br>
+<br>
+cu şanţ de apă şi cu poduri grele,<br>
+<br>
+Cu grinzi de palisandru şi gazon<br>
+<br>
+precum un craniu tuns la mânăstire<br>
+<br>
+din halebarda pusă pe blazon<br>
+<br>
+mai curge sânge de email subţire.<br>
+<br>
+Aici, într-un salon împărătesc<br>
+<br>
+la umbria ferestrei ca armura,<br>
+<br>
+păzită-n somn de-un câine ciobănesc,<br>
+<br>
+visează-n leagăn primogenitura.<br>
+<br>
+Copil vrăjit în băi trandafirii<br>
+<br>
+şi în mătăsuri bleu cu monogramă,<br>
+<br>
+un monsegnior curând îi va sluji<br>
+<br>
+botezul în cristelniţa de-aramă.<br>
+<br>
+Neprihănit şi fraged ca un zeu<br>
+<br>
+respiră stins în stampa de amiază –<br>
+<br>
+bătrînul dog, cu trunchiul lui de leu<br>
+<br>
+adulmecă-n răstimpuri şi oftează.<br>
+<br>
+Îl simte de prieten şi stăpân,<br>
+<br>
+ca mâine doar vor hoinări alături,<br>
+<br>
+vor umple vadul ciutelor cu fân,<br>
+<br>
+vor scutura pădurea de omături.<br>
+<br>
+Armurier şi gardă îi va fi,<br>
+<br>
+îi va aduce iepurii în gură,<br>
+<br>
+de când aşteaptă el această zi<br>
+<br>
+să aibă un tovarăş pe măsură!<br>
+<br>
+Înalţă slavă nobilei femei<br>
+<br>
+care-a avut destinul să îl nască,<br>
+<br>
+fără sudoarea zbuciumului ei<br>
+<br>
+murea de-a pururi spiţa lor regească.<br>
+<br>
+Adie vântul reavăn în brocard,<br>
+<br>
+copilul doarme-n faguri de răcoare,<br>
+<br>
+în galionul Soarelui mai ard<br>
+<br>
+napoleoni de aur prin frunzare.<br>
+<br>
+Amurg englez, contesa s-a trezit,<br>
+<br>
+supraveghează cina ce-o să vină<br>
+<br>
+un corn de vînătoare rătăcit<br>
+<br>
+revarsă o nelinişte-n surdină.<br>
+<br>
+Nelămurită teamă fără rost,<br>
+<br>
+un porţelan de Sevres spart aiurea,<br>
+<br>
+un ochi zbătut, sau poate somnul prost,<br>
+<br>
+ori poate noaptea cotropind pădurea.<br>
+<br>
+Dar ce se-aude oare în donjon,<br>
+<br>
+ce mugete de fiară zbuciumată?<br>
+<br>
+Acolo doarme nobilul cocon,<br>
+<br>
+ce tragedie, Doamne, ne e dată?<br>
+<br>
+S-a năpustit pe scări în sus, urlând,<br>
+<br>
+frânturi de rugăciune îşi îngaimă,<br>
+<br>
+în faţa ei, cu botul sângerând<br>
+<br>
+stă dogul mut, încremenit de spaimă.<br>
+<br>
+Ea într-un fulger scurt şi-a-nchipuit<br>
+<br>
+odorul sfârtecat în colţi de fiară,<br>
+<br>
+o puşcă grea, cu patul aurit<br>
+<br>
+a smuls din panoplia princiară.<br>
+<br>
+A tras cu sânge rece, de bărbat,<br>
+<br>
+mari cheaguri roşii i-au ţâşnit pe rochii<br>
+<br>
+şi-n craniul vietăţii, spulberat<br>
+<br>
+a mai văzut cum lăcrimară ochii.<br>
+<br>
+Erau întorşi spre ea, în chip ciudat,<br>
+<br>
+de parcă fiara aştepta răsplată,<br>
+<br>
+un fel de milă fără de păcat<br>
+<br>
+pentru pedeapsa cea nemeritată.<br>
+<br>
+Dar cine se mai uită la un leş<br>
+<br>
+când pruncul sfânt e mort în leagăn, poate?<br>
+<br>
+Când porţi blestemul greu de-a fi dat greş<br>
+<br>
+lăsându-l pradă balelor turbate?<br>
+<br>
+Întredeschisă, uşa tremura,<br>
+<br>
+cum zgâlţâia ferestrele vântoasa!<br>
+<br>
+Argintul picurat din prima stea<br>
+<br>
+îndolia havuzul, iarba, casa.<br>
+<br>
+Ca prin minune, pruncul este viu,<br>
+<br>
+nevătămat şi teafăr se arată,<br>
+<br>
+se-apleacă tandru mama către fiu<br>
+<br>
+şi îi sărută fruntea asudată.<br>
+<br>
+Priveşte-n jur şi vede, în sfârşit,<br>
+<br>
+zăcînd un lup cu beregata ruptă,<br>
+<br>
+un scrin zgâriat, covorul răvăşit<br>
+<br>
+mai povestesc de sângeroasa luptă.<br>
+<br>
+Albind sub brazda de gazon bogat<br>
+<br>
+îşi doarme somnul, fericit, un câine,<br>
+<br>
+iar peste trupul lui canonizat<br>
+<br>
+un party fără seamăn va fi dat<br>
+<br>
+întru onoarea contelui de mâine…
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Corneliu Vadim Tudor
+* **Temă:** copilarie
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

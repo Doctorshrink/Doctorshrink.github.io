@@ -1,0 +1,130 @@
+---
+title: "Paște fericit"
+subtitle: "Corneliu Vadim Tudor"
+author: "Doctor Shrink"
+date: "2026-12-24"
+categories: [poezie, spoken-word, tata]
+image: "../images/themes/tata.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/TDqxaXMCFhI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Motto: „Fiindcă atît de mult a iubit Dumnezeu lumea, că a dat pe singurul Lui Fiu, pentru ca oricine crede în El să nu piară, ci să aibă viaţă veşnică”.<br>
+<br>
+Evanghelia după Ioan (3:16)<br>
+<br>
+E Paştele, prieteni, pe-o cruce de lumină<br>
+<br>
+Mîntuitorul nostru la noapte o să vină<br>
+<br>
+Va da deoparte piatra cu braţul Lui cel sfînt<br>
+<br>
+Soldaţii or să cadă netrebnici la pămînt<br>
+<br>
+Nu are chip de înger, nici voce de copil<br>
+<br>
+E aburul psaltirii pe fluviul lui April<br>
+<br>
+De veţi vedea în iarbă icoana unui miel<br>
+<br>
+Împărăţind o lume - să ştiţi că este El<br>
+<br>
+Cutreieră prin haos de două mii de ani<br>
+<br>
+Azi îl trimite Tatăl din nou la Ghetsimani<br>
+<br>
+E semn înalt că vine şi nu va mai pleca<br>
+<br>
+Ticăloşită-i lumea şi epoca e grea<br>
+<br>
+Ucide fiu pe tată şi maica pruncul său<br>
+<br>
+E foamete, şi spaimă, şi-o ducem tot mai rău<br>
+<br>
+E vremea de pe urmă, Sodoma stă să cadă<br>
+<br>
+Catapeteasma lumii plezneşte ca o spadă<br>
+<br>
+Azi nu mai e ruşine, nici frică de păcat<br>
+<br>
+Devine tîlhăria politică de stat<br>
+<br>
+În numele iubirii de oameni şi dreptate<br>
+<br>
+Se minte şi se fură, se spulberă tratate<br>
+<br>
+Parcă întreaga spumă de drojdie şi sînge<br>
+<br>
+A veacului acesta pe frunte ni se strînge<br>
+<br>
+Ce-i de făcut? Şi cine mai ştie calea bună?<br>
+<br>
+Popoarele par turme pe vreme de furtună<br>
+<br>
+Biserica, ea însăşi, şi-a pîngărit amvonul<br>
+<br>
+În trîmbiţe tuna-va curînd Armaghedonul<br>
+<br>
+Şi-n larma asta surdă de arme funerare<br>
+<br>
+Într-un halou de flăcări stă Îngerul călare<br>
+<br>
+Aduce din înalturi o veste tuturora:<br>
+<br>
+Nădejdea e în Domnul! Nu disperaţi! E ora!<br>
+<br>
+Cu cît mai grea-i zăbala la gura unui veac<br>
+<br>
+Din crucea răstignirii noi muguri se desfac<br>
+<br>
+Azi înfloreşte lemnul pe care-a stat Iisus<br>
+<br>
+Cununi de lauri verde pe frunte I s-au pus<br>
+<br>
+Îngenunchiaţi a rugă, smeriţi-vă trufia<br>
+<br>
+E Paştele! E noaptea cînd a-nviat Mesia!<br>
+<br>
+Încondeiate ouă cu picurări de ceară<br>
+<br>
+În roşu, mov, albastru şi coajă gălbioară<br>
+<br>
+Ispite ne trimite rubinul stins în vin<br>
+<br>
+Împărtăşit cu frunze sfinţite de pelin<br>
+<br>
+Bat clopote de aur spre slava lui Hristos<br>
+<br>
+Azi nu mai moare nimeni, tot omu-i mai frumos<br>
+<br>
+Îngenunchiaţi pe brazda izvorului creştin<br>
+<br>
+Arsura să vi-o stingeţi la rîul cristalin<br>
+<br>
+E vreme pentru toate: şi pentru milostenii<br>
+<br>
+Şi pentru liturghia acestei nopţi de Denii<br>
+<br>
+Jur împrejurul nostru-i un cîmp de lumînări<br>
+<br>
+Dumnezeiască pace va fi în patru zări<br>
+<br>
+Biruitor cu moartea pre moarte a călcat<br>
+<br>
+Nu plîngeţi! Aleluia! Hristos a Înviat!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Corneliu Vadim Tudor
+* **Temă:** tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

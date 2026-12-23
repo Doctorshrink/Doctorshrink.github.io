@@ -1,0 +1,56 @@
+---
+title: "Pomul de iarnă"
+subtitle: "Corneliu Vadim Tudor"
+author: "Doctor Shrink"
+date: "2026-12-24"
+categories: [poezie, spoken-word, mama]
+image: "../images/themes/mama.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ePzd6mzoggw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+O, mamă, dulce mamă, la cumpăna de ani<br>
+spăl tălpile cu smirnă la oamenii sărmani<br>
+<br>
+Să-ţi fie mai uşoară ţărâna casei noi<br>
+să-ţi lumineze calea făclii de ceară moi<br>
+<br>
+E ziua de pe urmă a unui an nebun<br>
+şi nu îmi aflu tihna, şi nu ştiu ce să spun<br>
+<br>
+Un pom de iarnă arde la fiecare geam<br>
+pocnesc colindătorii din bice mari de hram<br>
+<br>
+Cât de frumoasă-i viaţa, şi sufletul ce plin<br>
+când scapără-n potire podgorii de rubin<br>
+<br>
+Doar eu rămân cu tine, doar eu te priveghez<br>
+legenda fiinţei tale sub pleoape mi-o aşez<br>
+<br>
+Dezlănţuită-i lumea, departe de noi doi<br>
+deşertăciunea vieţii va fi mereu în toi<br>
+<br>
+Nu plânge pentru asta, tu eşti din cei aleşi<br>
+iar talgerul dreptăţii nu poate să dea greş<br>
+<br>
+La jilţul judecăţii în pace să rămâi<br>
+e scris că cei din urmă sunt mâine cei dintâi<br>
+<br>
+O, mamă, dulce mamă, luceafărul de zi<br>
+la prima înviere pe fruntea ta va fi
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Corneliu Vadim Tudor
+* **Temă:** mama
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

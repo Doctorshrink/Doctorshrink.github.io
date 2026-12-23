@@ -1,0 +1,74 @@
+---
+title: "Rugăciune"
+subtitle: "Corneliu Vadim Tudor"
+author: "Doctor Shrink"
+date: "2026-12-24"
+categories: [poezie, spoken-word, dumnezeu]
+image: "../images/themes/dumnezeu.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/LmiouiXq1-I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Doamne, dacă nu-i prea greu<br>
+<br>
+Pune ordine în haos<br>
+<br>
+Şi învaţă neamul meu<br>
+<br>
+Să se roage în pronaos.<br>
+<br>
+Doamne, dacă mă iubeşti<br>
+<br>
+Ia vrăjmaşii de pe mine<br>
+<br>
+Ştii Tu cum să-i pedepseşti<br>
+<br>
+Să-i faci lumii de ruşine.<br>
+<br>
+Doamne, dă-le la săraci<br>
+<br>
+Pâine, pace, bucurie<br>
+<br>
+Ouă roşii, vin, colaci,<br>
+<br>
+Bani de şcoală şi chirie.<br>
+<br>
+Doamne, vindecă-i, de poţi<br>
+<br>
+Pe bolnavii din spitale<br>
+<br>
+Ocroteşte-i Tu, pe toţi,<br>
+<br>
+Cu suflarea gurii Tale.<br>
+<br>
+Doamne, mergi şi la azil<br>
+<br>
+Unde plâng în pumni bătrânii<br>
+<br>
+Naufragiul lor umil<br>
+<br>
+Rupe cumpăna fântânii.<br>
+<br>
+Doamne, sfinte vietăţi<br>
+<br>
+Fără milă sunt jertfite<br>
+<br>
+Curge sânge prin cetăţi<br>
+<br>
+Îngerii Tu Ţi-i trimite.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Corneliu Vadim Tudor
+* **Temă:** dumnezeu
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
