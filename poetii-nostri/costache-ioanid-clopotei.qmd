@@ -1,0 +1,116 @@
+---
+title: "Clopoţei"
+subtitle: "Costache Ioanid"
+author: "Doctor Shrink"
+date: "2026-12-25"
+categories: [poezie, spoken-word, copilarie]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/bpCZM_-v17E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Cling-cling, clopoţei...<br>
+<br>
+Zboară îngeri printre miei,<br>
+<br>
+îngeri printre miei...<br>
+<br>
+De sus, ca un nor,<br>
+<br>
+vin oştiri de duh în zbor,<br>
+<br>
+vin să spună<br>
+<br>
+vestea bună,<br>
+<br>
+vestea unui Salvator,<br>
+<br>
+vestea unui Salvator...<br>
+<br>
+Cling-cling, clopoţei...<br>
+<br>
+Doamne, Pruncul printre miei,<br>
+<br>
+Pruncul printre miei,<br>
+<br>
+Pruncul printre miei...<br>
+<br>
+Prin ce-nalt mister<br>
+<br>
+a venit din cer<br>
+<br>
+în pustie<br>
+<br>
+şi-n urgie<br>
+<br>
+unde toate plâng şi pier,<br>
+<br>
+toate plâng şi pier...<br>
+<br>
+Cling-cling, clopoţei...<br>
+<br>
+Doamne, MIELUL printre miei,<br>
+<br>
+PRUNC sfânt, Prunc bălai,<br>
+<br>
+unde-I PRUNCUL tău din Rai?<br>
+<br>
+Unde-s oare<br>
+<br>
+crinii-n floare?<br>
+<br>
+Unde-i slava ce-o avea?<br>
+<br>
+Unde-i slava ce-o avea?<br>
+<br>
+Cling...cling, clopoţei...<br>
+<br>
+Bate vântul printre miei,<br>
+<br>
+vântul printre miei.<br>
+<br>
+Cu reci fulgi de nea.<br>
+<br>
+Şi-n omături<br>
+<br>
+cresc alături<br>
+<br>
+brazii pentru crucea grea,<br>
+<br>
+brazii pentru crucea grea...<br>
+<br>
+Cling-cling, clopoţei...<br>
+<br>
+Cânta-n noapte băieţei,<br>
+<br>
+cânta băieţei.<br>
+<br>
+Din cer, singurel,<br>
+<br>
+A venit Emanuel<br>
+<br>
+să ne-adune<br>
+<br>
+din genune,<br>
+<br>
+să ne ducă-n Rai la EL,<br>
+<br>
+să ne ducă-n Rai la EL.<br>
+<br>
+AMIN
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Costache Ioanid
+* **Temă:** copilarie
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

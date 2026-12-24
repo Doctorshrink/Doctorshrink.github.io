@@ -1,0 +1,66 @@
+---
+title: "Ce drum !"
+subtitle: "Costache Ioanid"
+author: "Doctor Shrink"
+date: "2026-12-25"
+categories: [poezie, spoken-word, drum]
+image: "../images/themes/drum.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/l9mS5dVN_78" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Ce drum sub zari de peruzele!<br>
+<br>
+Ce vis de ne&#x27;nteles pribeag!<br>
+<br>
+sa mergi cu ochii catre stele,<br>
+<br>
+privind cum una dintre ele<br>
+<br>
+ti-arata calea spre Cel Drag!...<br>
+<br>
+sa simti ca zbori printre planete<br>
+<br>
+deasupra vailor pustii,<br>
+<br>
+deasupra lumilor deserte<br>
+<br>
+spre ingerestile concerte,<br>
+<br>
+spre vesnicele simfonii!<br>
+<br>
+sa vezi o stea sub bolti senine<br>
+<br>
+venita din nemarginiri<br>
+<br>
+ca sa te cheme chiar pe tine<br>
+<br>
+din lumea asta de suspine<br>
+<br>
+in tara vesnicei iubiri!<br>
+<br>
+si-apoi sa te-nfiori deodata,<br>
+<br>
+privind c-un simtamant suprem<br>
+<br>
+cum steaua s-a oprit si, iata,<br>
+<br>
+acum lumina ei ti-arata<br>
+<br>
+un Prunc divin din Betleem!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Costache Ioanid
+* **Temă:** drum
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

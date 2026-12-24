@@ -1,0 +1,65 @@
+---
+title: "Cât de maret e Dumnezeu!"
+subtitle: "Costache Ioanid"
+author: "Doctor Shrink"
+date: "2026-12-25"
+categories: [poezie, spoken-word, dumnezeu]
+image: "../images/themes/dumnezeu.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Qnrlq8lUaq0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Cat de maret e Dumnezeu!<br>
+Vad marea cu talazuri grele,<br>
+ma-nalt pe muntii de bazalt<br>
+si-mi zboara gandul printre stele,<br>
+tot mai inalt!<br>
+<br>
+Ce-imparat isi duce-ostirea<br>
+spre un gigantic apogeu?<br>
+Acel ce-a pus in goluri firea,<br>
+Acel ce-a scris oricui menirea,<br>
+mai mult decat nemarginirea<br>
+e Tatal meu!<br>
+<br>
+Cat de temut e Dumnezeu!<br>
+Vuiau de pe Sinai ecouri<br>
+cand glasul Domnului vorbea.<br>
+Iar Moise-nainta prin nouri<br>
+si tremura...<br>
+<br>
+La tronul alb se strang sfielnic<br>
+voivozi de foc din Empireu,<br>
+Si heruvimii vin cucernic,<br>
+slavind Eternul Vistiernic.<br>
+Si-acest Stapan Atotputernic<br>
+e Tatal meu!<br>
+<br>
+Si cat de bun e Dumnezeu!<br>
+Chiar daca stelele batrane<br>
+tot au o vreme cand se-astern,<br>
+dar cine in Isus ramane<br>
+e-un fiu etern!<br>
+<br>
+Si-n fata slavei sclipitoare<br>
+in ceasul lumii cel mai greu,<br>
+acei ce-au dat pe sfintii la fiare<br>
+vedea-vor Forta Creatoare,<br>
+eu voi soptii cu adorare:<br>
+&quot;E Tatal meu...&quot;
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Costache Ioanid
+* **Temă:** dumnezeu
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

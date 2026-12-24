@@ -1,0 +1,62 @@
+---
+title: "unui defăimător din afara Țării"
+subtitle: "Corneliu Vadim Tudor"
+author: "Doctor Shrink"
+date: "2026-12-25"
+categories: [poezie, spoken-word, tara]
+image: "../images/themes/tara.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3zncNbeFzxI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+*<br>
+<br>
+*   *<br>
+<br>
+unui defăimător din afara<br>
+<br>
+Țării<br>
+<br>
+Trist cartofor, tu, monument de ură<br>
+<br>
+satyr drapat în giulgiu vişiniu<br>
+<br>
+cum vii să faci tu ordine-n cultură<br>
+<br>
+mai bine-ai vinde nasturi și rachiu<br>
+<br>
+mici echimoze-s ochii tăi de fiară<br>
+<br>
+rînjești ca rîia, hoț, cu colții răi<br>
+<br>
+mefiboşet gîngav și fără țară<br>
+<br>
+răufăcător eşti tu, cu toți ai tăi<br>
+<br>
+te-ai lăcomit din plin, aveai de toate<br>
+<br>
+stăteai pe roze-n caldul tău bîrlog<br>
+<br>
+și totuși, te mînca în fund și-n coate<br>
+<br>
+și ai sărit la creastă, pintenog<br>
+<br>
+să răstignești o nouă sanctitate<br>
+<br>
+la care eu, de-un secol, mă tot rog !...
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Corneliu Vadim Tudor
+* **Temă:** tara
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

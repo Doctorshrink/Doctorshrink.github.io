@@ -1,0 +1,74 @@
+---
+title: "Dorul"
+subtitle: "Costache Conachi"
+author: "Doctor Shrink"
+date: "2026-12-25"
+categories: [poezie, spoken-word, dor]
+image: "../images/themes/dor.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/RFuGgsJouws" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Amor! la a mea durere<br>
+<br>
+Nu fii așa de cumplit:<br>
+<br>
+Adu&#x27;mi dulcea mângâiere<br>
+<br>
+Ce din mână mi-ai răpit.<br>
+<br>
+Vai mie! că din simțire<br>
+<br>
+Un ces nu&#x27;mi lipsesce ea!<br>
+<br>
+Ah! pote-se fericire<br>
+<br>
+În lume fără de ea?<br>
+<br>
+Precum florea, zăcetore<br>
+<br>
+Făr&#x27; de rouă pre păment,<br>
+<br>
+Se vestejesce sub sore,<br>
+<br>
+Și se usucă de vent:<br>
+<br>
+Așa întru despărțire<br>
+<br>
+Se plânge inima mea!<br>
+<br>
+Ah! în lume frericire<br>
+<br>
+Pote-se fără de ea?<br>
+<br>
+Între mii de păsărele,<br>
+<br>
+Resună, cu vers plăcut,<br>
+<br>
+Glasul bietei turturele<br>
+<br>
+Ce socia &#x27;și-au perdut...<br>
+<br>
+Ș&#x27;al meu dor de despărțire<br>
+<br>
+Cu bocet așa zicea:<br>
+<br>
+Ah! pote-se fericire<br>
+<br>
+În lume fără de ea?
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Costache Conachi
+* **Temă:** dor
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,78 @@
+---
+title: "Din cer, din locuri sfinte"
+subtitle: "Costache Ioanid"
+author: "Doctor Shrink"
+date: "2026-12-25"
+categories: [poezie, spoken-word, dumnezeu]
+image: "../images/themes/dumnezeu.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QM0LBqaVNbQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Din cer, din locuri sfinte,<br>
+<br>
+spre neamul omenesc,<br>
+<br>
+al nostru drag Parinte<br>
+<br>
+trimise Fiul Sau ceresc,<br>
+<br>
+dumnezeiesc.<br>
+<br>
+Slavit sa fie Domnul,<br>
+<br>
+in veci de veci de veci, amin!<br>
+<br>
+Isus, Isus  biruitorul,<br>
+<br>
+Mielul Sfant si Salvator divin<br>
+<br>
+in veci, amin!<br>
+<br>
+Viteji au fost sub soare<br>
+<br>
+David si Ghedeon<br>
+<br>
+Dar cine sa doboare<br>
+<br>
+stravechiul sarpe de pe tron,<br>
+<br>
+chiar din Sion!<br>
+<br>
+Vazand dusmanul lumii,<br>
+<br>
+Isus, in lupta grea,<br>
+<br>
+l-a-nfrant in Ghetsimani<br>
+<br>
+si l-a zdrobit pe Golgota,<br>
+<br>
+prin jertfa Sa.<br>
+<br>
+Acum spre Tatal vesnic<br>
+<br>
+noi vom zbura-n curand,<br>
+<br>
+in haina de lumina<br>
+<br>
+pe Cel Crucuficat cantand,<br>
+<br>
+mereu cantand!<br>
+<br>
+AMIN
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Costache Ioanid
+* **Temă:** dumnezeu
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
