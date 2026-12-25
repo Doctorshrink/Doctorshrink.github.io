@@ -79,7 +79,7 @@ Une rotation complète… et je t'appartiens.
 
 -   **Titre :** Tu Es Mon Pays
 -   **Artiste :** Doctor Shrink
--   **Album :** Heart Print, Vol. 1 (chanson 6/11)
+-   **Album :** Heart Print, Vol. 1 (chanson 5/10)
 -   **Genre :** Hymne
 -   **Thème :** L'appartenance
 -   **Durée :** 3:19
@@ -202,7 +202,7 @@ One full rotation… and I belong to you.
 
 -   **Title:** Tu Es Mon Pays
 -   **Artist:** Doctor Shrink
--   **Album:** Heart Print, Vol. 1 (song 6/11)
+-   **Album:** Heart Print, Vol. 1 (song 5/10)
 -   **Genre:** Anthem
 -   **Focus:** Belonging
 -   **Duration:** 3:19

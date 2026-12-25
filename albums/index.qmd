@@ -79,7 +79,7 @@ include-after-body: js/songs.js  # Also fix JS path if needed
 <h3 class="song-title" id="heartprint-title"><a href="/albums/heartprint-vol1.html">Heart Print, Vol. 1</a></h3>
 <div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">December 26, 2026</span></div>
 </div>
-<div class="song-description"><p>Une histoire d'amour en onze chansons. A love story that begins and ends with the sea.</p></div>
+<div class="song-description"><p>Une histoire d'amour en dix chansons. A love story that begins and ends with the sea.</p></div>
 <div class="song-actions"><a href="/albums/heartprint-vol1.html" class="btn btn-primary">See the album</a></div>
 </div>
 :::
@@ -87,20 +87,12 @@ include-after-body: js/songs.js  # Also fix JS path if needed
 <!-- HEART PRINT SONGS (made by make_page.py) -->
 ```{=html}
 <style>.hp-play{display:flex;align-items:center;justify-content:center}</style>
-<div class="song-card" data-mood="tender hopeful" role="article" aria-labelledby="hp1-title">
-<div class="song-image-container"><img src="/albums/heartprint/art/01.jpg" alt="" class="song-image" loading="lazy">
-<div class="play-overlay"><a href="/albums/thegatebetweenas.html" class="play-btn-link" aria-label="The Gate Between AS"><span class="play-btn hp-play">▶️</span></a></div>
-<div class="song-badges"><span class="badge featured-badge">🌊 First-Day Ballad</span></div></div>
-<div class="song-content"><div class="song-header"><h3 class="song-title" id="hp1-title"><a href="/albums/thegatebetweenas.html" lang="fr">The Gate Between AS</a></h3>
-<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 1</span></div></div>
-<div class="song-description"><p class="">The first meeting: a coffee, bare feet in the sand.</p></div>
-<div class="song-actions"><a href="/albums/thegatebetweenas.html" class="btn btn-primary">Listen & Watch</a><button class="btn btn-outline favorite-btn" data-song="The Gate Between AS" aria-label="Add to favorites">💙</button></div></div></div>
 <div class="song-card" data-mood="longing tender" role="article" aria-labelledby="hp2-title">
 <div class="song-image-container"><img src="/albums/heartprint/art/02.jpg" alt="" class="song-image" loading="lazy">
 <div class="play-overlay"><a href="/albums/ellevientdailleurs.html" class="play-btn-link" aria-label="Elle vient d&#x27;ailleurs"><span class="play-btn hp-play">▶️</span></a></div>
 <div class="song-badges"><span class="badge featured-badge">⚓ Ballad of Silence</span></div></div>
 <div class="song-content"><div class="song-header"><h3 class="song-title" id="hp2-title"><a href="/albums/ellevientdailleurs.html" lang="fr">Elle vient d'ailleurs</a></h3>
-<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 2</span></div></div>
+<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 1</span></div></div>
 <div class="song-description"><p class="">She walks through the days without seeing me. I follow.</p></div>
 <div class="song-actions"><a href="/albums/ellevientdailleurs.html" class="btn btn-primary">Listen & Watch</a><button class="btn btn-outline favorite-btn" data-song="Elle vient d&#x27;ailleurs" aria-label="Add to favorites">💙</button></div></div></div>
 <div class="song-card" data-mood="spiritual tender" role="article" aria-labelledby="hp3-title">
@@ -108,7 +100,7 @@ include-after-body: js/songs.js  # Also fix JS path if needed
 <div class="play-overlay"><a href="/albums/etoilesalaube.html" class="play-btn-link" aria-label="Étoiles à l&#x27;Aube"><span class="play-btn hp-play">▶️</span></a></div>
 <div class="song-badges"><span class="badge featured-badge">✨ Prayer Before Dawn</span></div></div>
 <div class="song-content"><div class="song-header"><h3 class="song-title" id="hp3-title"><a href="/albums/etoilesalaube.html" lang="fr">Étoiles à l'Aube</a></h3>
-<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 3</span></div></div>
+<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 2</span></div></div>
 <div class="song-description"><p class="">A prayer before dawn, when time stands still.</p></div>
 <div class="song-actions"><a href="/albums/etoilesalaube.html" class="btn btn-primary">Listen & Watch</a><button class="btn btn-outline favorite-btn" data-song="Étoiles à l&#x27;Aube" aria-label="Add to favorites">💙</button></div></div></div>
 <div class="song-card" data-mood="passionate joyful" role="article" aria-labelledby="hp4-title">
@@ -116,7 +108,7 @@ include-after-body: js/songs.js  # Also fix JS path if needed
 <div class="play-overlay"><a href="/albums/lefeurencontrelesetoiles.html" class="play-btn-link" aria-label="Le feu rencontre les étoiles"><span class="play-btn hp-play">▶️</span></a></div>
 <div class="song-badges"><span class="badge featured-badge">🔥 Dance of Fire</span></div></div>
 <div class="song-content"><div class="song-header"><h3 class="song-title" id="hp4-title"><a href="/albums/lefeurencontrelesetoiles.html" lang="fr">Le feu rencontre les étoiles</a></h3>
-<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 4</span></div></div>
+<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 3</span></div></div>
 <div class="song-description"><p class="">Shyness leaves. The fire begins.</p></div>
 <div class="song-actions"><a href="/albums/lefeurencontrelesetoiles.html" class="btn btn-primary">Listen & Watch</a><button class="btn btn-outline favorite-btn" data-song="Le feu rencontre les étoiles" aria-label="Add to favorites">💙</button></div></div></div>
 <div class="song-card" data-mood="tender passionate" role="article" aria-labelledby="hp5-title">
@@ -124,7 +116,7 @@ include-after-body: js/songs.js  # Also fix JS path if needed
 <div class="play-overlay"><a href="/albums/cartestellaire.html" class="play-btn-link" aria-label="Carte Stellaire"><span class="play-btn hp-play">▶️</span></a></div>
 <div class="song-badges"><span class="badge featured-badge">🗺️ Slow Dance in Paris</span></div></div>
 <div class="song-content"><div class="song-header"><h3 class="song-title" id="hp5-title"><a href="/albums/cartestellaire.html" lang="fr">Carte Stellaire</a></h3>
-<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 5</span></div></div>
+<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 4</span></div></div>
 <div class="song-description"><p class="">A slow dance in Paris, her body like a map.</p></div>
 <div class="song-actions"><a href="/albums/cartestellaire.html" class="btn btn-primary">Listen & Watch</a><button class="btn btn-outline favorite-btn" data-song="Carte Stellaire" aria-label="Add to favorites">💙</button></div></div></div>
 <div class="song-card" data-mood="empowering passionate" role="article" aria-labelledby="hp6-title">
@@ -132,7 +124,7 @@ include-after-body: js/songs.js  # Also fix JS path if needed
 <div class="play-overlay"><a href="/albums/tuesmonpays.html" class="play-btn-link" aria-label="Tu Es Mon Pays"><span class="play-btn hp-play">▶️</span></a></div>
 <div class="song-badges"><span class="badge featured-badge">🌍 Anthem of Exile</span></div></div>
 <div class="song-content"><div class="song-header"><h3 class="song-title" id="hp6-title"><a href="/albums/tuesmonpays.html" lang="fr">Tu Es Mon Pays</a></h3>
-<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 6</span></div></div>
+<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 5</span></div></div>
 <div class="song-description"><p class="">You are my country, I am your country.</p></div>
 <div class="song-actions"><a href="/albums/tuesmonpays.html" class="btn btn-primary">Listen & Watch</a><button class="btn btn-outline favorite-btn" data-song="Tu Es Mon Pays" aria-label="Add to favorites">💙</button></div></div></div>
 <div class="song-card" data-mood="longing nostalgic" role="article" aria-labelledby="hp7-title">
@@ -140,7 +132,7 @@ include-after-body: js/songs.js  # Also fix JS path if needed
 <div class="play-overlay"><a href="/albums/tonparfumdanslair.html" class="play-btn-link" aria-label="Ton Parfum dans l&#x27;Air"><span class="play-btn hp-play">▶️</span></a></div>
 <div class="song-badges"><span class="badge featured-badge">🌧️ Song of Absence</span></div></div>
 <div class="song-content"><div class="song-header"><h3 class="song-title" id="hp7-title"><a href="/albums/tonparfumdanslair.html" lang="fr">Ton Parfum dans l'Air</a></h3>
-<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 7</span></div></div>
+<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 6</span></div></div>
 <div class="song-description"><p class="">She is far away. Her perfume stays, and the rain.</p></div>
 <div class="song-actions"><a href="/albums/tonparfumdanslair.html" class="btn btn-primary">Listen & Watch</a><button class="btn btn-outline favorite-btn" data-song="Ton Parfum dans l&#x27;Air" aria-label="Add to favorites">💙</button></div></div></div>
 <div class="song-card" data-mood="longing restless" role="article" aria-labelledby="hp8-title">
@@ -148,7 +140,7 @@ include-after-body: js/songs.js  # Also fix JS path if needed
 <div class="play-overlay"><a href="/albums/ondessansfil.html" class="play-btn-link" aria-label="Ondes Sans Fil"><span class="play-btn hp-play">▶️</span></a></div>
 <div class="song-badges"><span class="badge featured-badge">📡 Call Across the Sea</span></div></div>
 <div class="song-content"><div class="song-header"><h3 class="song-title" id="hp8-title"><a href="/albums/ondessansfil.html" lang="fr">Ondes Sans Fil</a></h3>
-<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 8</span></div></div>
+<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 7</span></div></div>
 <div class="song-description"><p class="">A number, a phone line, the sea between us.</p></div>
 <div class="song-actions"><a href="/albums/ondessansfil.html" class="btn btn-primary">Listen & Watch</a><button class="btn btn-outline favorite-btn" data-song="Ondes Sans Fil" aria-label="Add to favorites">💙</button></div></div></div>
 <div class="song-card" data-mood="gritty empowering" role="article" aria-labelledby="hp9-title">
@@ -156,7 +148,7 @@ include-after-body: js/songs.js  # Also fix JS path if needed
 <div class="play-overlay"><a href="/albums/pluiedenfer.html" class="play-btn-link" aria-label="Pluie d&#x27;Enfer"><span class="play-btn hp-play">▶️</span></a></div>
 <div class="song-badges"><span class="badge featured-badge">⛈️ Dance in the Storm</span></div></div>
 <div class="song-content"><div class="song-header"><h3 class="song-title" id="hp9-title"><a href="/albums/pluiedenfer.html" lang="fr">Pluie d'Enfer</a></h3>
-<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 9</span></div></div>
+<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 8</span></div></div>
 <div class="song-description"><p class="">The darkest night. He is still dancing.</p></div>
 <div class="song-actions"><a href="/albums/pluiedenfer.html" class="btn btn-primary">Listen & Watch</a><button class="btn btn-outline favorite-btn" data-song="Pluie d&#x27;Enfer" aria-label="Add to favorites">💙</button></div></div></div>
 <div class="song-card" data-mood="hopeful tender" role="article" aria-labelledby="hp10-title">
@@ -164,7 +156,7 @@ include-after-body: js/songs.js  # Also fix JS path if needed
 <div class="play-overlay"><a href="/albums/audeladetoi.html" class="play-btn-link" aria-label="Au-delà de toi"><span class="play-btn hp-play">▶️</span></a></div>
 <div class="song-badges"><span class="badge featured-badge">☔ Waltz of Return</span></div></div>
 <div class="song-content"><div class="song-header"><h3 class="song-title" id="hp10-title"><a href="/albums/audeladetoi.html" lang="fr">Au-delà de toi</a></h3>
-<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 10</span></div></div>
+<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 9</span></div></div>
 <div class="song-description"><p class="">A waltz in the rain. Then the rain goes quiet.</p></div>
 <div class="song-actions"><a href="/albums/audeladetoi.html" class="btn btn-primary">Listen & Watch</a><button class="btn btn-outline favorite-btn" data-song="Au-delà de toi" aria-label="Add to favorites">💙</button></div></div></div>
 <div class="song-card" data-mood="hopeful uplifting" role="article" aria-labelledby="hp11-title">
@@ -172,7 +164,7 @@ include-after-body: js/songs.js  # Also fix JS path if needed
 <div class="play-overlay"><a href="/albums/noscheminsetoiles.html" class="play-btn-link" aria-label="Nos Chemins Étoilés"><span class="play-btn hp-play">▶️</span></a></div>
 <div class="song-badges"><span class="badge featured-badge">🌅 Anthem of Hope</span></div></div>
 <div class="song-content"><div class="song-header"><h3 class="song-title" id="hp11-title"><a href="/albums/noscheminsetoiles.html" lang="fr">Nos Chemins Étoilés</a></h3>
-<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 11</span></div></div>
+<div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">Heart Print, Vol. 1 · 10</span></div></div>
 <div class="song-description"><p class="">Laughter at the water's edge, and the sea from the beginning.</p></div>
 <div class="song-actions"><a href="/albums/noscheminsetoiles.html" class="btn btn-primary">Listen & Watch</a><button class="btn btn-outline favorite-btn" data-song="Nos Chemins Étoilés" aria-label="Add to favorites">💙</button></div></div></div>
 ```

@@ -71,7 +71,7 @@ Jusqu'à ce que la lune nous renoue son appel.
 
 -   **Titre :** Ondes Sans Fil
 -   **Artiste :** Doctor Shrink
--   **Album :** Heart Print, Vol. 1 (chanson 8/11)
+-   **Album :** Heart Print, Vol. 1 (chanson 7/10)
 -   **Genre :** Synth-pop
 -   **Thème :** Rester relié de loin
 -   **Durée :** 2:19
@@ -118,9 +118,9 @@ Aimer de loin, c'est apprendre à vivre avec un signal faible. La chanson ne pro
 
 ## **Architecture musicale** 🎵 {.unnumbered}
 
-- Les mêmes synthés et la même basse que la chanson 7
+- Les mêmes synthés et la même basse que la chanson 6
 - Des pas courent à la place des percussions
-- L'orage monte à la fin, vers la chanson 9
+- L'orage monte à la fin, vers la chanson 8
 
 ## **Crédits et droits** 📜 {.unnumbered}
 
@@ -186,7 +186,7 @@ Until the moon ties her call to us again.
 
 -   **Title:** Ondes Sans Fil
 -   **Artist:** Doctor Shrink
--   **Album:** Heart Print, Vol. 1 (song 8/11)
+-   **Album:** Heart Print, Vol. 1 (song 7/10)
 -   **Genre:** Synth-pop
 -   **Focus:** Staying connected from afar
 -   **Duration:** 2:19
@@ -233,9 +233,9 @@ Loving from afar means learning to live with a weak signal. The song does not pr
 
 ## **Musical Architecture** 🎵 {.unnumbered}
 
-- The same synths and the same bass as song 7
+- The same synths and the same bass as song 6
 - Running footsteps instead of percussion
-- The storm rises at the end, towards song 9
+- The storm rises at the end, towards song 8
 
 ## **Credits & Rights** 📜 {.unnumbered}
 

@@ -90,7 +90,7 @@ Sans jamais la toucher, sans jamais la perdre
 
 -   **Titre :** Elle vient d'ailleurs
 -   **Artiste :** Doctor Shrink
--   **Album :** Heart Print, Vol. 1 (chanson 2/11)
+-   **Album :** Heart Print, Vol. 1 (chanson 1/10)
 -   **Genre :** Chanson française
 -   **Thème :** Aimer sans posséder
 -   **Durée :** 3:40
@@ -157,7 +157,7 @@ Doctor Shrink vit à Brisbane, en Australie. Ses chansons parlent de ce qui bles
 Produit par [thedatashrink™](https://thedatashrink.com).
 
 ::: {.hp-nav}
-[← The Gate Between AS](/albums/thegatebetweenas.html) · [L'album](/albums/heartprint-vol1.html) · [Étoiles à l'Aube →](/albums/etoilesalaube.html)
+[L'album](/albums/heartprint-vol1.html) · [Étoiles à l'Aube →](/albums/etoilesalaube.html)
 :::
 
 ::::
@@ -224,7 +224,7 @@ Without ever touching her, without ever losing her
 
 -   **Title:** Elle vient d'ailleurs
 -   **Artist:** Doctor Shrink
--   **Album:** Heart Print, Vol. 1 (song 2/11)
+-   **Album:** Heart Print, Vol. 1 (song 1/10)
 -   **Genre:** French chanson
 -   **Focus:** Loving without owning
 -   **Duration:** 3:40
@@ -291,7 +291,7 @@ Doctor Shrink lives in Brisbane, Australia. The songs speak of what wounds and w
 Produced by [thedatashrink™](https://thedatashrink.com).
 
 ::: {.hp-nav}
-[← The Gate Between AS](/albums/thegatebetweenas.html) · [The album](/albums/heartprint-vol1.html) · [Étoiles à l'Aube →](/albums/etoilesalaube.html)
+[The album](/albums/heartprint-vol1.html) · [Étoiles à l'Aube →](/albums/etoilesalaube.html)
 :::
 
 ::::
