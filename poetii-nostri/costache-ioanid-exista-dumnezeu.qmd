@@ -1,0 +1,57 @@
+---
+title: "Există Dumnezeu"
+subtitle: "Costache Ioanid"
+author: "Doctor Shrink"
+date: "2026-12-26"
+categories: [poezie, spoken-word, dumnezeu]
+image: "../images/themes/dumnezeu.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/DMQ3vlfkiAI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Nu, nu suntem un vis, o intimplare,<br>
+un lut de sine insusi framintat.<br>
+Ci ne-a zidit o Forta creatoare,<br>
+o-Ntelepciune fara de hotare.<br>
+Exista Dumnezeu cu-adevarat!<br>
+Nu, nu suntem jivine-ntunecate,<br>
+gonite de un bici ne &#x27;nduplecat.<br>
+Ci noi avem un duh si-o libertate<br>
+Si-o inima ce pentru ceruri bate.<br>
+Exista Dumnezeu cu-adevarat!<br>
+N-ar fi simtit in veci de veci tarina<br>
+Surisul unui crin imaculat,<br>
+de n-ar fi-ntins Atotstapinul mina<br>
+sa umple-n noi de simtamint fintina-<br>
+Exista Dumnezeu cu-adevarat!<br>
+Avem cu noi Scriptura ca dovada,<br>
+avem minuni si semne ne &#x27;ncetat.<br>
+Iar cine vrea pe Dumnezeu sa-L vada<br>
+sa stea In fata Lui pe baricada!<br>
+Exista Dumnezeu cu-adevarat!<br>
+Nu-i calea noastra vesnic insorita,<br>
+nu-i viata totdeauna un palat.<br>
+Dar o traim, caci merita traiti,<br>
+cind, peste lumea asta marginita,<br>
+Exista Dumnezeu cu-adevarat!<br>
+Nu, nu suntem neant! Ce fericire!<br>
+Supremul adevar s-a revelat.<br>
+Isus e-n noi, lumini si iubire.<br>
+Iar moartea e un sbor spre nemurire.<br>
+Exista Dumnezeu! Ce minunat!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Costache Ioanid
+* **Temă:** dumnezeu
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

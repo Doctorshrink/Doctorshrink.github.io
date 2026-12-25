@@ -1,0 +1,76 @@
+---
+title: "Pe-un pătul"
+subtitle: "Costache Ioanid"
+author: "Doctor Shrink"
+date: "2026-12-26"
+categories: [poezie, spoken-word, casa]
+image: "../images/themes/casa.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CZvpPNB1174" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+colind<br>
+<br>
+Pe-un pătul de fân şi floare,<br>
+<br>
+tare greu<br>
+<br>
+S-a născut Copilul-Soare,<br>
+<br>
+tare greu.<br>
+<br>
+Dar în casă ta vecine,<br>
+<br>
+n-ai o mâna de sulfine<br>
+<br>
+să Se nască şi la tine<br>
+<br>
+DUMNEZEU?<br>
+<br>
+Ia auzi ce vânt subţire,<br>
+<br>
+subţire!...<br>
+<br>
+bate rău printre caamile,<br>
+<br>
+subţirel...<br>
+<br>
+Iar tu, om cu minte-naltă,<br>
+<br>
+stai cu inima de piatră.<br>
+<br>
+N-ai tu oare-un colţ de vatră<br>
+<br>
+pentru EL?<br>
+<br>
+Plânge PRUNCUL ca o mierlă<br>
+<br>
+plâns nespus,<br>
+<br>
+că în iesle nimeni pernă nu I-a pus.<br>
+<br>
+Iar tu-n casa ta frumoasă<br>
+<br>
+te-ai culcat şi nici nu-ţi pasă.<br>
+<br>
+Nu vrei tu să-L iei în casă<br>
+<br>
+pe ISUS?<br>
+<br>
+AMIN
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Costache Ioanid
+* **Temă:** casa
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

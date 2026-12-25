@@ -1,0 +1,68 @@
+---
+title: "Pe calea stramta"
+subtitle: "Costache Ioanid"
+author: "Doctor Shrink"
+date: "2026-12-26"
+categories: [poezie, spoken-word, drum]
+image: "../images/themes/drum.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/i0JTIRg-j1Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Frate drag, pe calea noastra stramta,<br>
+<br>
+eu te vreau mereu cu gandul sus,<br>
+<br>
+Te iubesc cu-o gelozie sfanta,<br>
+<br>
+caci in lacrima ce-n ochi mi-e franta<br>
+<br>
+e iubirea blandului Isus.<br>
+<br>
+Poate azi cu varfuri de tepusa<br>
+<br>
+te-am ranit prin cele ce ti-am spus.<br>
+<br>
+Dar nu eu iti bat mereu la usa,<br>
+<br>
+nu eu suflu-n vatra prin cenusa,<br>
+<br>
+ci iubirea blandului Isus.<br>
+<br>
+Nu uita ca noi eram in moarte,<br>
+<br>
+fiecare de pacat rapus.<br>
+<br>
+Dar acum noi toti suntem o carte<br>
+<br>
+si in ea, pe orice fila-n parte,<br>
+<br>
+e iubirea blandului Isus.<br>
+<br>
+Nu-i a mea nici lacrima cea franta,<br>
+<br>
+nici cuvantul care ti l-am spus.<br>
+<br>
+Frate drag, pe calea noastra stramta,<br>
+<br>
+te iubesc cu o gelozie sfanta,<br>
+<br>
+nu a mea, sa stii, a Lui ISUs.<br>
+<br>
+AMIN
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Costache Ioanid
+* **Temă:** drum
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

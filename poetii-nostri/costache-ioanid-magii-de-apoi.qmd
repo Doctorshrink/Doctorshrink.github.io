@@ -1,0 +1,142 @@
+---
+title: "Magii de apoi"
+subtitle: "Costache Ioanid"
+author: "Doctor Shrink"
+date: "2026-12-26"
+categories: [poezie, spoken-word, copilarie]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/nHQuviw3ywY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+&quot;Dar cand va veni Fiul omului, va gasi El credinta pe pamnat?&quot; (Luca 18.8)<br>
+<br>
+De departe...de departe<br>
+<br>
+cu duh vin... cu inimi calde...<br>
+<br>
+dupa steaua lui Avraam,<br>
+<br>
+vazuta de Balaam,<br>
+<br>
+vin magii Cuvantului<br>
+<br>
+in largul pamantului,<br>
+<br>
+vin magii printre ciobani,<br>
+<br>
+dupa doua mii de ani<br>
+<br>
+sa-ntrebe ca la-nceput:<br>
+<br>
+- Oare unde S-a nascut<br>
+<br>
+Domnul Imparatilor,<br>
+<br>
+bucuria fratilor<br>
+<br>
+Luceafarul zorilor,<br>
+<br>
+dragostea surorilor?<br>
+<br>
+Iara unii din cetate<br>
+<br>
+ies cu fruntile-ncruntate<br>
+<br>
+si, privind cu gand ascuns,<br>
+<br>
+magilor le da raspuns:<br>
+<br>
+- O, voi, magi din Rasarit,<br>
+<br>
+nu stim, nici n-am auzit<br>
+<br>
+de vreun Prunc venit din cer,<br>
+<br>
+de vreun astru mesager.<br>
+<br>
+In zadar mai cautati<br>
+<br>
+prunci din ceruri intrupati!<br>
+<br>
+Nimeni azi, in lumea noastra,<br>
+<br>
+n-a vazut vreo stea maiastra<br>
+<br>
+luminand vreun han batran,<br>
+<br>
+c-un copil nascut pe fan.<br>
+<br>
+Totul, totul e-o poveste!<br>
+<br>
+Prunc din Cer la noi nu este!<br>
+<br>
+- O, ba da, voi magi de-apoi!<br>
+<br>
+Pruncul e aici la noi!<br>
+<br>
+Pruncul cel din zarea albastra<br>
+<br>
+e aici, in viata noastra!<br>
+<br>
+Pruncul-Soare, Pruncul-Crin<br>
+<br>
+e in orice piept crestin!<br>
+<br>
+El e Pruncul ce S-a dat<br>
+<br>
+sa ne spele de pacat!<br>
+<br>
+El e Odrasla lui Isai,<br>
+<br>
+ce ne creste pentru Rai!<br>
+<br>
+El ne scapa de-ndoiala.<br>
+<br>
+Noi n-avem o iesle goala!<br>
+<br>
+El ne da nadejde vie.<br>
+<br>
+Ieslea noastra nu-i pustie.<br>
+<br>
+El ne mangaie, ne-alina,<br>
+<br>
+Ieslea noastra e Lumina!<br>
+<br>
+El e Prunc si El e Miel<br>
+<br>
+Noi cantam mereu cu EL!<br>
+<br>
+El e Prunc si Creator,<br>
+<br>
+El e Staul si Pastor!<br>
+<br>
+El, din staulele noastre,<br>
+<br>
+ne va duce printre astre,<br>
+<br>
+de pe-acest intreg pamant,<br>
+<br>
+intr-un singur Staul Sfant.<br>
+<br>
+Si vom fi un singur dor,<br>
+<br>
+toti o turma si-un Pastor!<br>
+<br>
+AMIN
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Costache Ioanid
+* **Temă:** copilarie
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

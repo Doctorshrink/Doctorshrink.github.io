@@ -1,0 +1,60 @@
+---
+title: "Naşterea lui Isus"
+subtitle: "Costache Ioanid"
+author: "Doctor Shrink"
+date: "2026-12-26"
+categories: [poezie, spoken-word, suflet]
+image: "../images/themes/suflet.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qTlwzb5HpTk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Isus se naşte! Şi lumina pătrunde-n sufletele noastre.<br>
+<br>
+Şi steaua tainei străluceşte deasupra celorlalte astre.<br>
+<br>
+Cu magii azi ne închinăm şi noi, cu sufletul mergând,<br>
+<br>
+o bucurie fără seamăn simţim în inima şi-n gând!<br>
+<br>
+Azi patimile se răpun de o putere preaînălţa!<br>
+<br>
+Azi omul, luminându-şi gândul, spre cer cu inima tresaltă!<br>
+<br>
+Nădejdile se nasc în suflet. Credinţă tainic reînvie,<br>
+<br>
+căci harul sfânt acum coboară în viaţă stearpă şi pustie.<br>
+<br>
+Şi orice suflet care simte că-n el răsare-o viaţă nouă,<br>
+<br>
+e că un crin ce în petale adună stropi curaţi de rouă!<br>
+<br>
+Şi orice inima ce poartă oglindă cerului în ea,<br>
+<br>
+pentru ISUS născut în iesle, azi lumineza că o stea!<br>
+<br>
+Se nimiceste tot păcatul sub rază sfânta a iubirii...<br>
+<br>
+Azi, se deschide pentru suflet, spre cer, un drum al mântuirii!<br>
+<br>
+Cu haina albă a virtuţii tot omul poate să se-mbrace,<br>
+<br>
+căci sfânta naştere aduce în inimi linişte şi pace!<br>
+<br>
+AMIN
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Costache Ioanid
+* **Temă:** suflet
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
