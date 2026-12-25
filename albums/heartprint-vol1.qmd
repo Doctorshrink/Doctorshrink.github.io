@@ -561,7 +561,7 @@ css: heartprint/heartprint.css
 <section class="hp-hero">
 <img class="hp-hero-pic" src="/albums/heartprint/art/00.jpg" alt="">
 <div class="hp-hero-in">
-<h1>Heart Print, Vol. 1</h1>
+<div class="hp-title" role="heading" aria-level="1">Heart Print, Vol. 1</div>
 <p class="hp-fr hp-sub" lang="fr">Une histoire d'amour en onze chansons</p><p class="hp-en hp-sub" lang="en">A love story in eleven French songs</p>
 <div class="hp-lang" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" lang="fr">Français</button><button type="button" data-l="en" lang="en">English</button></div>
 <p class="hp-go"><a href="#hp-watch"><span class="hp-fr " lang="fr">▶ Regarder et écouter</span><span class="hp-en " lang="en">▶ Watch and listen</span></a></p>

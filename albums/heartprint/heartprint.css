@@ -9,7 +9,7 @@
 .hp-hero video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hp-hero::after { content: ""; position: absolute; inset: 0; background: rgba(15, 20, 25, .35); }
 .hp-hero-in { position: relative; z-index: 1; padding: 3rem 1.25rem; }
-.hp-page .hp-hero h1 { color: #fff; font-weight: 700; font-size: clamp(2.3rem, 7vw, 4.2rem); line-height: 1.1; margin: 0; border: 0; }
+.hp-page .hp-hero .hp-title { color: #fff; font-weight: 700; font-size: clamp(2.3rem, 7vw, 4.2rem); line-height: 1.1; margin: 0; border: 0; }
 .hp-page .hp-hero p.hp-sub { color: #fff; font-size: clamp(1.1rem, 3vw, 1.5rem); margin: 1rem 0 1.75rem; }
 .hp-page .hp-hero p.hp-soon { color: #fff; margin: 1.5rem 0 0; }
 .hp-lang { display: inline-flex; gap: .5rem; }
