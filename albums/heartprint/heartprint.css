@@ -1,0 +1,49 @@
+/* Heart Print album page: same colours and shapes as the Albums page */
+.hp-page { --bg-color: #0f1419; --bg-card: #242b3d; --text-color: #e8eaed; --text-color-muted: #a9afb6; --border-color: #3c4043; --primary-color: #4f9cf9; --accent-color: #e879f9;
+  max-width: 1100px; margin: 0 auto; padding: 0 0 4rem; color: var(--text-color); }
+#title-block-header { display: none; }
+.hp-page[data-lang="fr"] .hp-en, .hp-page[data-lang="en"] .hp-fr { display: none; }
+.hp-page p, .hp-page h4 + p { color: var(--text-color); margin: 0 0 1rem; line-height: 1.65; }
+.hp-hero { position: relative; overflow: hidden; text-align: center; min-height: min(62vh, 560px); display: flex; align-items: center; justify-content: center; border-radius: 15px; margin-top: 1.5rem;
+  background: linear-gradient(135deg, #0f1419 0%, #1e3a8a 30%, #7c3aed 70%, #ec4899 100%); }
+.hp-hero video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hp-hero::after { content: ""; position: absolute; inset: 0; background: rgba(15, 20, 25, .35); }
+.hp-hero-in { position: relative; z-index: 1; padding: 3rem 1.25rem; }
+.hp-page .hp-hero h1 { color: #fff; font-weight: 700; font-size: clamp(2.3rem, 7vw, 4.2rem); line-height: 1.1; margin: 0; border: 0; }
+.hp-page .hp-hero p.hp-sub { color: #fff; font-size: clamp(1.1rem, 3vw, 1.5rem); margin: 1rem 0 1.75rem; }
+.hp-page .hp-hero p.hp-soon { color: #fff; margin: 1.5rem 0 0; }
+.hp-lang { display: inline-flex; gap: .5rem; }
+.hp-lang button { min-height: 44px; padding: .5rem 1.25rem; border-radius: 25px; border: 1px solid rgba(255, 255, 255, .65); background: rgba(15, 20, 25, .45); color: #fff; font: inherit; font-weight: 500; cursor: pointer; }
+.hp-lang button[aria-pressed="true"] { background: #fff; color: #1e2a55; border-color: #fff; }
+.hp-lang button:focus-visible, .hp-song summary:focus-visible { outline: 3px solid var(--primary-color); outline-offset: 3px; }
+.hp-story { max-width: 42rem; margin: 2.75rem auto 0; text-align: center; padding: 0 1rem; }
+.hp-page .hp-story p { font-size: 1.2rem; }
+.hp-page h2 { color: #fff; font-size: 1.8rem; border: 0; margin: 3rem 0 .5rem; padding: 0; }
+.hp-page h2 span { font-size: 1rem; font-weight: 400; color: var(--text-color-muted); margin-left: .75rem; }
+.hp-page h3.hp-act { width: fit-content; font-size: 1.3rem; font-weight: 700; margin: 2rem 0 .9rem; background: linear-gradient(45deg, var(--primary-color), var(--accent-color)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.hp-song { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 15px; padding: 1.25rem 1.5rem; margin-bottom: 1rem; }
+.hp-song:hover { border-color: var(--primary-color); }
+.hp-row { display: grid; grid-template-columns: 2.2rem 1fr auto; gap: .5rem; align-items: baseline; }
+.hp-n, .hp-t { color: var(--text-color-muted); font-variant-numeric: tabular-nums; }
+.hp-page .hp-song h4 { color: #fff; font-size: 1.3rem; font-weight: 600; margin: 0 0 .25rem; }
+.hp-page .hp-song .hp-row p { margin: 0; }
+.hp-song details { margin: .5rem 0 0 2.7rem; }
+.hp-song summary { cursor: pointer; width: max-content; padding: .5rem 0; color: #8fc0fb; font-weight: 600; }
+.hp-lyrics { padding-top: .75rem; }
+.hp-page .hp-lyrics p { margin-bottom: 1.1rem; }
+.hp-credits p { max-width: 65ch; }
+@media (max-width: 560px) { .hp-song { padding: 1.1rem; } .hp-song details { margin-left: 0; } }
+.hp-page .songs-grid { padding: 0 0 1rem; max-width: none; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); }
+.hp-page .song-description p { margin: 0; }
+.hp-play { display: flex; align-items: center; justify-content: center; }
+.hp-hero-pic { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hp-page .hp-story { max-width: 860px; display: grid; grid-template-columns: 300px 1fr; gap: 3rem; align-items: center; text-align: left; }
+.hp-waves { width: 100%; border-radius: 15px; border: 1px solid var(--border-color); }
+@media (max-width: 700px) { .hp-page .hp-story { grid-template-columns: 1fr; gap: 1.5rem; text-align: center; } .hp-waves { max-width: 300px; margin: 0 auto; } }
+
+.hp-video { position: relative; width: 100%; max-width: 960px; aspect-ratio: 16 / 9; margin: 0 0 1.25rem; border-radius: 12px; overflow: hidden; background: #000; }
+.hp-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.hp-watch .hp-video { margin-inline: auto; }
+.hp-go a { display: inline-flex; align-items: center; min-height: 48px; padding: .6rem 1.6rem; border-radius: 25px; background: #fff; color: #1e2a55; font-weight: 600; text-decoration: none; }
+.hp-go a:focus-visible { outline: 3px solid #4f9cf9; outline-offset: 3px; }
+.hp-page .hp-go { margin: 1.25rem 0 0; }

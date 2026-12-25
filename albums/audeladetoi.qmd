@@ -1,0 +1,277 @@
+---
+title: "Au-delà de toi"
+author: "Doctor Shrink"
+image: heartprint/art/10-cover.jpg
+description-meta: "A waltz in the rain. Then the rain goes quiet."
+categories: [music, love, reunion, rain, waltz]
+lang: en
+anchor-sections: false
+format:
+  html:
+    toc: false
+    css: heartprint/song.css
+---
+
+```{=html}
+<div class="hp-lang hp-lang-song" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" lang="fr">Français</button><button type="button" data-l="en" lang="en">English</button></div>
+```
+
+:::: {.hp-fr lang=fr}
+## **Écouter** ▶️ {.unnumbered}
+::::
+
+:::: {.hp-en lang=en}
+## **Listen** ▶️ {.unnumbered}
+::::
+
+```{=html}
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/oD_nm_n8pDQ" title="Doctor Shrink - Au-delà de toi" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+```
+
+:::: {.hp-fr lang=fr}
+
+## **Paroles** ✍️ {.unnumbered}
+
+::: {.h5}
+**Couplet 1**  
+La pluie danse en éventail, je cherche ton visage,  
+Ombre, pénombre, moi – trois âmes sans rivage.  
+Je découpe mes morceaux, les offre en échange,  
+Tes yeux, deux phares lointains, percent le noir orage.
+
+**Refrain**  
+Ô temps, suspends ton vol ! La nuit murmure ton nom,  
+Les étoiles de bitume guident mes pas profonds.  
+Tango des ténèbres… Mais soudain, plus de chanson –  
+La pluie se tait. Tu es là. Ton feu brûle mes fronts.
+
+**Couplet 2**  
+Je traverse la bourrasque, ton rire m'envahit,  
+Le ciel pleure à l'envers, mais mon cœur se raidit.  
+Un éclair déchire l'ombre – ta voix, un cri maudit,  
+Le monde s'immobilise… Et ton souffle m'investit.
+
+**Refrain**  
+Ô temps, suspends ton vol ! La nuit craque en éclats,  
+Les réverbères tremblent sous nos pas clandestins.  
+Tango des ténèbres… Puis ton nom rompt le combat –  
+La pluie s'efface. Tu es là. L'aurore en tes mains.
+
+**Pont**  
+Le ciel retient son souffle… Un instant, tout s'arrête.  
+Ta main touche la mienne – la tempête est muette.
+
+**Final**  
+La pluie était un chant, ton absence un naufrage,  
+Mais tu es l'éternité qui brave les orages.
+:::
+
+## **Sens thérapeutique** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### L'essentiel 🎶
+
+-   **Titre :** Au-delà de toi
+-   **Artiste :** Doctor Shrink
+-   **Album :** Heart Print, Vol. 1 (chanson 10/11)
+-   **Genre :** Valse
+-   **Thème :** Se retrouver
+-   **Durée :** 3:08
+-   **Sortie :** 26 décembre 2026
+
+### Écouter maintenant 💫
+
+[Regarder sur YouTube](https://youtu.be/oD_nm_n8pDQ). Bientôt sur les autres plateformes.
+:::
+
+## **Le voyage** 🧠 {.unnumbered}
+
+Il la cherche dans la pluie. Puis la pluie se tait, et elle est là.
+
+1.  **Chercher** :  
+    « La pluie danse en éventail, je cherche ton visage »  
+    Ne pas renoncer.
+
+2.  **Le silence** :  
+    « La pluie se tait. Tu es là. Ton feu brûle mes fronts. »  
+    Le bruit s'arrête quand l'autre arrive.
+
+3.  **La main** :  
+    « Ta main touche la mienne – la tempête est muette. »  
+    Un geste suffit.
+
+
+### 🌟 **Les images**
+
+| **Image** | **Dans la chanson** | **Ce que cela dit** |
+|----------|--------------------|--------------------|
+| Les phares | « Tes yeux, deux phares lointains, percent le noir orage. » | Un regard qui montre le chemin |
+| Le temps | « Ô temps, suspends ton vol ! La nuit murmure ton nom » | Un écho du poème Le Lac de Lamartine (1820) |
+| Le naufrage | « La pluie était un chant, ton absence un naufrage » | Ce que l'absence avait fait |
+
+## **Le regard du soignant** 🩺 {.unnumbered}
+
+Les retrouvailles ne sont pas toujours bruyantes. Parfois tout s'arrête, simplement. Après la tempête, le calme peut faire peur : cette chanson aide à y entrer doucement.
+
+**NOTES D'ÉCOUTE :**
+
+- À écouter les yeux fermés, en suivant la pluie
+- Remarquez le moment exact où elle se tait
+
+## **Architecture musicale** 🎵 {.unnumbered}
+
+- Une valse, sans batterie
+- La pluie suit les paroles : elle se tait quand la chanson le dit
+- Des oiseaux à la fin, après l'orage
+
+## **Crédits et droits** 📜 {.unnumbered}
+
+- **Textes, idée et direction :** Doctor Shrink
+- **Voix et musique :** créées avec Suno
+- **Arrangements, sons ajoutés et mixage :** Ableton Live
+- **Droits :** tous droits réservés
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **À propos de l'artiste** 🎤 {.unnumbered}
+
+Doctor Shrink vit à Brisbane, en Australie. Ses chansons parlent de ce qui blesse et de ce qui répare.
+
+Produit par [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Pluie d'Enfer](/albums/pluiedenfer.html) · [L'album](/albums/heartprint-vol1.html) · [Nos Chemins Étoilés →](/albums/noscheminsetoiles.html)
+:::
+
+::::
+
+:::: {.hp-en lang=en}
+
+## **Lyrics** ✍️ {.unnumbered}
+
+::: {.h5}
+**Verse 1**  
+The rain dances like a fan, I look for your face,  
+Shadow, half-light, and me, three souls without a shore.  
+I cut myself in pieces, I offer them in exchange,  
+Your eyes, two distant beacons, pierce the black storm.
+
+**Chorus**  
+O time, suspend your flight! The night murmurs your name,  
+The stars in the asphalt guide my deep steps.  
+Tango of the darkness… But suddenly, no more song,  
+The rain goes quiet. You are here. Your fire burns my brow.
+
+**Verse 2**  
+I cross the squall, your laughter fills me,  
+The sky weeps upside down, but my heart stands firm.  
+A flash tears the shadow, your voice, a cursed cry,  
+The world stands still… And your breath takes hold of me.
+
+**Chorus**  
+O time, suspend your flight! The night cracks into pieces,  
+The street lamps tremble beneath our secret steps.  
+Tango of the darkness… Then your name ends the fight,  
+The rain fades. You are here. The dawn in your hands.
+
+**Bridge**  
+The sky holds its breath… For a moment, everything stops.  
+Your hand touches mine, the storm is silent.
+
+**Ending**  
+The rain was a song, your absence a shipwreck,  
+But you are the eternity that braves the storms.
+:::
+
+## **Therapeutic Significance** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### Essential Info 🎶
+
+-   **Title:** Au-delà de toi
+-   **Artist:** Doctor Shrink
+-   **Album:** Heart Print, Vol. 1 (song 10/11)
+-   **Genre:** Waltz
+-   **Focus:** Finding each other again
+-   **Duration:** 3:08
+-   **Release:** 26 December 2026
+
+### Experience Now 💫
+
+[Watch on YouTube](https://youtu.be/oD_nm_n8pDQ). Coming soon on other platforms.
+:::
+
+## **A Journey** 🧠 {.unnumbered}
+
+He looks for her in the rain. Then the rain goes quiet, and she is there.
+
+1.  **Searching**:  
+    “The rain dances like a fan, I look for your face”  
+    Not giving up.
+
+2.  **Silence**:  
+    “The rain goes quiet. You are here. Your fire burns my brow.”  
+    The noise stops when the other arrives.
+
+3.  **The hand**:  
+    “Your hand touches mine, the storm is silent.”  
+    One gesture is enough.
+
+
+### 🌟 **The Images**
+
+| **Image** | **In the song** | **What it says** |
+|----------|--------------------|--------------------|
+| The beacons | “Your eyes, two distant beacons, pierce the black storm.” | A gaze that shows the way |
+| Time | “O time, suspend your flight! The night murmurs your name” | An echo of Lamartine's poem Le Lac (1820) |
+| The shipwreck | “The rain was a song, your absence a shipwreck” | What absence had done |
+
+## **Healer's Vision** 🩺 {.unnumbered}
+
+Reunions are not always loud. Sometimes everything simply stops. After the storm, calm can be frightening: this song helps you step into it gently.
+
+**LISTENING NOTES:**
+
+- Listen with your eyes closed, following the rain
+- Notice the exact moment when it goes quiet
+
+## **Musical Architecture** 🎵 {.unnumbered}
+
+- A waltz, without drums
+- The rain follows the words: it stops when the song says so
+- Birds at the end, after the storm
+
+## **Credits & Rights** 📜 {.unnumbered}
+
+- **Words, idea and direction:** Doctor Shrink
+- **Voices and music:** created with Suno
+- **Arrangements, added sounds and mix:** Ableton Live
+- **License:** All rights reserved
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **About the Artist** 🎤 {.unnumbered}
+
+Doctor Shrink lives in Brisbane, Australia. The songs speak of what wounds and what mends.
+
+Produced by [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Pluie d'Enfer](/albums/pluiedenfer.html) · [The album](/albums/heartprint-vol1.html) · [Nos Chemins Étoilés →](/albums/noscheminsetoiles.html)
+:::
+
+::::
+
+```{=html}
+<script>
+(() => {
+  const w = document.querySelector(".hp-waves"); if (w && matchMedia("(prefers-reduced-motion: reduce)").matches) { w.autoplay = false; w.pause(); }
+  const page = document.body, buttons = page.querySelectorAll(".hp-lang button");
+  const set = l => { page.dataset.lang = l; document.documentElement.lang = l; buttons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.l === l))); };
+  let saved = null; try { saved = localStorage.getItem("hp-lang"); } catch (e) {}
+  const asked = new URLSearchParams(location.search).get("lang");
+  set(["fr", "en"].includes(asked) ? asked : saved || ((navigator.language || "").startsWith("fr") ? "fr" : "en"));
+  buttons.forEach(b => b.addEventListener("click", () => { set(b.dataset.l); try { localStorage.setItem("hp-lang", b.dataset.l); } catch (e) {} }));
+})();
+</script>
+```

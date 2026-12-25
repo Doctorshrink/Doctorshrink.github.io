@@ -1,0 +1,311 @@
+---
+title: "Elle vient d'ailleurs"
+author: "Doctor Shrink"
+image: heartprint/art/02-cover.jpg
+description-meta: "She walks through the days without seeing me. I follow."
+categories: [music, love, longing, distance, ocean]
+lang: en
+anchor-sections: false
+format:
+  html:
+    toc: false
+    css: heartprint/song.css
+---
+
+```{=html}
+<div class="hp-lang hp-lang-song" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" lang="fr">Français</button><button type="button" data-l="en" lang="en">English</button></div>
+```
+
+:::: {.hp-fr lang=fr}
+## **Écouter** ▶️ {.unnumbered}
+::::
+
+:::: {.hp-en lang=en}
+## **Listen** ▶️ {.unnumbered}
+::::
+
+```{=html}
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/jh1zysPD4-o" title="Doctor Shrink - Elle vient d&#x27;ailleurs" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+```
+
+:::: {.hp-fr lang=fr}
+
+## **Paroles** ✍️ {.unnumbered}
+
+::: {.h5}
+**Couplet 1**  
+Elle a des silences qui parlent tout bas  
+Des gestes légers qu'on ne comprend pas  
+Ses yeux sont des ports où l'on s'égare  
+Sans même un adieu, sans un regard  
+Elle traverse les jours sans les voir  
+Comme une ombre fragile au fond d'un miroir  
+Et moi je la suis, je vais où elle va  
+Prisonnier d'un sourire qui ne me voit pas
+
+**Refrain**  
+Elle vient d'ailleurs, d'un monde oublié  
+Où les mots qu'on dit n'ont jamais d'écho  
+Elle est si loin, même quand elle est là  
+Mon cœur est un navire amarré sous ses pas
+
+Elle vient d'ailleurs, je ne sais pas son nom  
+Mais je donnerai la terre et les saisons  
+Pour qu'un soir d'automne, sans me mentir  
+Elle pose sur moi ses lumières d'ailleurs  
+Et puis s'endormir
+
+**Couplet 2**  
+Elle n'a pas besoin de me retenir  
+Un seul de ses signes et je peux partir  
+Elle parle au vent, aux arbres, aux nuages  
+Moi je ne suis rien qu'un passager de passage  
+Ses mains dessinent des pays sans nom  
+Là où la tendresse est une illusion  
+Elle ignore qu'elle me tient tout entier  
+Comme un fou qui s'invente un amour à aimer
+
+**Refrain**  
+Elle vient d'ailleurs, d'un monde oublié  
+Où les mots qu'on dit n'ont jamais d'écho  
+Elle est si loin, même quand elle est là  
+Mon cœur est un navire amarré sous ses pas
+
+**Pont**  
+Et si un jour elle me dit viens  
+Je brûlerai mes jours, mes chaînes, mes liens  
+Je l'attends dans l'ombre, sans bruit, sans orgueil  
+Comme une étoile attend la nuit, sans sommeil
+
+**Final**  
+Elle vient d'ailleurs, elle vient d'ailleurs  
+Et je l'aime comme on aime la mer  
+Sans jamais la toucher, sans jamais la perdre
+:::
+
+## **Sens thérapeutique** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### L'essentiel 🎶
+
+-   **Titre :** Elle vient d'ailleurs
+-   **Artiste :** Doctor Shrink
+-   **Album :** Heart Print, Vol. 1 (chanson 2/11)
+-   **Genre :** Chanson française
+-   **Thème :** Aimer sans posséder
+-   **Durée :** 3:40
+-   **Sortie :** 26 décembre 2026
+
+### Écouter maintenant 💫
+
+[Regarder sur YouTube](https://youtu.be/jh1zysPD4-o). Bientôt sur les autres plateformes.
+:::
+
+## **Le voyage** 🧠 {.unnumbered}
+
+Il l'aime, et elle ne le sait pas. La chanson reste dans cet espace, entre le silence et l'aveu.
+
+1.  **Suivre** :  
+    « Et moi je la suis, je vais où elle va »  
+    L'attirance avant les mots.
+
+2.  **S'effacer** :  
+    « Moi je ne suis rien qu'un passager de passage »  
+    Se sentir petit devant celle qu'on aime.
+
+3.  **Aimer comme la mer** :  
+    « Et je l'aime comme on aime la mer »  
+    Aimer sans tenir.
+
+
+### 🌟 **Les images**
+
+| **Image** | **Dans la chanson** | **Ce que cela dit** |
+|----------|--------------------|--------------------|
+| Le navire | « Mon cœur est un navire amarré sous ses pas » | Un cœur attaché, qui pourrait partir |
+| Le port | « Ses yeux sont des ports où l'on s'égare » | Un regard où l'on se perd |
+| L'étoile | « Comme une étoile attend la nuit, sans sommeil » | La patience de celui qui attend |
+
+## **Le regard du soignant** 🩺 {.unnumbered}
+
+Il y a des amours que l'on porte seul. La chanson les regarde avec douceur, et elle dit aussi le danger : s'inventer un amour et s'oublier soi-même.
+
+**NOTES D'ÉCOUTE :**
+
+- À écouter quand un sentiment n'a pas encore trouvé ses mots
+- Demandez-vous : est-ce que j'aime cette personne, ou l'idée que j'en ai ?
+
+## **Architecture musicale** 🎵 {.unnumbered}
+
+- La mer ouvre, s'en va, puis une seule vague revient sur les derniers mots
+- Un piano lointain répond dans les silences
+- Le chœur n'entre que pour les refrains
+
+## **Crédits et droits** 📜 {.unnumbered}
+
+- **Textes, idée et direction :** Doctor Shrink
+- **Voix et musique :** créées avec Suno
+- **Arrangements, sons ajoutés et mixage :** Ableton Live
+- **Droits :** tous droits réservés
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **À propos de l'artiste** 🎤 {.unnumbered}
+
+Doctor Shrink vit à Brisbane, en Australie. Ses chansons parlent de ce qui blesse et de ce qui répare.
+
+Produit par [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← The Gate Between AS](/albums/thegatebetweenas.html) · [L'album](/albums/heartprint-vol1.html) · [Étoiles à l'Aube →](/albums/etoilesalaube.html)
+:::
+
+::::
+
+:::: {.hp-en lang=en}
+
+## **Lyrics** ✍️ {.unnumbered}
+
+::: {.h5}
+**Verse 1**  
+She has silences that speak so low  
+Light gestures no one can quite know  
+Her eyes are harbours where you lose your way  
+Without a goodbye, without a glance  
+She walks through the days without seeing them  
+Like a fragile shadow deep in a mirror  
+And I follow her, I go where she goes  
+Prisoner of a smile that does not see me
+
+**Chorus**  
+She comes from elsewhere, from a forgotten world  
+Where the words we say never find an echo  
+She is so far away, even when she is here  
+My heart is a ship moored beneath her steps
+
+She comes from elsewhere, I don't know her name  
+But I would give the earth and all the seasons  
+So that one autumn evening, without a lie,  
+She would lay on me her lights from elsewhere  
+And then fall asleep
+
+**Verse 2**  
+She has no need to hold me back  
+One sign from her and I could leave it all  
+She talks to the wind, to the trees, to the clouds  
+I am only a passenger passing through  
+Her hands draw countries without a name  
+Where tenderness is an illusion  
+She doesn't know she holds all of me  
+Like a fool who invents himself a love to love
+
+**Chorus**  
+She comes from elsewhere, from a forgotten world  
+Where the words we say never find an echo  
+She is so far away, even when she is here  
+My heart is a ship moored beneath her steps
+
+**Bridge**  
+And if one day she tells me come  
+I will burn my days, my chains, my ties  
+I wait for her in the shadows, without noise, without pride  
+As a star waits for the night, without sleep
+
+**Ending**  
+She comes from elsewhere, she comes from elsewhere  
+And I love her the way we love the sea  
+Without ever touching her, without ever losing her
+:::
+
+## **Therapeutic Significance** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### Essential Info 🎶
+
+-   **Title:** Elle vient d'ailleurs
+-   **Artist:** Doctor Shrink
+-   **Album:** Heart Print, Vol. 1 (song 2/11)
+-   **Genre:** French chanson
+-   **Focus:** Loving without owning
+-   **Duration:** 3:40
+-   **Release:** 26 December 2026
+
+### Experience Now 💫
+
+[Watch on YouTube](https://youtu.be/jh1zysPD4-o). Coming soon on other platforms.
+:::
+
+## **A Journey** 🧠 {.unnumbered}
+
+He loves her, and she does not know. The song stays in that space between silence and confession.
+
+1.  **Following**:  
+    “And I follow her, I go where she goes”  
+    Attraction before words.
+
+2.  **Fading**:  
+    “I am only a passenger passing through”  
+    Feeling small before the one you love.
+
+3.  **Loving like the sea**:  
+    “And I love her the way we love the sea”  
+    Loving without holding on.
+
+
+### 🌟 **The Images**
+
+| **Image** | **In the song** | **What it says** |
+|----------|--------------------|--------------------|
+| The ship | “My heart is a ship moored beneath her steps” | A heart tied down that could sail away |
+| The harbour | “Her eyes are harbours where you lose your way” | Eyes you can get lost in |
+| The star | “As a star waits for the night, without sleep” | The patience of the one who waits |
+
+## **Healer's Vision** 🩺 {.unnumbered}
+
+Some loves we carry alone. The song looks at them gently, and it also names the danger: inventing a love and forgetting yourself.
+
+**LISTENING NOTES:**
+
+- Listen when a feeling has not found its words yet
+- Ask yourself: do I love this person, or my idea of them?
+
+## **Musical Architecture** 🎵 {.unnumbered}
+
+- The sea opens, leaves, then a single wave returns on the last words
+- A distant piano answers in the silences
+- The choir comes in only for the choruses
+
+## **Credits & Rights** 📜 {.unnumbered}
+
+- **Words, idea and direction:** Doctor Shrink
+- **Voices and music:** created with Suno
+- **Arrangements, added sounds and mix:** Ableton Live
+- **License:** All rights reserved
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **About the Artist** 🎤 {.unnumbered}
+
+Doctor Shrink lives in Brisbane, Australia. The songs speak of what wounds and what mends.
+
+Produced by [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← The Gate Between AS](/albums/thegatebetweenas.html) · [The album](/albums/heartprint-vol1.html) · [Étoiles à l'Aube →](/albums/etoilesalaube.html)
+:::
+
+::::
+
+```{=html}
+<script>
+(() => {
+  const w = document.querySelector(".hp-waves"); if (w && matchMedia("(prefers-reduced-motion: reduce)").matches) { w.autoplay = false; w.pause(); }
+  const page = document.body, buttons = page.querySelectorAll(".hp-lang button");
+  const set = l => { page.dataset.lang = l; document.documentElement.lang = l; buttons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.l === l))); };
+  let saved = null; try { saved = localStorage.getItem("hp-lang"); } catch (e) {}
+  const asked = new URLSearchParams(location.search).get("lang");
+  set(["fr", "en"].includes(asked) ? asked : saved || ((navigator.language || "").startsWith("fr") ? "fr" : "en"));
+  buttons.forEach(b => b.addEventListener("click", () => { set(b.dataset.l); try { localStorage.setItem("hp-lang", b.dataset.l); } catch (e) {} }));
+})();
+</script>
+```

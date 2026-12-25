@@ -1,0 +1,301 @@
+---
+title: "Ton Parfum dans l'Air"
+author: "Doctor Shrink"
+image: heartprint/art/07-cover.jpg
+description-meta: "She is far away. Her perfume stays, and the rain."
+categories: [music, longing, distance, rain, memory]
+lang: en
+anchor-sections: false
+format:
+  html:
+    toc: false
+    css: heartprint/song.css
+---
+
+```{=html}
+<div class="hp-lang hp-lang-song" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" lang="fr">Français</button><button type="button" data-l="en" lang="en">English</button></div>
+```
+
+:::: {.hp-fr lang=fr}
+## **Écouter** ▶️ {.unnumbered}
+::::
+
+:::: {.hp-en lang=en}
+## **Listen** ▶️ {.unnumbered}
+::::
+
+```{=html}
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/Dj1ILBI9gXo" title="Doctor Shrink - Ton Parfum dans l&#x27;Air" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+```
+
+:::: {.hp-fr lang=fr}
+
+## **Paroles** ✍️ {.unnumbered}
+
+::: {.h5}
+**Couplet 1**  
+Je pars demain, et tout ce que je fais a tort,  
+Mon cœur bat fort sous le pouls de la nuit.  
+Seul le vent me comprend, me berce doucement,  
+Une bouteille à la main, près d'un parc qui s'enfuit.
+
+**Couplet 2**  
+Je traverse un rêve, une ville en chantier,  
+Mon cœur saute à chaque mot de cette chanson.  
+Je te sens, et j'ai envie de crier,  
+De courir dans l'ombre pour calmer ces frissons.
+
+**Refrain**  
+Si ce n'est pas de l'amour, dis-moi ce que c'est,  
+Tu me connais, de l'âme jusqu'à la lune.  
+Je cherche ta forme dans l'air, ton reflet,  
+Ton parfum dans le vent, cette douce rancune.
+
+**Couplet 3**  
+Je sais que tu vas bien, que tu ris ailleurs,  
+Mais l'enfant en moi veut ton ombre près de moi.  
+Tes boucles m'appellent, je suis un voleur,  
+Un magnétique écho perdu dans ton émoi.
+
+**Couplet 4**  
+Je regarde ta fenêtre, l'été m'enveloppe,  
+Constanta tropicale, tes souvenirs flottent.  
+Je voudrais te protéger, serrer cette enveloppe,  
+Te donner tout ce que tu veux, que l'univers le note.
+
+**Refrain**  
+Si ce n'est pas de l'amour, dis-moi ce que c'est,  
+Tu me connais, de l'âme jusqu'à la lune.  
+Je cherche ta forme dans l'air, ton reflet,  
+Ton parfum dans le vent, cette douce rancune.
+
+**Pont**  
+Comme un fou, je trace tes initiales dans le brouillard,  
+Le ciel est lourd, mais ton rire est ma constellation.
+
+**Final**  
+Si ce n'est pas de l'amour… alors laisse-moi brûler,  
+Ton absence est une mélodie que je ne peux oublier.
+:::
+
+## **Sens thérapeutique** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### L'essentiel 🎶
+
+-   **Titre :** Ton Parfum dans l'Air
+-   **Artiste :** Doctor Shrink
+-   **Album :** Heart Print, Vol. 1 (chanson 7/11)
+-   **Genre :** Pop de pluie
+-   **Thème :** Vivre avec l'absence
+-   **Durée :** 3:24
+-   **Sortie :** 26 décembre 2026
+
+### Écouter maintenant 💫
+
+[Regarder sur YouTube](https://youtu.be/Dj1ILBI9gXo). Bientôt sur les autres plateformes.
+:::
+
+## **Le voyage** 🧠 {.unnumbered}
+
+Elle est loin. Il marche dans la ville, et tout lui parle d'elle : le vent, une fenêtre, un parfum.
+
+1.  **Le départ** :  
+    « Je pars demain, et tout ce que je fais a tort »  
+    La douleur, sans détour.
+
+2.  **La question** :  
+    « Si ce n'est pas de l'amour, dis-moi ce que c'est »  
+    Chercher le nom de ce qu'on ressent.
+
+3.  **L'enfant** :  
+    « Mais l'enfant en moi veut ton ombre près de moi. »  
+    Écouter la partie de soi qui a besoin de l'autre.
+
+
+### 🌟 **Les images**
+
+| **Image** | **Dans la chanson** | **Ce que cela dit** |
+|----------|--------------------|--------------------|
+| Le parfum | « Ton parfum dans le vent, cette douce rancune. » | Le corps se souvient avant la tête |
+| Les initiales | « Comme un fou, je trace tes initiales dans le brouillard » | Écrire un nom pour le garder |
+| La mélodie | « Ton absence est une mélodie que je ne peux oublier. » | L'absence devient une chanson |
+
+## **Le regard du soignant** 🩺 {.unnumbered}
+
+Le manque n'est pas une faiblesse. Il montre la place que quelqu'un a prise. La chanson ne cherche pas à guérir trop vite : elle marche avec lui, sous la pluie.
+
+**NOTES D'ÉCOUTE :**
+
+- À écouter en marchant
+- Laissez venir une odeur ou un lieu, sans le chasser
+
+## **Architecture musicale** 🎵 {.unnumbered}
+
+- La pluie, un train au loin, des pas qui courent
+- Des enfants rient très loin, après « l'enfant en moi »
+- Elle finit sur une tonalité de téléphone, et la chanson 8 commence
+
+## **Crédits et droits** 📜 {.unnumbered}
+
+- **Textes, idée et direction :** Doctor Shrink
+- **Voix et musique :** créées avec Suno
+- **Arrangements, sons ajoutés et mixage :** Ableton Live
+- **Droits :** tous droits réservés
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **À propos de l'artiste** 🎤 {.unnumbered}
+
+Doctor Shrink vit à Brisbane, en Australie. Ses chansons parlent de ce qui blesse et de ce qui répare.
+
+Produit par [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Tu Es Mon Pays](/albums/tuesmonpays.html) · [L'album](/albums/heartprint-vol1.html) · [Ondes Sans Fil →](/albums/ondessansfil.html)
+:::
+
+::::
+
+:::: {.hp-en lang=en}
+
+## **Lyrics** ✍️ {.unnumbered}
+
+::: {.h5}
+**Verse 1**  
+I leave tomorrow, and all I do is wrong,  
+My heart beats hard beneath the pulse of the night.  
+Only the wind understands me, rocks me gently,  
+A bottle in my hand, near a park slipping out of sight.
+
+**Verse 2**  
+I cross a dream, a city half built,  
+My heart leaps at every word of this song.  
+I sense you near, and I want to cry out,  
+To run in the shadows and calm these shivers.
+
+**Chorus**  
+If this is not love, tell me what it is,  
+You know me, from my soul to the moon.  
+I look for your shape in the air, your reflection,  
+Your perfume in the wind, this sweet resentment.
+
+**Verse 3**  
+I know that you're well, that you laugh somewhere else,  
+But the child in me wants your shadow near.  
+Your curls are calling me, I am a thief,  
+A magnetic echo lost in what you feel.
+
+**Verse 4**  
+I look at your window, summer wraps around me,  
+A tropical Constanta, your memories float.  
+I would protect you, hold this envelope tight,  
+Give you all that you want, let the universe take note.
+
+**Chorus**  
+If this is not love, tell me what it is,  
+You know me, from my soul to the moon.  
+I look for your shape in the air, your reflection,  
+Your perfume in the wind, this sweet resentment.
+
+**Bridge**  
+Like a madman, I trace your initials in the fog,  
+The sky is heavy, but your laugh is my constellation.
+
+**Ending**  
+If this is not love… then let me burn,  
+Your absence is a melody I cannot forget.
+:::
+
+## **Therapeutic Significance** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### Essential Info 🎶
+
+-   **Title:** Ton Parfum dans l'Air
+-   **Artist:** Doctor Shrink
+-   **Album:** Heart Print, Vol. 1 (song 7/11)
+-   **Genre:** Rain pop
+-   **Focus:** Living with absence
+-   **Duration:** 3:24
+-   **Release:** 26 December 2026
+
+### Experience Now 💫
+
+[Watch on YouTube](https://youtu.be/Dj1ILBI9gXo). Coming soon on other platforms.
+:::
+
+## **A Journey** 🧠 {.unnumbered}
+
+She is far away. He walks through the city, and everything speaks of her: the wind, a window, a perfume.
+
+1.  **Leaving**:  
+    “I leave tomorrow, and all I do is wrong”  
+    The pain, said plainly.
+
+2.  **The question**:  
+    “If this is not love, tell me what it is”  
+    Looking for the name of what you feel.
+
+3.  **The child**:  
+    “But the child in me wants your shadow near.”  
+    Listening to the part of you that needs the other.
+
+
+### 🌟 **The Images**
+
+| **Image** | **In the song** | **What it says** |
+|----------|--------------------|--------------------|
+| The perfume | “Your perfume in the wind, this sweet resentment.” | The body remembers before the mind |
+| The initials | “Like a madman, I trace your initials in the fog” | Writing a name to keep it |
+| The melody | “Your absence is a melody I cannot forget.” | Absence becomes a song |
+
+## **Healer's Vision** 🩺 {.unnumbered}
+
+Missing someone is not a weakness. It shows the place they have taken. The song does not try to heal too fast: it walks with him in the rain.
+
+**LISTENING NOTES:**
+
+- Listen while walking
+- Let a scent or a place come to you, without pushing it away
+
+## **Musical Architecture** 🎵 {.unnumbered}
+
+- Rain, a far train, running footsteps
+- Children laugh far away, after "the child in me"
+- It ends on a telephone dial tone, and song 8 begins
+
+## **Credits & Rights** 📜 {.unnumbered}
+
+- **Words, idea and direction:** Doctor Shrink
+- **Voices and music:** created with Suno
+- **Arrangements, added sounds and mix:** Ableton Live
+- **License:** All rights reserved
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **About the Artist** 🎤 {.unnumbered}
+
+Doctor Shrink lives in Brisbane, Australia. The songs speak of what wounds and what mends.
+
+Produced by [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Tu Es Mon Pays](/albums/tuesmonpays.html) · [The album](/albums/heartprint-vol1.html) · [Ondes Sans Fil →](/albums/ondessansfil.html)
+:::
+
+::::
+
+```{=html}
+<script>
+(() => {
+  const w = document.querySelector(".hp-waves"); if (w && matchMedia("(prefers-reduced-motion: reduce)").matches) { w.autoplay = false; w.pause(); }
+  const page = document.body, buttons = page.querySelectorAll(".hp-lang button");
+  const set = l => { page.dataset.lang = l; document.documentElement.lang = l; buttons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.l === l))); };
+  let saved = null; try { saved = localStorage.getItem("hp-lang"); } catch (e) {}
+  const asked = new URLSearchParams(location.search).get("lang");
+  set(["fr", "en"].includes(asked) ? asked : saved || ((navigator.language || "").startsWith("fr") ? "fr" : "en"));
+  buttons.forEach(b => b.addEventListener("click", () => { set(b.dataset.l); try { localStorage.setItem("hp-lang", b.dataset.l); } catch (e) {} }));
+})();
+</script>
+```

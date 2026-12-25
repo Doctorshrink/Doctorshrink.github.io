@@ -1,0 +1,293 @@
+---
+title: "Pluie d'Enfer"
+author: "Doctor Shrink"
+image: heartprint/art/09-cover.jpg
+description-meta: "The darkest night. He is still dancing."
+categories: [music, night, storm, survival, dance]
+lang: en
+anchor-sections: false
+format:
+  html:
+    toc: false
+    css: heartprint/song.css
+---
+
+```{=html}
+<div class="hp-lang hp-lang-song" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" lang="fr">Français</button><button type="button" data-l="en" lang="en">English</button></div>
+```
+
+:::: {.hp-fr lang=fr}
+## **Écouter** ▶️ {.unnumbered}
+::::
+
+:::: {.hp-en lang=en}
+## **Listen** ▶️ {.unnumbered}
+::::
+
+```{=html}
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/lQrXAbWrcM8" title="Doctor Shrink - Pluie d&#x27;Enfer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+```
+
+:::: {.hp-fr lang=fr}
+
+## **Paroles** ✍️ {.unnumbered}
+
+::: {.h5}
+**Couplet 1**  
+Il pleut des larmes ce soir,  
+Faust me parle dans le noir.  
+Tous contre moi, moi contre moi,  
+Mais je n'peux plus reculer.
+
+**Couplet 2**  
+Chaque blessure, chaque éclair,  
+Brûle autant qu'un premier espoir.  
+Le chemical danse avec moi,  
+Il connaît mon flow.
+
+**Refrain**  
+Ohhh, sous la pluie qui m'enveloppe,  
+Je suis seul mais les étoiles chantent.  
+Un rhythme perdu, une mélodie folle,  
+Personne ne sait… personne ne voit…
+
+**Couplet 3**  
+Je suis l'ombre et la lumière,  
+Le poison et la prière.  
+Le ciel se brise en éclats,  
+Mais la musique ne meurt pas.
+
+**Couplet 4**  
+Écoute… les anges pleurent,  
+Mais leur chant me sauve.  
+Dans ce palais de glace,  
+Je trouve enfin ma place.
+
+**Refrain**  
+Ohhh, la tempête m'appelle,  
+Je n'suis plus qu'une étincelle.  
+Mais dans le noir, sous les éclairs,  
+Je danse encore… je danse encore…
+
+**Final**  
+Personne ne sait… personne ne voit…  
+Mais la pluie… la pluie m'emporte…
+:::
+
+## **Sens thérapeutique** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### L'essentiel 🎶
+
+-   **Titre :** Pluie d'Enfer
+-   **Artiste :** Doctor Shrink
+-   **Album :** Heart Print, Vol. 1 (chanson 9/11)
+-   **Genre :** Électro sombre
+-   **Thème :** Traverser la nuit
+-   **Durée :** 2:29
+-   **Sortie :** 26 décembre 2026
+
+### Écouter maintenant 💫
+
+[Regarder sur YouTube](https://youtu.be/lQrXAbWrcM8). Bientôt sur les autres plateformes.
+:::
+
+## **Le voyage** 🧠 {.unnumbered}
+
+Le point le plus bas de l'histoire. Il est seul, il pleut, et pourtant il danse.
+
+1.  **Contre soi** :  
+    « Tous contre moi, moi contre moi »  
+    Nommer le combat intérieur.
+
+2.  **Les deux côtés** :  
+    « Je suis l'ombre et la lumière »  
+    Accepter l'ombre et la lumière.
+
+3.  **Encore** :  
+    « Je danse encore… je danse encore… »  
+    Continuer, même tout petit.
+
+
+### 🌟 **Les images**
+
+| **Image** | **Dans la chanson** | **Ce que cela dit** |
+|----------|--------------------|--------------------|
+| Faust | « Faust me parle dans le noir. » | La tentation de céder |
+| Le palais de glace | « Dans ce palais de glace » | Le froid où il trouve pourtant sa place |
+| L'étincelle | « Je n'suis plus qu'une étincelle. » | Presque rien, mais encore allumé |
+
+## **Le regard du soignant** 🩺 {.unnumbered}
+
+Il y a des nuits où l'on ne cherche pas à être heureux, seulement à tenir. Cette chanson est pour ces nuits-là. La musique ne meurt pas, et lui non plus. Si votre nuit est trop lourde, ne la traversez pas seul : parlez à quelqu'un.
+
+**NOTES D'ÉCOUTE :**
+
+- À écouter quand il faut laisser sortir la colère
+- Bougez, même un peu : les mains, les épaules, puis tout le corps
+
+## **Architecture musicale** 🎵 {.unnumbered}
+
+- La chanson la plus rapide de l'album
+- Un seul coureur, sous l'orage
+- À la fin, il ralentit, marche, et s'arrête
+
+## **Crédits et droits** 📜 {.unnumbered}
+
+- **Textes, idée et direction :** Doctor Shrink
+- **Voix et musique :** créées avec Suno
+- **Arrangements, sons ajoutés et mixage :** Ableton Live
+- **Droits :** tous droits réservés
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **À propos de l'artiste** 🎤 {.unnumbered}
+
+Doctor Shrink vit à Brisbane, en Australie. Ses chansons parlent de ce qui blesse et de ce qui répare.
+
+Produit par [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Ondes Sans Fil](/albums/ondessansfil.html) · [L'album](/albums/heartprint-vol1.html) · [Au-delà de toi →](/albums/audeladetoi.html)
+:::
+
+::::
+
+:::: {.hp-en lang=en}
+
+## **Lyrics** ✍️ {.unnumbered}
+
+::: {.h5}
+**Verse 1**  
+It is raining tears tonight,  
+Faust speaks to me in the dark.  
+All against me, me against me,  
+But I can't turn back any more.
+
+**Verse 2**  
+Every wound, every flash of lightning,  
+Burns as much as a first hope.  
+The chemical dances with me,  
+It knows my flow.
+
+**Chorus**  
+Ohhh, under the rain that wraps around me,  
+I am alone, but the stars are singing.  
+A lost rhythm, a crazy melody,  
+Nobody knows… nobody sees…
+
+**Verse 3**  
+I am the shadow and the light,  
+The poison and the prayer.  
+The sky breaks into pieces,  
+But the music does not die.
+
+**Verse 4**  
+Listen… the angels are crying,  
+But their song saves me.  
+In this palace of ice,  
+I find my place at last.
+
+**Chorus**  
+Ohhh, the storm is calling me,  
+I am no more than a spark.  
+But in the dark, beneath the lightning,  
+I am still dancing… I am still dancing…
+
+**Ending**  
+Nobody knows… nobody sees…  
+But the rain… the rain carries me away…
+:::
+
+## **Therapeutic Significance** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### Essential Info 🎶
+
+-   **Title:** Pluie d'Enfer
+-   **Artist:** Doctor Shrink
+-   **Album:** Heart Print, Vol. 1 (song 9/11)
+-   **Genre:** Dark electro
+-   **Focus:** Getting through the night
+-   **Duration:** 2:29
+-   **Release:** 26 December 2026
+
+### Experience Now 💫
+
+[Watch on YouTube](https://youtu.be/lQrXAbWrcM8). Coming soon on other platforms.
+:::
+
+## **A Journey** 🧠 {.unnumbered}
+
+The lowest point of the story. He is alone, it is raining, and still he dances.
+
+1.  **Against yourself**:  
+    “All against me, me against me”  
+    Naming the inner fight.
+
+2.  **Both sides**:  
+    “I am the shadow and the light”  
+    Accepting both shadow and light.
+
+3.  **Still**:  
+    “I am still dancing… I am still dancing…”  
+    Going on, however small.
+
+
+### 🌟 **The Images**
+
+| **Image** | **In the song** | **What it says** |
+|----------|--------------------|--------------------|
+| Faust | “Faust speaks to me in the dark.” | The temptation to give in |
+| The palace of ice | “In this palace of ice” | The cold where he still finds his place |
+| The spark | “I am no more than a spark.” | Almost nothing, but still lit |
+
+## **Healer's Vision** 🩺 {.unnumbered}
+
+There are nights when you are not trying to be happy, only to hold on. This song is for those nights. The music does not die, and neither does he. If your night is too heavy, do not go through it alone: talk to someone.
+
+**LISTENING NOTES:**
+
+- Listen when anger needs a way out
+- Move, even a little: the hands, the shoulders, then the whole body
+
+## **Musical Architecture** 🎵 {.unnumbered}
+
+- The fastest song of the album
+- A single runner, under the storm
+- At the end he slows down, walks, and stops
+
+## **Credits & Rights** 📜 {.unnumbered}
+
+- **Words, idea and direction:** Doctor Shrink
+- **Voices and music:** created with Suno
+- **Arrangements, added sounds and mix:** Ableton Live
+- **License:** All rights reserved
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **About the Artist** 🎤 {.unnumbered}
+
+Doctor Shrink lives in Brisbane, Australia. The songs speak of what wounds and what mends.
+
+Produced by [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Ondes Sans Fil](/albums/ondessansfil.html) · [The album](/albums/heartprint-vol1.html) · [Au-delà de toi →](/albums/audeladetoi.html)
+:::
+
+::::
+
+```{=html}
+<script>
+(() => {
+  const w = document.querySelector(".hp-waves"); if (w && matchMedia("(prefers-reduced-motion: reduce)").matches) { w.autoplay = false; w.pause(); }
+  const page = document.body, buttons = page.querySelectorAll(".hp-lang button");
+  const set = l => { page.dataset.lang = l; document.documentElement.lang = l; buttons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.l === l))); };
+  let saved = null; try { saved = localStorage.getItem("hp-lang"); } catch (e) {}
+  const asked = new URLSearchParams(location.search).get("lang");
+  set(["fr", "en"].includes(asked) ? asked : saved || ((navigator.language || "").startsWith("fr") ? "fr" : "en"));
+  buttons.forEach(b => b.addEventListener("click", () => { set(b.dataset.l); try { localStorage.setItem("hp-lang", b.dataset.l); } catch (e) {} }));
+})();
+</script>
+```

@@ -1,0 +1,295 @@
+---
+title: "Le feu rencontre les étoiles"
+author: "Doctor Shrink"
+image: heartprint/art/04-cover.jpg
+description-meta: "Shyness leaves. The fire begins."
+categories: [music, love, passion, joy, difference]
+lang: en
+anchor-sections: false
+format:
+  html:
+    toc: false
+    css: heartprint/song.css
+---
+
+```{=html}
+<div class="hp-lang hp-lang-song" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" lang="fr">Français</button><button type="button" data-l="en" lang="en">English</button></div>
+```
+
+:::: {.hp-fr lang=fr}
+## **Écouter** ▶️ {.unnumbered}
+::::
+
+:::: {.hp-en lang=en}
+## **Listen** ▶️ {.unnumbered}
+::::
+
+```{=html}
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/DzVbRujT0-Y" title="Doctor Shrink - Le feu rencontre les étoiles" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+```
+
+:::: {.hp-fr lang=fr}
+
+## **Paroles** ✍️ {.unnumbered}
+
+::: {.h5}
+**Couplet 1**  
+Riant entre les draps, deux âmes s'enflamment  
+Le rêve d'un inspirateur, les projecteurs d'une amuseuse  
+Ils savourent l'instant présent, mais peignent les ciels de demain  
+Sa spontanéité, ses visions s'opposent et ne font qu'un
+
+**Pré-refrain**  
+Le temps n'est qu'un rythme éphémère, mais ils dansent côte à côte  
+Enlacés dans ce chaos, demain et ce soir se rencontrent
+
+**Refrain**  
+Oh, c'est le feu qui rencontre les étoiles, un tourbillon d'extrêmes  
+Elle vit pleinement l'instant, lui imagine les rêves les plus fous  
+Mais quand l'étincelle de l'amuseuse nourrit la flamme de l'inspirateur  
+Ils réécrivent chaque dénouement, chaque nuit a sa propre couleur
+
+**Couplet 2**  
+Entre fêtes improvisées et monde à sauver, ils parcourent les rues  
+Ses mains façonnent le présent, son cœur dessine l'inconnu  
+Entre engagements bénévoles et soirées karaoké, ils bouleversent tous leurs plans  
+Un amour fait d'aventures et de douces complicités
+
+**Pré-refrain**  
+« Trop de futur », soupire-t-elle, « trop de présent », lui répond-il  
+Mais ils comblent leurs différences dans les murmures, la sueur et la pluie  
+Elle lui apprend à ressentir le monde, il lui montre comment s'envoler  
+Deux miroirs imparfaits et passionnés qui se disent « pourquoi pas » plutôt que « pourquoi »
+
+**Refrain**  
+Oh, c'est le feu qui rencontre les étoiles, imparfaites, mais qu'importe  
+Elle est le pouls de la fête, lui l'idéal qui les emporte  
+Que les autres les disent imprudents, que le prix à payer devienne leur chanson  
+Les plus grands amours sont parfois ces folies qui défient la raison
+
+**Final**  
+La nuit s'efface, mais ils brûlent encore, sans plus aucune règle à briser  
+L'amuseuse et l'inspirateur, la parfaite erreur de l'amour  
+Deux faces d'une même pièce folle, qu'ils dépenseront dans le rire et l'authenticité  
+L'éternité n'est que leur prochain « et si »  
+Mon amour, ils iront jusqu'au bout
+:::
+
+## **Sens thérapeutique** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### L'essentiel 🎶
+
+-   **Titre :** Le feu rencontre les étoiles
+-   **Artiste :** Doctor Shrink
+-   **Album :** Heart Print, Vol. 1 (chanson 4/11)
+-   **Genre :** Pop passionnée
+-   **Thème :** Aimer nos différences
+-   **Durée :** 2:58
+-   **Sortie :** 26 décembre 2026
+
+### Écouter maintenant 💫
+
+[Regarder sur YouTube](https://youtu.be/DzVbRujT0-Y). Bientôt sur les autres plateformes.
+:::
+
+## **Le voyage** 🧠 {.unnumbered}
+
+Elle vit l'instant, il rêve demain. Au lieu de se corriger, ils dansent.
+
+1.  **L'étincelle** :  
+    « Riant entre les draps, deux âmes s'enflamment »  
+    La joie d'abord.
+
+2.  **La différence** :  
+    *« Trop de futur », soupire-t-elle, « trop de présent », lui répond-il*  
+    Dire ce qui nous sépare, avec le sourire.
+
+3.  **L'échange** :  
+    « Elle lui apprend à ressentir le monde, il lui montre comment s'envoler »  
+    Chacun apprend de l'autre.
+
+
+### 🌟 **Les images**
+
+| **Image** | **Dans la chanson** | **Ce que cela dit** |
+|----------|--------------------|--------------------|
+| Le feu et les étoiles | « Oh, c'est le feu qui rencontre les étoiles, un tourbillon d'extrêmes » | Ce qui brûle et ce qui guide |
+| Les miroirs | *Deux miroirs imparfaits et passionnés qui se disent « pourquoi pas » plutôt que « pourquoi »* | Se voir imparfait et dire oui |
+| La pièce | « Deux faces d'une même pièce folle, qu'ils dépenseront dans le rire et l'authenticité » | Deux côtés, une seule valeur |
+
+## **Le regard du soignant** 🩺 {.unnumbered}
+
+On demande souvent à l'autre de nous ressembler. Ici, la différence nourrit le feu. L'important n'est pas d'être pareils, c'est de rester curieux.
+
+**NOTES D'ÉCOUTE :**
+
+- À écouter fort, et en bougeant
+- Dites à quelqu'un une différence que vous aimez chez lui
+
+## **Architecture musicale** 🎵 {.unnumbered}
+
+- La première chanson rapide de l'album
+- Un battement de cœur quand le groupe s'arrête
+- Les étoiles de la chanson 3 reviennent, cette fois en rythme
+
+## **Crédits et droits** 📜 {.unnumbered}
+
+- **Textes, idée et direction :** Doctor Shrink
+- **Voix et musique :** créées avec Suno
+- **Arrangements, sons ajoutés et mixage :** Ableton Live
+- **Droits :** tous droits réservés
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **À propos de l'artiste** 🎤 {.unnumbered}
+
+Doctor Shrink vit à Brisbane, en Australie. Ses chansons parlent de ce qui blesse et de ce qui répare.
+
+Produit par [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Étoiles à l'Aube](/albums/etoilesalaube.html) · [L'album](/albums/heartprint-vol1.html) · [Carte Stellaire →](/albums/cartestellaire.html)
+:::
+
+::::
+
+:::: {.hp-en lang=en}
+
+## **Lyrics** ✍️ {.unnumbered}
+
+::: {.h5}
+**Verse 1**  
+Laughing between the sheets, two souls catch fire  
+The dream of an inspirer, the spotlight of an entertainer  
+They savour the present moment, but paint tomorrow's skies  
+Her spontaneity, his visions, are opposites and are one
+
+**Pre-chorus**  
+Time is only a fleeting rhythm, but they dance it side by side  
+Entwined in this chaos where tomorrow and tonight meet
+
+**Chorus**  
+Oh, it's fire meeting the stars, a whirlwind of extremes  
+She lives the moment fully, he imagines the wildest dreams  
+But when the entertainer's spark feeds the inspirer's flame  
+They rewrite every ending, every night has its own colour
+
+**Verse 2**  
+Between sudden parties and a world to save, they roam the streets  
+Her hands shape the present, his heart draws the unknown  
+Between volunteer promises and karaoke nights, they turn all their plans upside down  
+A love made of adventures and of gentle closeness
+
+**Pre-chorus**  
+"Too much future," she sighs, "too much present," he replies  
+But they bridge their differences in whispers, sweat and rain  
+She teaches him to feel the world, he shows her how to fly  
+Two flawed and passionate mirrors that say "why not" rather than "why"
+
+**Chorus**  
+Oh, it's fire meeting the stars, imperfect, but who cares  
+She is the pulse of the party, he is the ideal that carries them  
+Let the others call them reckless, let the price to pay become their song  
+The greatest loves are sometimes these follies that defy reason
+
+**Ending**  
+The night fades, but they still burn, with no rules left to break  
+The entertainer and the inspirer, love's perfect mistake  
+Two sides of one crazy coin, they will spend it in laughter and truth  
+Eternity is only their next "what if"  
+My love, they will see it through
+:::
+
+## **Therapeutic Significance** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### Essential Info 🎶
+
+-   **Title:** Le feu rencontre les étoiles
+-   **Artist:** Doctor Shrink
+-   **Album:** Heart Print, Vol. 1 (song 4/11)
+-   **Genre:** Passionate pop
+-   **Focus:** Loving our differences
+-   **Duration:** 2:58
+-   **Release:** 26 December 2026
+
+### Experience Now 💫
+
+[Watch on YouTube](https://youtu.be/DzVbRujT0-Y). Coming soon on other platforms.
+:::
+
+## **A Journey** 🧠 {.unnumbered}
+
+She lives the moment, he dreams of tomorrow. Instead of correcting each other, they dance.
+
+1.  **The spark**:  
+    “Laughing between the sheets, two souls catch fire”  
+    Joy comes first.
+
+2.  **The difference**:  
+    *"Too much future," she sighs, "too much present," he replies*  
+    Saying what divides us, with a smile.
+
+3.  **The exchange**:  
+    “She teaches him to feel the world, he shows her how to fly”  
+    Each one learns from the other.
+
+
+### 🌟 **The Images**
+
+| **Image** | **In the song** | **What it says** |
+|----------|--------------------|--------------------|
+| Fire and stars | “Oh, it's fire meeting the stars, a whirlwind of extremes” | What burns and what guides |
+| Mirrors | *Two flawed and passionate mirrors that say "why not" rather than "why"* | Seeing yourself flawed and saying yes |
+| The coin | “Two sides of one crazy coin, they will spend it in laughter and truth” | Two sides, one value |
+
+## **Healer's Vision** 🩺 {.unnumbered}
+
+We often ask the other to be like us. Here the difference feeds the fire. What matters is not being the same, it is staying curious.
+
+**LISTENING NOTES:**
+
+- Listen loud, and move
+- Tell someone one difference you love in them
+
+## **Musical Architecture** 🎵 {.unnumbered}
+
+- The first fast song of the album
+- A heartbeat when the band stops
+- The stars of song 3 return, this time in rhythm
+
+## **Credits & Rights** 📜 {.unnumbered}
+
+- **Words, idea and direction:** Doctor Shrink
+- **Voices and music:** created with Suno
+- **Arrangements, added sounds and mix:** Ableton Live
+- **License:** All rights reserved
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **About the Artist** 🎤 {.unnumbered}
+
+Doctor Shrink lives in Brisbane, Australia. The songs speak of what wounds and what mends.
+
+Produced by [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Étoiles à l'Aube](/albums/etoilesalaube.html) · [The album](/albums/heartprint-vol1.html) · [Carte Stellaire →](/albums/cartestellaire.html)
+:::
+
+::::
+
+```{=html}
+<script>
+(() => {
+  const w = document.querySelector(".hp-waves"); if (w && matchMedia("(prefers-reduced-motion: reduce)").matches) { w.autoplay = false; w.pause(); }
+  const page = document.body, buttons = page.querySelectorAll(".hp-lang button");
+  const set = l => { page.dataset.lang = l; document.documentElement.lang = l; buttons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.l === l))); };
+  let saved = null; try { saved = localStorage.getItem("hp-lang"); } catch (e) {}
+  const asked = new URLSearchParams(location.search).get("lang");
+  set(["fr", "en"].includes(asked) ? asked : saved || ((navigator.language || "").startsWith("fr") ? "fr" : "en"));
+  buttons.forEach(b => b.addEventListener("click", () => { set(b.dataset.l); try { localStorage.setItem("hp-lang", b.dataset.l); } catch (e) {} }));
+})();
+</script>
+```

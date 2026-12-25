@@ -1,0 +1,273 @@
+---
+title: "Ondes Sans Fil"
+author: "Doctor Shrink"
+image: heartprint/art/08-cover.jpg
+description-meta: "A number, a phone line, the sea between us."
+categories: [music, distance, longing, ocean, night]
+lang: en
+anchor-sections: false
+format:
+  html:
+    toc: false
+    css: heartprint/song.css
+---
+
+```{=html}
+<div class="hp-lang hp-lang-song" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" lang="fr">Français</button><button type="button" data-l="en" lang="en">English</button></div>
+```
+
+:::: {.hp-fr lang=fr}
+## **Écouter** ▶️ {.unnumbered}
+::::
+
+:::: {.hp-en lang=en}
+## **Listen** ▶️ {.unnumbered}
+::::
+
+```{=html}
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/VBRv954a5CY" title="Doctor Shrink - Ondes Sans Fil" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+```
+
+:::: {.hp-fr lang=fr}
+
+## **Paroles** ✍️ {.unnumbered}
+
+::: {.h5}
+**Couplet 1**  
+Je compose ton numéro, noyé sous l'écume,  
+Tu es la mélodie des marées, un signal que je présume.  
+Le vent vole tes murmures—je les sens dans mes os,  
+Une tempête de picotements où ta voix rencontre mon halo.
+
+**Couplet 2**  
+Le temps est un désert, le soleil brûle le sable mouillé,  
+Nos grains s'entrechoquent, un frôlement envolé.  
+Infini dans l'instant, mais l'instant nous fuit—  
+Fantômes du rivage, notre danse échappe à la nuit.
+
+**Refrain**  
+Oh, ondes sans fil, on se heurte au silence,  
+Aimants du chaos, attirance d'étoiles immenses.  
+Destins karmiques, mais les cieux s'alignent mal—  
+Je me noie dans l'écho d'un amour intemporel.
+
+**Couplet 3**  
+Tes yeux sont des phares dans mon rétroviseur brumeux,  
+Je poursuis leur lueur à travers les adieux.  
+La mer nous ment—elle dit qu'on est infinis,  
+Mais ton étreinte est un mirage où mes bras ont péri.
+
+**Final**  
+Si demain efface ton ombre de ma grève,  
+J'écrirai notre nom là où les vagues lisent—  
+Pas « adieu », juste « attends », en lettres de corail,  
+Jusqu'à ce que la lune nous renoue son appel.
+:::
+
+## **Sens thérapeutique** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### L'essentiel 🎶
+
+-   **Titre :** Ondes Sans Fil
+-   **Artiste :** Doctor Shrink
+-   **Album :** Heart Print, Vol. 1 (chanson 8/11)
+-   **Genre :** Synth-pop
+-   **Thème :** Rester relié de loin
+-   **Durée :** 2:19
+-   **Sortie :** 26 décembre 2026
+
+### Écouter maintenant 💫
+
+[Regarder sur YouTube](https://youtu.be/VBRv954a5CY). Bientôt sur les autres plateformes.
+:::
+
+## **Le voyage** 🧠 {.unnumbered}
+
+Un numéro, une ligne, la mer entre les deux. La voix passe, les bras non.
+
+1.  **L'appel** :  
+    « Je compose ton numéro, noyé sous l'écume »  
+    Tendre la main malgré la distance.
+
+2.  **Le silence** :  
+    « Oh, ondes sans fil, on se heurte au silence »  
+    Quand l'autre ne répond pas.
+
+3.  **Attends** :  
+    *Pas « adieu », juste « attends », en lettres de corail*  
+    Choisir l'attente plutôt que l'adieu.
+
+
+### 🌟 **Les images**
+
+| **Image** | **Dans la chanson** | **Ce que cela dit** |
+|----------|--------------------|--------------------|
+| Les ondes | « Tu es la mélodie des marées, un signal que je présume. » | La mer et le signal, une même image |
+| Le sable | « Nos grains s'entrechoquent, un frôlement envolé. » | Un instant ensemble, puis le vent |
+| Le mirage | « Mais ton étreinte est un mirage où mes bras ont péri. » | Croire toucher ce qui est loin |
+
+## **Le regard du soignant** 🩺 {.unnumbered}
+
+Aimer de loin, c'est apprendre à vivre avec un signal faible. La chanson ne promet pas que l'appel aboutira. Elle garde la ligne ouverte.
+
+**NOTES D'ÉCOUTE :**
+
+- À écouter au casque, la nuit
+- Envoyez un mot simple à quelqu'un qui vous manque, si c'est bon pour vous deux
+
+## **Architecture musicale** 🎵 {.unnumbered}
+
+- Les mêmes synthés et la même basse que la chanson 7
+- Des pas courent à la place des percussions
+- L'orage monte à la fin, vers la chanson 9
+
+## **Crédits et droits** 📜 {.unnumbered}
+
+- **Textes, idée et direction :** Doctor Shrink
+- **Voix et musique :** créées avec Suno
+- **Arrangements, sons ajoutés et mixage :** Ableton Live
+- **Droits :** tous droits réservés
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **À propos de l'artiste** 🎤 {.unnumbered}
+
+Doctor Shrink vit à Brisbane, en Australie. Ses chansons parlent de ce qui blesse et de ce qui répare.
+
+Produit par [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Ton Parfum dans l'Air](/albums/tonparfumdanslair.html) · [L'album](/albums/heartprint-vol1.html) · [Pluie d'Enfer →](/albums/pluiedenfer.html)
+:::
+
+::::
+
+:::: {.hp-en lang=en}
+
+## **Lyrics** ✍️ {.unnumbered}
+
+::: {.h5}
+**Verse 1**  
+I dial your number, drowned beneath the foam,  
+You are the melody of the tides, a signal I only guess.  
+The wind steals your whispers, I feel them in my bones,  
+A storm of shivers where your voice meets my halo.
+
+**Verse 2**  
+Time is a desert, the sun burns the wet sand,  
+Our grains collide, a touch that has flown away.  
+Infinite in the moment, but the moment escapes us,  
+Ghosts of the shore, our dance slips from the night.
+
+**Chorus**  
+Oh, wireless waves, we run into silence,  
+Magnets of chaos, the pull of immense stars.  
+Karmic destinies, but the heavens are misaligned,  
+I drown in the echo of a timeless love.
+
+**Verse 3**  
+Your eyes are headlights in my misty mirror,  
+I chase their glow across the goodbyes.  
+The sea lies to us, it says we are infinite,  
+But your embrace is a mirage where my arms have perished.
+
+**Ending**  
+If tomorrow wipes your shadow from my shore,  
+I will write our name where the waves can read it,  
+Not "goodbye", only "wait", in letters of coral,  
+Until the moon ties her call to us again.
+:::
+
+## **Therapeutic Significance** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### Essential Info 🎶
+
+-   **Title:** Ondes Sans Fil
+-   **Artist:** Doctor Shrink
+-   **Album:** Heart Print, Vol. 1 (song 8/11)
+-   **Genre:** Synth-pop
+-   **Focus:** Staying connected from afar
+-   **Duration:** 2:19
+-   **Release:** 26 December 2026
+
+### Experience Now 💫
+
+[Watch on YouTube](https://youtu.be/VBRv954a5CY). Coming soon on other platforms.
+:::
+
+## **A Journey** 🧠 {.unnumbered}
+
+A number, a line, the sea in between. The voice gets through, the arms do not.
+
+1.  **The call**:  
+    “I dial your number, drowned beneath the foam”  
+    Reaching out in spite of the distance.
+
+2.  **The silence**:  
+    “Oh, wireless waves, we run into silence”  
+    When the other does not answer.
+
+3.  **Wait**:  
+    *Not "goodbye", only "wait", in letters of coral*  
+    Choosing to wait instead of goodbye.
+
+
+### 🌟 **The Images**
+
+| **Image** | **In the song** | **What it says** |
+|----------|--------------------|--------------------|
+| The waves | “You are the melody of the tides, a signal I only guess.” | The sea and the signal, one image |
+| The sand | “Our grains collide, a touch that has flown away.” | A moment together, then the wind |
+| The mirage | “But your embrace is a mirage where my arms have perished.” | Thinking you touch what is far away |
+
+## **Healer's Vision** 🩺 {.unnumbered}
+
+Loving from afar means learning to live with a weak signal. The song does not promise the call will go through. It keeps the line open.
+
+**LISTENING NOTES:**
+
+- Listen with headphones, at night
+- Send a simple word to someone you miss, if it is good for you both
+
+## **Musical Architecture** 🎵 {.unnumbered}
+
+- The same synths and the same bass as song 7
+- Running footsteps instead of percussion
+- The storm rises at the end, towards song 9
+
+## **Credits & Rights** 📜 {.unnumbered}
+
+- **Words, idea and direction:** Doctor Shrink
+- **Voices and music:** created with Suno
+- **Arrangements, added sounds and mix:** Ableton Live
+- **License:** All rights reserved
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **About the Artist** 🎤 {.unnumbered}
+
+Doctor Shrink lives in Brisbane, Australia. The songs speak of what wounds and what mends.
+
+Produced by [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Ton Parfum dans l'Air](/albums/tonparfumdanslair.html) · [The album](/albums/heartprint-vol1.html) · [Pluie d'Enfer →](/albums/pluiedenfer.html)
+:::
+
+::::
+
+```{=html}
+<script>
+(() => {
+  const w = document.querySelector(".hp-waves"); if (w && matchMedia("(prefers-reduced-motion: reduce)").matches) { w.autoplay = false; w.pause(); }
+  const page = document.body, buttons = page.querySelectorAll(".hp-lang button");
+  const set = l => { page.dataset.lang = l; document.documentElement.lang = l; buttons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.l === l))); };
+  let saved = null; try { saved = localStorage.getItem("hp-lang"); } catch (e) {}
+  const asked = new URLSearchParams(location.search).get("lang");
+  set(["fr", "en"].includes(asked) ? asked : saved || ((navigator.language || "").startsWith("fr") ? "fr" : "en"));
+  buttons.forEach(b => b.addEventListener("click", () => { set(b.dataset.l); try { localStorage.setItem("hp-lang", b.dataset.l); } catch (e) {} }));
+})();
+</script>
+```

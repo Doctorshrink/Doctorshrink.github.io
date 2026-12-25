@@ -1,0 +1,353 @@
+---
+title: "Étoiles à l'Aube"
+author: "Doctor Shrink"
+image: heartprint/art/03-cover.jpg
+description-meta: "A prayer before dawn, when time stands still."
+categories: [music, love, prayer, night, stars]
+lang: en
+anchor-sections: false
+format:
+  html:
+    toc: false
+    css: heartprint/song.css
+---
+
+```{=html}
+<div class="hp-lang hp-lang-song" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" lang="fr">Français</button><button type="button" data-l="en" lang="en">English</button></div>
+```
+
+:::: {.hp-fr lang=fr}
+## **Écouter** ▶️ {.unnumbered}
+::::
+
+:::: {.hp-en lang=en}
+## **Listen** ▶️ {.unnumbered}
+::::
+
+```{=html}
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/vHN5Pwqjtmg" title="Doctor Shrink - Étoiles à l&#x27;Aube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+```
+
+:::: {.hp-fr lang=fr}
+
+## **Paroles** ✍️ {.unnumbered}
+
+::: {.h5}
+**Couplet 1**  
+Dans le silence avant l'aube  
+J'ai senti ton souffle discret  
+Une vérité au-delà de nos mots mortels  
+Qui s'ouvre, se tisse en douceur  
+Toi et moi, suspendus ici  
+Où le temps se dissout en grâce  
+Tels une prière dans l'univers  
+Nous sommes unis dans cette étreinte
+
+**Refrain**  
+Alléluia du ciel silencieux  
+Où les âmes se mêlent et ne meurent jamais  
+Étincelle fugace, flamme infinie  
+Un amour sans nom nous lie  
+Alors laissons cet instant s'éterniser  
+Dans le chant cosmique où nous dérivons  
+Nos cœurs s'entrelacent, inconscients  
+Que tout le temps brille en ce lieu
+
+**Couplet 2**  
+La lune trop douce, caressant les rêves  
+Chuchote la foi dans ses rayons d'argent  
+Sous son éclat, nos ombres dansent  
+Et cèdent à quelque chose de vaste et grand  
+Nous flottons parmi les étoiles sans fin  
+Ni cercueil, ni cage, ni peur  
+L'éternité est là, mon amour  
+Je ne sens que ta présence
+
+**Refrain**  
+Alléluia de la nuit sans fin  
+Où l'espoir et l'émerveillement se rejoignent  
+Le monde se dissout en une mer cosmique  
+Et dans ce silence, tu reposes près de moi  
+Laissons larmes et joies se confondre  
+Sans début ni fin à ce qui est né  
+Dans nos cœurs tremblants, une vérité ancestrale  
+Nous vivrons à jamais dans cette jeunesse
+
+**Pont**  
+Et si les galaxies nous appellent au loin  
+Nous répondrons de nos cœurs sacrés  
+Sans commencement ni clôture  
+Nous ne sommes qu'électrons dans l'obscurité  
+Dansant à travers des mondes cachés  
+Où le destin et le sort conspirent  
+Ce baiser fugace de souffle et d'âme  
+Allume un feu qui jamais ne s'éteint
+
+**Refrain**  
+Alléluia du soleil levant  
+Où s'effacent les ombres et naît la lumière  
+Ensemble sur cette scène immense  
+À la fois infinie et tournant la page  
+Laissons les peurs mortelles fondre dans l'aube  
+Dans un silence confiant, nous avançons  
+Chaque seconde recèle des siècles  
+Et chaque battement de cœur nous libère
+
+**Final**  
+Il n'est pas de calendrier dans les rêves  
+Aucune ligne à briser  
+Nous demeurons dans l'éclat éternel de l'amour  
+Là où seule la vérité peut nous éveiller  
+Alors prends ma main en cette grâce intemporelle  
+Voguons d'étoile en étoile  
+Car c'est maintenant, pour toute l'éternité  
+Que nous sommes vraiment en amour
+:::
+
+## **Sens thérapeutique** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### L'essentiel 🎶
+
+-   **Titre :** Étoiles à l'Aube
+-   **Artiste :** Doctor Shrink
+-   **Album :** Heart Print, Vol. 1 (chanson 3/11)
+-   **Genre :** Ballade spirituelle
+-   **Thème :** Être présent
+-   **Durée :** 5:05
+-   **Sortie :** 26 décembre 2026
+
+### Écouter maintenant 💫
+
+[Regarder sur YouTube](https://youtu.be/vHN5Pwqjtmg). Bientôt sur les autres plateformes.
+:::
+
+## **Le voyage** 🧠 {.unnumbered}
+
+Une prière sans église. Deux personnes ne bougent plus, et le temps s'arrête avec elles.
+
+1.  **Le silence** :  
+    « J'ai senti ton souffle discret »  
+    Remarquer l'autre avant de parler.
+
+2.  **Le lâcher-prise** :  
+    « Laissons les peurs mortelles fondre dans l'aube »  
+    Laisser la peur fondre, sans la combattre.
+
+3.  **Maintenant** :  
+    « Car c'est maintenant, pour toute l'éternité »  
+    L'éternité est dans l'instant.
+
+
+### 🌟 **Les images**
+
+| **Image** | **Dans la chanson** | **Ce que cela dit** |
+|----------|--------------------|--------------------|
+| La lune | « Chuchote la foi dans ses rayons d'argent » | Une foi douce, qui ne crie pas |
+| Les électrons | « Nous ne sommes qu'électrons dans l'obscurité » | Minuscules, et pourtant reliés |
+| L'aube | « Où s'effacent les ombres et naît la lumière » | La peur passe, la lumière vient |
+
+## **Le regard du soignant** 🩺 {.unnumbered}
+
+La présence est peut-être la plus belle preuve d'amour. Cette chanson demande une seule chose : rester là, respirer, et sentir que l'autre est là aussi.
+
+**NOTES D'ÉCOUTE :**
+
+- À écouter tôt le matin, ou avant de dormir
+- Respirez lentement, avec le balancement de la musique
+
+## **Architecture musicale** 🎵 {.unnumbered}
+
+- Un balancement lent, comme une berceuse
+- De petites étoiles de verre sonnent quand la voix respire
+- Le chœur grandit jusqu'au soleil levant
+
+## **Crédits et droits** 📜 {.unnumbered}
+
+- **Textes, idée et direction :** Doctor Shrink
+- **Voix et musique :** créées avec Suno
+- **Arrangements, sons ajoutés et mixage :** Ableton Live
+- **Droits :** tous droits réservés
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **À propos de l'artiste** 🎤 {.unnumbered}
+
+Doctor Shrink vit à Brisbane, en Australie. Ses chansons parlent de ce qui blesse et de ce qui répare.
+
+Produit par [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Elle vient d'ailleurs](/albums/ellevientdailleurs.html) · [L'album](/albums/heartprint-vol1.html) · [Le feu rencontre les étoiles →](/albums/lefeurencontrelesetoiles.html)
+:::
+
+::::
+
+:::: {.hp-en lang=en}
+
+## **Lyrics** ✍️ {.unnumbered}
+
+::: {.h5}
+**Verse 1**  
+In the silence before dawn  
+I felt your quiet breath  
+A truth beyond our mortal words  
+Opening, weaving itself softly  
+You and I, suspended here  
+Where time dissolves into grace  
+Like a prayer in the universe  
+We are one in this embrace
+
+**Chorus**  
+Hallelujah of the silent sky  
+Where souls mingle and never die  
+Fleeting spark, infinite flame  
+A love without a name binds us  
+So let this moment last forever  
+In the cosmic song where we drift  
+Our hearts entwine, unaware  
+That all of time is shining here
+
+**Verse 2**  
+The moon, so gentle, caressing dreams  
+Whispers faith in its silver rays  
+Beneath its glow our shadows dance  
+And yield to something vast and great  
+We float among the endless stars  
+No coffin, no cage, no fear  
+Eternity is here, my love  
+I feel only your presence
+
+**Chorus**  
+Hallelujah of the endless night  
+Where hope and wonder meet  
+The world dissolves into a cosmic sea  
+And in this silence you rest beside me  
+Let tears and joys become one  
+No beginning and no end to what is born  
+In our trembling hearts, an ancient truth  
+We will live forever in this youth
+
+**Bridge**  
+And if the galaxies call us from afar  
+We will answer with our sacred hearts  
+With no beginning and no closing  
+We are only electrons in the dark  
+Dancing through hidden worlds  
+Where destiny and fate conspire  
+This fleeting kiss of breath and soul  
+Lights a fire that never goes out
+
+**Chorus**  
+Hallelujah of the rising sun  
+Where shadows fade and light is born  
+Together on this immense stage  
+Both infinite and turning the page  
+Let mortal fears melt into the dawn  
+In a trusting silence we go on  
+Every second holds centuries  
+And every heartbeat sets us free
+
+**Ending**  
+There is no calendar in dreams  
+No line to break  
+We stay in love's eternal glow  
+Where only truth can wake us  
+So take my hand in this timeless grace  
+Let us sail from star to star  
+For it is now, for all eternity,  
+That we are truly in love
+:::
+
+## **Therapeutic Significance** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### Essential Info 🎶
+
+-   **Title:** Étoiles à l'Aube
+-   **Artist:** Doctor Shrink
+-   **Album:** Heart Print, Vol. 1 (song 3/11)
+-   **Genre:** Spiritual ballad
+-   **Focus:** Being present
+-   **Duration:** 5:05
+-   **Release:** 26 December 2026
+
+### Experience Now 💫
+
+[Watch on YouTube](https://youtu.be/vHN5Pwqjtmg). Coming soon on other platforms.
+:::
+
+## **A Journey** 🧠 {.unnumbered}
+
+A prayer without a church. Two people lie still, and time stops with them.
+
+1.  **Silence**:  
+    “I felt your quiet breath”  
+    Noticing the other before speaking.
+
+2.  **Letting go**:  
+    “Let mortal fears melt into the dawn”  
+    Letting fear melt instead of fighting it.
+
+3.  **Now**:  
+    “For it is now, for all eternity”  
+    Eternity is inside the moment.
+
+
+### 🌟 **The Images**
+
+| **Image** | **In the song** | **What it says** |
+|----------|--------------------|--------------------|
+| The moon | “Whispers faith in its silver rays” | A gentle faith that does not shout |
+| Electrons | “We are only electrons in the dark” | Tiny, and still connected |
+| Dawn | “Where shadows fade and light is born” | Fear passes, light comes |
+
+## **Healer's Vision** 🩺 {.unnumbered}
+
+Presence may be the finest proof of love. This song asks for one thing: stay, breathe, and feel that the other is there too.
+
+**LISTENING NOTES:**
+
+- Listen early in the morning, or before sleep
+- Breathe slowly with the sway of the music
+
+## **Musical Architecture** 🎵 {.unnumbered}
+
+- A slow sway, like a lullaby
+- Tiny glass stars ring when the voice takes a breath
+- The choir grows until the sun rises
+
+## **Credits & Rights** 📜 {.unnumbered}
+
+- **Words, idea and direction:** Doctor Shrink
+- **Voices and music:** created with Suno
+- **Arrangements, added sounds and mix:** Ableton Live
+- **License:** All rights reserved
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **About the Artist** 🎤 {.unnumbered}
+
+Doctor Shrink lives in Brisbane, Australia. The songs speak of what wounds and what mends.
+
+Produced by [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Elle vient d'ailleurs](/albums/ellevientdailleurs.html) · [The album](/albums/heartprint-vol1.html) · [Le feu rencontre les étoiles →](/albums/lefeurencontrelesetoiles.html)
+:::
+
+::::
+
+```{=html}
+<script>
+(() => {
+  const w = document.querySelector(".hp-waves"); if (w && matchMedia("(prefers-reduced-motion: reduce)").matches) { w.autoplay = false; w.pause(); }
+  const page = document.body, buttons = page.querySelectorAll(".hp-lang button");
+  const set = l => { page.dataset.lang = l; document.documentElement.lang = l; buttons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.l === l))); };
+  let saved = null; try { saved = localStorage.getItem("hp-lang"); } catch (e) {}
+  const asked = new URLSearchParams(location.search).get("lang");
+  set(["fr", "en"].includes(asked) ? asked : saved || ((navigator.language || "").startsWith("fr") ? "fr" : "en"));
+  buttons.forEach(b => b.addEventListener("click", () => { set(b.dataset.l); try { localStorage.setItem("hp-lang", b.dataset.l); } catch (e) {} }));
+})();
+</script>
+```

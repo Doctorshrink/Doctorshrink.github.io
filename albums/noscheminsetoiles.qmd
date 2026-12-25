@@ -1,0 +1,309 @@
+---
+title: "Nos Chemins Étoilés"
+author: "Doctor Shrink"
+image: heartprint/art/11-cover.jpg
+description-meta: "Laughter at the water's edge, and the sea from the beginning."
+categories: [music, love, hope, ocean, future]
+lang: en
+anchor-sections: false
+format:
+  html:
+    toc: false
+    css: heartprint/song.css
+---
+
+```{=html}
+<div class="hp-lang hp-lang-song" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" lang="fr">Français</button><button type="button" data-l="en" lang="en">English</button></div>
+```
+
+:::: {.hp-fr lang=fr}
+## **Écouter** ▶️ {.unnumbered}
+::::
+
+:::: {.hp-en lang=en}
+## **Listen** ▶️ {.unnumbered}
+::::
+
+```{=html}
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/-1HX6R8rjGg" title="Doctor Shrink - Nos Chemins Étoilés" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+```
+
+:::: {.hp-fr lang=fr}
+
+## **Paroles** ✍️ {.unnumbered}
+
+::: {.h5}
+**Couplet 1**  
+Le monde est gris sans toi, mais je sais que le soleil,  
+Réchauffe ta peau sur notre plage, là-bas.  
+Je ferme les yeux, et ton regard m'appelle,  
+Loin, mais chaque seconde nous rapproche un peu plus.
+
+**Couplet 2**  
+Si la distance est une formule avec le temps,  
+J'avance l'horloge, impatient de tes mains.  
+L'amour n'est pas une constante, il grandit sans attendre,  
+Chaque instant sans toi n'est qu'un début, pas une fin.
+
+**Refrain**  
+Et si demain nous trouve, que le futur nous voie,  
+Voler vers l'infini, enlacés dans nos voix.  
+Nos cœurs sont des compas, nos rires des étoiles,  
+Le cosmos a tissé nos âmes dans la même toile.
+
+**Couplet 3**  
+Ta porte s'est ouverte avec ce sourire familier,  
+Comme si je l'avais toujours connu, bien avant hier.  
+Mon cœur m'a guidé à travers monts et rivières,  
+Mais avec toi, pas de combat—juste l'univers entier.
+
+**Couplet 4**  
+Rien n'a été facile, mais chaque épreuve m'a mené  
+Jusqu'à ton innocence, ce regard illuminé.  
+Je cherche un « pourquoi », un bouton, une clé,  
+Mais nous sommes poussière d'astres—rien n'est calculé.
+
+**Refrain**  
+Et si demain nous trouve, que le futur nous voie,  
+Voler vers l'infini, enlacés dans nos voix.  
+Nos cœurs sont des compas, nos rires des étoiles,  
+Le cosmos a tissé nos âmes dans la même toile.
+
+**Couplet 5**  
+Quelque part, nos routes ont croisé le destin,  
+Maintenant, le chemin est léger, demain s'illumine.  
+Je trace nos initiales dans le sable éternel,  
+Et j'attends ce moment… rire avec toi sous le ciel.
+
+**Final**  
+L'amour n'est pas une guerre, c'est une danse légère,  
+Un feu qui brille clair dans la nuit éphémère.  
+Le monde peut attendre—nous, on a l'univers,  
+Deux rêveurs enlacés, écrits dans le même vers.
+:::
+
+## **Sens thérapeutique** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### L'essentiel 🎶
+
+-   **Titre :** Nos Chemins Étoilés
+-   **Artiste :** Doctor Shrink
+-   **Album :** Heart Print, Vol. 1 (chanson 11/11)
+-   **Genre :** Pop lumineuse
+-   **Thème :** Croire à la suite
+-   **Durée :** 3:26
+-   **Sortie :** 26 décembre 2026
+
+### Écouter maintenant 💫
+
+[Regarder sur YouTube](https://youtu.be/-1HX6R8rjGg). Bientôt sur les autres plateformes.
+:::
+
+## **Le voyage** 🧠 {.unnumbered}
+
+Le premier volume finit au bord de l'eau, là où il a commencé. Mais cette fois, on rit.
+
+1.  **Le temps** :  
+    « Loin, mais chaque seconde nous rapproche un peu plus. »  
+    Chaque seconde rapproche.
+
+2.  **La paix** :  
+    « Mais avec toi, pas de combat—juste l'univers entier. »  
+    Un amour sans combat.
+
+3.  **La danse** :  
+    « L'amour n'est pas une guerre, c'est une danse légère »  
+    Choisir la légèreté.
+
+
+### 🌟 **Les images**
+
+| **Image** | **Dans la chanson** | **Ce que cela dit** |
+|----------|--------------------|--------------------|
+| Les compas | « Nos cœurs sont des compas, nos rires des étoiles » | Le cœur connaît la direction |
+| La poussière d'astres | « Mais nous sommes poussière d'astres—rien n'est calculé. » | Lâcher le besoin de tout comprendre |
+| Les initiales | « Je trace nos initiales dans le sable éternel » | La trace qu'on veut laisser |
+
+## **Le regard du soignant** 🩺 {.unnumbered}
+
+L'espoir n'est pas une certitude. C'est une façon d'attendre. Cette chanson attend debout, au soleil, et elle laisse la porte ouverte pour le deuxième volume.
+
+**NOTES D'ÉCOUTE :**
+
+- À écouter le matin, ou près de l'eau
+- Imaginez un moment que vous attendez, avec tous ses détails
+
+## **Architecture musicale** 🎵 {.unnumbered}
+
+- Des oiseaux, la mer, des enfants tout près
+- Deux personnes courent côte à côte : il n'est plus seul
+- La mer de la première chanson ferme l'album
+
+## **Crédits et droits** 📜 {.unnumbered}
+
+- **Textes, idée et direction :** Doctor Shrink
+- **Voix et musique :** créées avec Suno
+- **Arrangements, sons ajoutés et mixage :** Ableton Live
+- **Droits :** tous droits réservés
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **À propos de l'artiste** 🎤 {.unnumbered}
+
+Doctor Shrink vit à Brisbane, en Australie. Ses chansons parlent de ce qui blesse et de ce qui répare.
+
+Produit par [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Au-delà de toi](/albums/audeladetoi.html) · [L'album](/albums/heartprint-vol1.html)
+:::
+
+::::
+
+:::: {.hp-en lang=en}
+
+## **Lyrics** ✍️ {.unnumbered}
+
+::: {.h5}
+**Verse 1**  
+The world is grey without you, but I know that the sun  
+Is warming your skin on our beach, over there.  
+I close my eyes, and your gaze is calling me,  
+Far away, but every second brings us a little closer.
+
+**Verse 2**  
+If distance is a formula with time,  
+I turn the clock forward, impatient for your hands.  
+Love is not a constant, it grows without waiting,  
+Each moment without you is a beginning, not an end.
+
+**Chorus**  
+And if tomorrow finds us, may the future see us  
+Flying to infinity, entwined in our voices.  
+Our hearts are compasses, our laughter is stars,  
+The cosmos wove our souls into the same cloth.
+
+**Verse 3**  
+Your door opened with that familiar smile,  
+As if I had always known it, long before yesterday.  
+My heart has led me over mountains and rivers,  
+But with you, no battle, only the whole universe.
+
+**Verse 4**  
+Nothing was easy, but every trial led me  
+To your innocence, that shining gaze.  
+I look for a "why", a button, a key,  
+But we are stardust, nothing is calculated.
+
+**Chorus**  
+And if tomorrow finds us, may the future see us  
+Flying to infinity, entwined in our voices.  
+Our hearts are compasses, our laughter is stars,  
+The cosmos wove our souls into the same cloth.
+
+**Verse 5**  
+Somewhere, our roads crossed destiny,  
+Now the way is light, and tomorrow is glowing.  
+I trace our initials in the eternal sand,  
+And I wait for that moment… to laugh with you beneath the sky.
+
+**Ending**  
+Love is not a war, it is a light dance,  
+A fire burning bright in the passing night.  
+The world can wait, we have the universe,  
+Two dreamers entwined, written in the same verse.
+:::
+
+## **Therapeutic Significance** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### Essential Info 🎶
+
+-   **Title:** Nos Chemins Étoilés
+-   **Artist:** Doctor Shrink
+-   **Album:** Heart Print, Vol. 1 (song 11/11)
+-   **Genre:** Bright pop
+-   **Focus:** Believing in what comes next
+-   **Duration:** 3:26
+-   **Release:** 26 December 2026
+
+### Experience Now 💫
+
+[Watch on YouTube](https://youtu.be/-1HX6R8rjGg). Coming soon on other platforms.
+:::
+
+## **A Journey** 🧠 {.unnumbered}
+
+The first volume ends at the water's edge, where it began. But this time there is laughter.
+
+1.  **Time**:  
+    “Far away, but every second brings us a little closer.”  
+    Every second brings us closer.
+
+2.  **Peace**:  
+    “But with you, no battle, only the whole universe.”  
+    A love without battle.
+
+3.  **The dance**:  
+    “Love is not a war, it is a light dance”  
+    Choosing lightness.
+
+
+### 🌟 **The Images**
+
+| **Image** | **In the song** | **What it says** |
+|----------|--------------------|--------------------|
+| Compasses | “Our hearts are compasses, our laughter is stars” | The heart knows the direction |
+| Stardust | “But we are stardust, nothing is calculated.” | Letting go of the need to understand everything |
+| The initials | “I trace our initials in the eternal sand” | The mark we want to leave |
+
+## **Healer's Vision** 🩺 {.unnumbered}
+
+Hope is not certainty. It is a way of waiting. This song waits standing up, in the sun, and leaves the door open for the second volume.
+
+**LISTENING NOTES:**
+
+- Listen in the morning, or near the water
+- Picture a moment you are waiting for, in every detail
+
+## **Musical Architecture** 🎵 {.unnumbered}
+
+- Birds, the sea, children close by
+- Two people run side by side: he is no longer alone
+- The sea of the first song closes the album
+
+## **Credits & Rights** 📜 {.unnumbered}
+
+- **Words, idea and direction:** Doctor Shrink
+- **Voices and music:** created with Suno
+- **Arrangements, added sounds and mix:** Ableton Live
+- **License:** All rights reserved
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **About the Artist** 🎤 {.unnumbered}
+
+Doctor Shrink lives in Brisbane, Australia. The songs speak of what wounds and what mends.
+
+Produced by [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Au-delà de toi](/albums/audeladetoi.html) · [The album](/albums/heartprint-vol1.html)
+:::
+
+::::
+
+```{=html}
+<script>
+(() => {
+  const w = document.querySelector(".hp-waves"); if (w && matchMedia("(prefers-reduced-motion: reduce)").matches) { w.autoplay = false; w.pause(); }
+  const page = document.body, buttons = page.querySelectorAll(".hp-lang button");
+  const set = l => { page.dataset.lang = l; document.documentElement.lang = l; buttons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.l === l))); };
+  let saved = null; try { saved = localStorage.getItem("hp-lang"); } catch (e) {}
+  const asked = new URLSearchParams(location.search).get("lang");
+  set(["fr", "en"].includes(asked) ? asked : saved || ((navigator.language || "").startsWith("fr") ? "fr" : "en"));
+  buttons.forEach(b => b.addEventListener("click", () => { set(b.dataset.l); try { localStorage.setItem("hp-lang", b.dataset.l); } catch (e) {} }));
+})();
+</script>
+```

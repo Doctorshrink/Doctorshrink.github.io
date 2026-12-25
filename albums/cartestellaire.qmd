@@ -1,0 +1,269 @@
+---
+title: "Carte Stellaire"
+author: "Doctor Shrink"
+image: heartprint/art/05-cover.jpg
+description-meta: "A slow dance in Paris, her body like a map."
+categories: [music, love, Paris, dance, night]
+lang: en
+anchor-sections: false
+format:
+  html:
+    toc: false
+    css: heartprint/song.css
+---
+
+```{=html}
+<div class="hp-lang hp-lang-song" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" lang="fr">Français</button><button type="button" data-l="en" lang="en">English</button></div>
+```
+
+:::: {.hp-fr lang=fr}
+## **Écouter** ▶️ {.unnumbered}
+::::
+
+:::: {.hp-en lang=en}
+## **Listen** ▶️ {.unnumbered}
+::::
+
+```{=html}
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/VJGBsDDGDHM" title="Doctor Shrink - Carte Stellaire" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+```
+
+:::: {.hp-fr lang=fr}
+
+## **Paroles** ✍️ {.unnumbered}
+
+::: {.h5}
+**Couplet 1**  
+Tes courbes épousent mes angles secrets,  
+Un lit géométrique où le destin s'est fait.  
+Le passé, le futur—un choc d'éternité,  
+On s'est trouvés avant même d'être nés.
+
+**Refrain**  
+Paris murmure nos coïncidences,  
+Ponts anciens, tes pas dans mes silences.  
+Ton corps, une carte que je déchiffre en dansant,  
+L'univers s'est plié pour qu'on se rencontre enfin.
+
+**Couplet 2**  
+Les boutons manquants, ces énigmes du cœur,  
+On s'adapte en miroir, sans peur, sans vainqueur.  
+Le monde à tes pieds—un cadeau sans frontières,  
+Je t'explore comme une ville lumière.
+
+**Pont**  
+Si la vie est un livre, on est deux lignes parallèles,  
+Qui se touchent au chapitre où les étoiles se mêlent.
+
+**Refrain**  
+Paris murmure nos coïncidences,  
+Ton rire, un accordéon dans l'absence.  
+Je te vois entière—pas besoin de sculpteur,  
+L'amour est un Louvre où l'on est les voleurs.
+:::
+
+## **Sens thérapeutique** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### L'essentiel 🎶
+
+-   **Titre :** Carte Stellaire
+-   **Artiste :** Doctor Shrink
+-   **Album :** Heart Print, Vol. 1 (chanson 5/11)
+-   **Genre :** Ballade de nuit
+-   **Thème :** Se laisser découvrir
+-   **Durée :** 2:28
+-   **Sortie :** 26 décembre 2026
+
+### Écouter maintenant 💫
+
+[Regarder sur YouTube](https://youtu.be/VJGBsDDGDHM). Bientôt sur les autres plateformes.
+:::
+
+## **Le voyage** 🧠 {.unnumbered}
+
+Paris la nuit, une danse lente. Il la découvre comme on lit une carte, sans se presser.
+
+1.  **La rencontre** :  
+    « On s'est trouvés avant même d'être nés. »  
+    La sensation de se connaître déjà.
+
+2.  **La carte** :  
+    « Ton corps, une carte que je déchiffre en dansant »  
+    Prendre le temps d'apprendre l'autre.
+
+3.  **Voir entière** :  
+    « Je te vois entière—pas besoin de sculpteur »  
+    Aimer sans vouloir changer.
+
+
+### 🌟 **Les images**
+
+| **Image** | **Dans la chanson** | **Ce que cela dit** |
+|----------|--------------------|--------------------|
+| Les boutons manquants | « Les boutons manquants, ces énigmes du cœur » | Nos manques font partie de nous |
+| Les lignes parallèles | « Si la vie est un livre, on est deux lignes parallèles » | L'impossible, qui arrive quand même |
+| Le Louvre | « L'amour est un Louvre où l'on est les voleurs. » | La beauté qu'on ose à peine toucher |
+
+## **Le regard du soignant** 🩺 {.unnumbered}
+
+Être vu en entier fait peur. La chanson promet un regard qui ne sculpte pas, qui ne corrige pas. Un regard qui dit : tu es déjà là.
+
+**NOTES D'ÉCOUTE :**
+
+- À écouter à deux, dans une pièce presque sombre
+- Notez une chose de vous que vous n'avez plus besoin de corriger
+
+## **Architecture musicale** 🎵 {.unnumbered}
+
+- Le tempo d'une danse lente
+- Une guitare électrique tremblante répond à la voix
+- Une dernière note grave reste et mène à la chanson 6
+
+## **Crédits et droits** 📜 {.unnumbered}
+
+- **Textes, idée et direction :** Doctor Shrink
+- **Voix et musique :** créées avec Suno
+- **Arrangements, sons ajoutés et mixage :** Ableton Live
+- **Droits :** tous droits réservés
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **À propos de l'artiste** 🎤 {.unnumbered}
+
+Doctor Shrink vit à Brisbane, en Australie. Ses chansons parlent de ce qui blesse et de ce qui répare.
+
+Produit par [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Le feu rencontre les étoiles](/albums/lefeurencontrelesetoiles.html) · [L'album](/albums/heartprint-vol1.html) · [Tu Es Mon Pays →](/albums/tuesmonpays.html)
+:::
+
+::::
+
+:::: {.hp-en lang=en}
+
+## **Lyrics** ✍️ {.unnumbered}
+
+::: {.h5}
+**Verse 1**  
+Your curves embrace my secret angles,  
+A geometric bed where destiny was made.  
+The past, the future, a shock of eternity,  
+We found each other before we were even born.
+
+**Chorus**  
+Paris whispers our coincidences,  
+Ancient bridges, your steps in my silences.  
+Your body, a map I decipher while dancing,  
+The universe folded so that we could meet at last.
+
+**Verse 2**  
+The missing buttons, those riddles of the heart,  
+We mirror each other, no fear and no winner.  
+The world at your feet, a gift without borders,  
+I explore you like a city of light.
+
+**Bridge**  
+If life is a book, we are two parallel lines  
+That touch in the chapter where the stars entwine.
+
+**Chorus**  
+Paris whispers our coincidences,  
+Your laugh, an accordion in the absence.  
+I see you whole, no need for a sculptor,  
+Love is a Louvre and we are the thieves.
+:::
+
+## **Therapeutic Significance** 🌱 {.unnumbered}
+
+::: {.panel-tabset .nav-pills}
+### Essential Info 🎶
+
+-   **Title:** Carte Stellaire
+-   **Artist:** Doctor Shrink
+-   **Album:** Heart Print, Vol. 1 (song 5/11)
+-   **Genre:** Night ballad
+-   **Focus:** Letting yourself be discovered
+-   **Duration:** 2:28
+-   **Release:** 26 December 2026
+
+### Experience Now 💫
+
+[Watch on YouTube](https://youtu.be/VJGBsDDGDHM). Coming soon on other platforms.
+:::
+
+## **A Journey** 🧠 {.unnumbered}
+
+Paris at night, a slow dance. He discovers her the way you read a map, without hurrying.
+
+1.  **The meeting**:  
+    “We found each other before we were even born.”  
+    The feeling of already knowing each other.
+
+2.  **The map**:  
+    “Your body, a map I decipher while dancing”  
+    Taking time to learn the other.
+
+3.  **Seeing her whole**:  
+    “I see you whole, no need for a sculptor”  
+    Loving without wanting to change.
+
+
+### 🌟 **The Images**
+
+| **Image** | **In the song** | **What it says** |
+|----------|--------------------|--------------------|
+| The missing buttons | “The missing buttons, those riddles of the heart” | What is missing is part of us |
+| Parallel lines | “If life is a book, we are two parallel lines” | The impossible, which happens anyway |
+| The Louvre | “Love is a Louvre and we are the thieves.” | Beauty you hardly dare to touch |
+
+## **Healer's Vision** 🩺 {.unnumbered}
+
+Being seen whole is frightening. The song promises a gaze that does not sculpt or correct. A gaze that says: you are already here.
+
+**LISTENING NOTES:**
+
+- Listen together, in a room that is almost dark
+- Write down one thing about yourself you no longer need to fix
+
+## **Musical Architecture** 🎵 {.unnumbered}
+
+- The tempo of a slow dance
+- A trembling electric guitar answers the voice
+- One last deep note stays and leads into song 6
+
+## **Credits & Rights** 📜 {.unnumbered}
+
+- **Words, idea and direction:** Doctor Shrink
+- **Voices and music:** created with Suno
+- **Arrangements, added sounds and mix:** Ableton Live
+- **License:** All rights reserved
+
+<div class="tag-cloud"><span class="therapy-tag">#HeartPrint</span><span class="therapy-tag">#DoctorShrink</span><span class="therapy-tag">#TransformativeLove</span><span class="therapy-tag">#MusicTherapy</span></div>
+
+## **About the Artist** 🎤 {.unnumbered}
+
+Doctor Shrink lives in Brisbane, Australia. The songs speak of what wounds and what mends.
+
+Produced by [thedatashrink™](https://thedatashrink.com).
+
+::: {.hp-nav}
+[← Le feu rencontre les étoiles](/albums/lefeurencontrelesetoiles.html) · [The album](/albums/heartprint-vol1.html) · [Tu Es Mon Pays →](/albums/tuesmonpays.html)
+:::
+
+::::
+
+```{=html}
+<script>
+(() => {
+  const w = document.querySelector(".hp-waves"); if (w && matchMedia("(prefers-reduced-motion: reduce)").matches) { w.autoplay = false; w.pause(); }
+  const page = document.body, buttons = page.querySelectorAll(".hp-lang button");
+  const set = l => { page.dataset.lang = l; document.documentElement.lang = l; buttons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.l === l))); };
+  let saved = null; try { saved = localStorage.getItem("hp-lang"); } catch (e) {}
+  const asked = new URLSearchParams(location.search).get("lang");
+  set(["fr", "en"].includes(asked) ? asked : saved || ((navigator.language || "").startsWith("fr") ? "fr" : "en"));
+  buttons.forEach(b => b.addEventListener("click", () => { set(b.dataset.l); try { localStorage.setItem("hp-lang", b.dataset.l); } catch (e) {} }));
+})();
+</script>
+```
