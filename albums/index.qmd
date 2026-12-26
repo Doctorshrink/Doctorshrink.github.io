@@ -79,7 +79,7 @@ include-after-body: js/songs.js  # Also fix JS path if needed
 <h3 class="song-title" id="heartprint-title"><a href="/albums/heartprint-vol1.html">Heart Print, Vol. 1</a></h3>
 <div class="song-meta"><span class="artist">Doctor Shrink</span><span class="release-date">December 26, 2026</span></div>
 </div>
-<div class="song-description"><p>Une histoire d'amour en dix chansons. A love story that begins and ends with the sea.</p></div>
+<div class="song-description"><p>Une histoire en dix chansons. A story that begins and ends with the sea.</p></div>
 <div class="song-actions"><a href="/albums/heartprint-vol1.html" class="btn btn-primary">See the album</a></div>
 </div>
 :::

@@ -1,6 +1,6 @@
 ---
 pagetitle: "Heart Print, Vol. 1 | Doctor Shrink"
-description: "A love story in ten French songs. Une histoire d'amour en dix chansons."
+description: "A story in ten French songs. Une histoire en dix chansons."
 image: heartprint/art/00.jpg
 page-layout: full
 toc: false
@@ -562,7 +562,7 @@ css: heartprint/heartprint.css
 <img class="hp-hero-pic" src="/albums/heartprint/art/00.jpg" alt="">
 <div class="hp-hero-in">
 <div class="hp-title" role="heading" aria-level="1">Heart Print, Vol. 1</div>
-<p class="hp-fr hp-sub" lang="fr">Une histoire d'amour en dix chansons</p><p class="hp-en hp-sub" lang="en">A love story in ten French songs</p>
+<p class="hp-fr hp-sub" lang="fr">Une histoire en dix chansons</p><p class="hp-en hp-sub" lang="en">A story in ten French songs</p>
 <div class="hp-lang" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" lang="fr">Français</button><button type="button" data-l="en" lang="en">English</button></div>
 <p class="hp-go"><a href="#hp-watch"><span class="hp-fr " lang="fr">▶ Regarder et écouter</span><span class="hp-en " lang="en">▶ Watch and listen</span></a></p>
 <p class="hp-fr hp-soon" lang="fr">Sur YouTube. Bientôt sur les autres plateformes.</p><p class="hp-en hp-soon" lang="en">On YouTube. Coming soon on other platforms.</p>
