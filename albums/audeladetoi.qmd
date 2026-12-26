@@ -25,7 +25,7 @@ format:
 ::::
 
 ```{=html}
-<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/oD_nm_n8pDQ" title="Doctor Shrink - Au-delà de toi" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/OMaLPJbcOpE" title="Doctor Shrink - Au-delà de toi" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 ```
 
 :::: {.hp-fr lang=fr}
@@ -81,7 +81,7 @@ Mais tu es l'éternité qui brave les orages.
 
 ### Écouter maintenant 💫
 
-[Regarder sur YouTube](https://youtu.be/oD_nm_n8pDQ). Bientôt sur les autres plateformes.
+[Regarder sur YouTube](https://youtu.be/OMaLPJbcOpE). Bientôt sur les autres plateformes.
 :::
 
 ## **Le voyage** 🧠 {.unnumbered}
@@ -198,7 +198,7 @@ But you are the eternity that braves the storms.
 
 ### Experience Now 💫
 
-[Watch on YouTube](https://youtu.be/oD_nm_n8pDQ). Coming soon on other platforms.
+[Watch on YouTube](https://youtu.be/OMaLPJbcOpE). Coming soon on other platforms.
 :::
 
 ## **A Journey** 🧠 {.unnumbered}

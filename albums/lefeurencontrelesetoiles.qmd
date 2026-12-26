@@ -25,7 +25,7 @@ format:
 ::::
 
 ```{=html}
-<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/DzVbRujT0-Y" title="Doctor Shrink - Le feu rencontre les étoiles" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/sfq4fVzabK0" title="Doctor Shrink - Le feu rencontre les étoiles" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 ```
 
 :::: {.hp-fr lang=fr}
@@ -90,7 +90,7 @@ Mon amour, ils iront jusqu'au bout
 
 ### Écouter maintenant 💫
 
-[Regarder sur YouTube](https://youtu.be/DzVbRujT0-Y). Bientôt sur les autres plateformes.
+[Regarder sur YouTube](https://youtu.be/sfq4fVzabK0). Bientôt sur les autres plateformes.
 :::
 
 ## **Le voyage** 🧠 {.unnumbered}
@@ -216,7 +216,7 @@ My love, they will see it through
 
 ### Experience Now 💫
 
-[Watch on YouTube](https://youtu.be/DzVbRujT0-Y). Coming soon on other platforms.
+[Watch on YouTube](https://youtu.be/sfq4fVzabK0). Coming soon on other platforms.
 :::
 
 ## **A Journey** 🧠 {.unnumbered}

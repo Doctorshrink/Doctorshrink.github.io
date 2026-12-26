@@ -25,7 +25,7 @@ format:
 ::::
 
 ```{=html}
-<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/VJGBsDDGDHM" title="Doctor Shrink - Carte Stellaire" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/JYvgvKNF4us" title="Doctor Shrink - Carte Stellaire" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 ```
 
 :::: {.hp-fr lang=fr}
@@ -77,7 +77,7 @@ L'amour est un Louvre où l'on est les voleurs.
 
 ### Écouter maintenant 💫
 
-[Regarder sur YouTube](https://youtu.be/VJGBsDDGDHM). Bientôt sur les autres plateformes.
+[Regarder sur YouTube](https://youtu.be/JYvgvKNF4us). Bientôt sur les autres plateformes.
 :::
 
 ## **Le voyage** 🧠 {.unnumbered}
@@ -190,7 +190,7 @@ Love is a Louvre and we are the thieves.
 
 ### Experience Now 💫
 
-[Watch on YouTube](https://youtu.be/VJGBsDDGDHM). Coming soon on other platforms.
+[Watch on YouTube](https://youtu.be/JYvgvKNF4us). Coming soon on other platforms.
 :::
 
 ## **A Journey** 🧠 {.unnumbered}

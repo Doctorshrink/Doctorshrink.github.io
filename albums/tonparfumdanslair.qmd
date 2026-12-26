@@ -25,7 +25,7 @@ format:
 ::::
 
 ```{=html}
-<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/Dj1ILBI9gXo" title="Doctor Shrink - Ton Parfum dans l&#x27;Air" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/1CikzYQRdqo" title="Doctor Shrink - Ton Parfum dans l&#x27;Air" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 ```
 
 :::: {.hp-fr lang=fr}
@@ -93,7 +93,7 @@ Ton absence est une mélodie que je ne peux oublier.
 
 ### Écouter maintenant 💫
 
-[Regarder sur YouTube](https://youtu.be/Dj1ILBI9gXo). Bientôt sur les autres plateformes.
+[Regarder sur YouTube](https://youtu.be/1CikzYQRdqo). Bientôt sur les autres plateformes.
 :::
 
 ## **Le voyage** 🧠 {.unnumbered}
@@ -222,7 +222,7 @@ Your absence is a melody I cannot forget.
 
 ### Experience Now 💫
 
-[Watch on YouTube](https://youtu.be/Dj1ILBI9gXo). Coming soon on other platforms.
+[Watch on YouTube](https://youtu.be/1CikzYQRdqo). Coming soon on other platforms.
 :::
 
 ## **A Journey** 🧠 {.unnumbered}

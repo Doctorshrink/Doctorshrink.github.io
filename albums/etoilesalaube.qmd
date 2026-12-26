@@ -25,7 +25,7 @@ format:
 ::::
 
 ```{=html}
-<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/vHN5Pwqjtmg" title="Doctor Shrink - Étoiles à l&#x27;Aube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/RvbHQDcg608" title="Doctor Shrink - Étoiles à l&#x27;Aube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 ```
 
 :::: {.hp-fr lang=fr}
@@ -119,7 +119,7 @@ Que nous sommes vraiment en amour
 
 ### Écouter maintenant 💫
 
-[Regarder sur YouTube](https://youtu.be/vHN5Pwqjtmg). Bientôt sur les autres plateformes.
+[Regarder sur YouTube](https://youtu.be/RvbHQDcg608). Bientôt sur les autres plateformes.
 :::
 
 ## **Le voyage** 🧠 {.unnumbered}
@@ -274,7 +274,7 @@ That we are truly in love
 
 ### Experience Now 💫
 
-[Watch on YouTube](https://youtu.be/vHN5Pwqjtmg). Coming soon on other platforms.
+[Watch on YouTube](https://youtu.be/RvbHQDcg608). Coming soon on other platforms.
 :::
 
 ## **A Journey** 🧠 {.unnumbered}

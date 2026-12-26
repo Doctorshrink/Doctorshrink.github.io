@@ -25,7 +25,7 @@ format:
 ::::
 
 ```{=html}
-<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/VBRv954a5CY" title="Doctor Shrink - Ondes Sans Fil" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/0Y2MCgP5DCk" title="Doctor Shrink - Ondes Sans Fil" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 ```
 
 :::: {.hp-fr lang=fr}
@@ -79,7 +79,7 @@ Jusqu'à ce que la lune nous renoue son appel.
 
 ### Écouter maintenant 💫
 
-[Regarder sur YouTube](https://youtu.be/VBRv954a5CY). Bientôt sur les autres plateformes.
+[Regarder sur YouTube](https://youtu.be/0Y2MCgP5DCk). Bientôt sur les autres plateformes.
 :::
 
 ## **Le voyage** 🧠 {.unnumbered}
@@ -194,7 +194,7 @@ Until the moon ties her call to us again.
 
 ### Experience Now 💫
 
-[Watch on YouTube](https://youtu.be/VBRv954a5CY). Coming soon on other platforms.
+[Watch on YouTube](https://youtu.be/0Y2MCgP5DCk). Coming soon on other platforms.
 :::
 
 ## **A Journey** 🧠 {.unnumbered}

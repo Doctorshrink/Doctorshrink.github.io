@@ -25,7 +25,7 @@ format:
 ::::
 
 ```{=html}
-<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/-1HX6R8rjGg" title="Doctor Shrink - Nos Chemins Étoilés" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/3L56oC7Oh4s" title="Doctor Shrink - Nos Chemins Étoilés" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 ```
 
 :::: {.hp-fr lang=fr}
@@ -97,7 +97,7 @@ Deux rêveurs enlacés, écrits dans le même vers.
 
 ### Écouter maintenant 💫
 
-[Regarder sur YouTube](https://youtu.be/-1HX6R8rjGg). Bientôt sur les autres plateformes.
+[Regarder sur YouTube](https://youtu.be/3L56oC7Oh4s). Bientôt sur les autres plateformes.
 :::
 
 ## **Le voyage** 🧠 {.unnumbered}
@@ -230,7 +230,7 @@ Two dreamers entwined, written in the same verse.
 
 ### Experience Now 💫
 
-[Watch on YouTube](https://youtu.be/-1HX6R8rjGg). Coming soon on other platforms.
+[Watch on YouTube](https://youtu.be/3L56oC7Oh4s). Coming soon on other platforms.
 :::
 
 ## **A Journey** 🧠 {.unnumbered}

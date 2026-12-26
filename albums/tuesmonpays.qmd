@@ -25,7 +25,7 @@ format:
 ::::
 
 ```{=html}
-<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/5Jj--M2_LJE" title="Doctor Shrink - Tu Es Mon Pays" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/sbkmzE0mLXM" title="Doctor Shrink - Tu Es Mon Pays" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 ```
 
 :::: {.hp-fr lang=fr}
@@ -87,7 +87,7 @@ Une rotation complète… et je t'appartiens.
 
 ### Écouter maintenant 💫
 
-[Regarder sur YouTube](https://youtu.be/5Jj--M2_LJE). Bientôt sur les autres plateformes.
+[Regarder sur YouTube](https://youtu.be/sbkmzE0mLXM). Bientôt sur les autres plateformes.
 :::
 
 ## **Le voyage** 🧠 {.unnumbered}
@@ -210,7 +210,7 @@ One full rotation… and I belong to you.
 
 ### Experience Now 💫
 
-[Watch on YouTube](https://youtu.be/5Jj--M2_LJE). Coming soon on other platforms.
+[Watch on YouTube](https://youtu.be/sbkmzE0mLXM). Coming soon on other platforms.
 :::
 
 ## **A Journey** 🧠 {.unnumbered}

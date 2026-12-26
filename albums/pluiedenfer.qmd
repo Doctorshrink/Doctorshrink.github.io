@@ -25,7 +25,7 @@ format:
 ::::
 
 ```{=html}
-<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/lQrXAbWrcM8" title="Doctor Shrink - Pluie d&#x27;Enfer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/TbRWs6MeTKE" title="Doctor Shrink - Pluie d&#x27;Enfer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 ```
 
 :::: {.hp-fr lang=fr}
@@ -89,7 +89,7 @@ Mais la pluie… la pluie m'emporte…
 
 ### Écouter maintenant 💫
 
-[Regarder sur YouTube](https://youtu.be/lQrXAbWrcM8). Bientôt sur les autres plateformes.
+[Regarder sur YouTube](https://youtu.be/TbRWs6MeTKE). Bientôt sur les autres plateformes.
 :::
 
 ## **Le voyage** 🧠 {.unnumbered}
@@ -214,7 +214,7 @@ But the rain… the rain carries me away…
 
 ### Experience Now 💫
 
-[Watch on YouTube](https://youtu.be/lQrXAbWrcM8). Coming soon on other platforms.
+[Watch on YouTube](https://youtu.be/TbRWs6MeTKE). Coming soon on other platforms.
 :::
 
 ## **A Journey** 🧠 {.unnumbered}

@@ -25,7 +25,7 @@ format:
 ::::
 
 ```{=html}
-<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/jh1zysPD4-o" title="Doctor Shrink - Elle vient d&#x27;ailleurs" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/vGBKRV5w8EA" title="Doctor Shrink - Elle vient d&#x27;ailleurs" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 ```
 
 :::: {.hp-fr lang=fr}
@@ -98,7 +98,7 @@ Sans jamais la toucher, sans jamais la perdre
 
 ### Écouter maintenant 💫
 
-[Regarder sur YouTube](https://youtu.be/jh1zysPD4-o). Bientôt sur les autres plateformes.
+[Regarder sur YouTube](https://youtu.be/vGBKRV5w8EA). Bientôt sur les autres plateformes.
 :::
 
 ## **Le voyage** 🧠 {.unnumbered}
@@ -232,7 +232,7 @@ Without ever touching her, without ever losing her
 
 ### Experience Now 💫
 
-[Watch on YouTube](https://youtu.be/jh1zysPD4-o). Coming soon on other platforms.
+[Watch on YouTube](https://youtu.be/vGBKRV5w8EA). Coming soon on other platforms.
 :::
 
 ## **A Journey** 🧠 {.unnumbered}

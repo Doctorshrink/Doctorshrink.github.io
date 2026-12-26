@@ -574,7 +574,7 @@ css: heartprint/heartprint.css
 </div></section>
 
 <section class="hp-watch" id="hp-watch">
-<h2 class="hp-fr " lang="fr">Les dix chansons, dans l’ordre</h2><h2 class="hp-en " lang="en">All ten songs, in order</h2><div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/jh1zysPD4-o?playlist=jh1zysPD4-o,vHN5Pwqjtmg,DzVbRujT0-Y,VJGBsDDGDHM,5Jj--M2_LJE,Dj1ILBI9gXo,VBRv954a5CY,lQrXAbWrcM8,oD_nm_n8pDQ,-1HX6R8rjGg" title="Heart Print, Vol. 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<h2 class="hp-fr " lang="fr">Les dix chansons, dans l’ordre</h2><h2 class="hp-en " lang="en">All ten songs, in order</h2><div class="hp-video"><iframe src="https://www.youtube-nocookie.com/embed/vGBKRV5w8EA?playlist=vGBKRV5w8EA,RvbHQDcg608,sfq4fVzabK0,JYvgvKNF4us,sbkmzE0mLXM,1CikzYQRdqo,0Y2MCgP5DCk,TbRWs6MeTKE,OMaLPJbcOpE,3L56oC7Oh4s" title="Heart Print, Vol. 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 </section>
 
 <section class="hp-list">
