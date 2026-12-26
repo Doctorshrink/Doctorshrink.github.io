@@ -1,0 +1,46 @@
+---
+title: "Muge-adânc un cerb în codru (varinată)"
+subtitle: "Dan Botta"
+author: "Doctor Shrink"
+date: "2026-12-27"
+categories: [poezie, spoken-word, codru]
+image: "../images/themes/codru.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QmPOqczPa-M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Muge-adânc un cerb în codru,<br>
+Codrul freamata adânc,<br>
+De vânt crengile se frâng,<br>
+Muge-adânc un cerb în codru,<br>
+Muge-adânc si nu e modru<br>
+Gândurile sa-mi înfrâng.<br>
+<br>
+Muge cerbul singuratic,<br>
+Echo duce tânga-i lung,<br>
+Glas de bucium lung-prelung;<br>
+Peste codrul singuratic<br>
+Cade viforul tomnatic,<br>
+Nu pot jalea sa-mi alung.<br>
+<br>
+Muge-un cerb, Diana Doamna<br>
+Lui din ceruri se întrista,<br>
+Plânge-n nori ca-ntr-o batista,<br>
+Muge cerbul. Nicicând toamna<br>
+N-a mai fost atât de trista.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dan Botta
+* **Temă:** codru
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

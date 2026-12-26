@@ -1,0 +1,53 @@
+---
+title: "Visez un cer tăcut"
+subtitle: "Dan Botta"
+author: "Doctor Shrink"
+date: "2026-12-27"
+categories: [poezie, spoken-word, vis]
+image: "../images/themes/vis.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0jWQVBUiv3s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Visez un cer tacut, printre mirezme mii,<br>
+Visez o mare grea de lunecari albastre,<br>
+Visez la zei nespus de tristi si de târzii,<br>
+Taceri înfiorate, la dragostele noastre;<br>
+Visez zapezi albastre si magice paduri,<br>
+Visez fluide zari încremenite-alene,<br>
+Visez la Hesiod, la zei, la trubaduri,<br>
+La palidul Orpheu, la mistica Selene.<br>
+<br>
+Mie-dor de nesfârsita lumina din senin,<br>
+De înaltimi pe care le-am strabatut în vise,<br>
+Batute de-alizee ce-adie-n cerul-crin,<br>
+Mi-e dor de Paradisul pierdut, de largi abise;<br>
+Mi-e dor de orice floare strivita în nestire,<br>
+Mi-e dor de cântul noptii ce unduie-n  ether,<br>
+De chipul tau nostalgic, de-a stelei rasarire,<br>
+Mi-e dor de nemurire, mi-e dor, mi-e dor de cer.<br>
+<br>
+Ma-mbata armonia din sferele de-argint,<br>
+Ma-mbata floarea trista si tristul margarint<br>
+Al noptii de azur etern care-nfioara<br>
+Pateticul profum al florii de vioara,<br>
+În care umbra celor ce n-au fost niciodata<br>
+Adie-n vai adânci de haos ce ma-mbata;<br>
+Ma-mbat de ochii tai, de unduirea marii,<br>
+De cântecul Sirenii, de soaptele pierzarii.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dan Botta
+* **Temă:** vis
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

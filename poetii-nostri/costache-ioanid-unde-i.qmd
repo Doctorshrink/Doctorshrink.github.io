@@ -1,0 +1,64 @@
+---
+title: "Unde-I?"
+subtitle: "Costache Ioanid"
+author: "Doctor Shrink"
+date: "2026-12-27"
+categories: [poezie, spoken-word, copilarie]
+image: "../images/themes/copilarie.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/kIuQZMkiLkU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+- Unde-I Pruncul cel din iesle,<br>
+<br>
+care aduce zorii?<br>
+<br>
+Unde-I Pruncul? întrebară<br>
+<br>
+pe la porţi păstorii.<br>
+<br>
+- Unde-I Pruncul nou-născut,<br>
+<br>
+vrednic de omagii?<br>
+<br>
+Unde-I Pruncul cel prezis<br>
+<br>
+în profeţi şi Lege?<br>
+<br>
+a-ntrebat apoi Irod,<br>
+<br>
+fiorosul rege.<br>
+<br>
+- Unde-I Pruncul care vrea<br>
+<br>
+să ne schimbe paşii?<br>
+<br>
+Unde-I Pruncul? ne intreabă<br>
+<br>
+stelele şi Duhul.<br>
+<br>
+O, ce har să poţi răspunde<br>
+<br>
+zărilor senine.<br>
+<br>
+- Pruncul Sfânt e-n pieptul meu,<br>
+<br>
+e născut in mine!<br>
+<br>
+AMIN
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Costache Ioanid
+* **Temă:** copilarie
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

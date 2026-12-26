@@ -1,0 +1,95 @@
+---
+title: "Un vierme mic"
+subtitle: "Costache Ioanid"
+author: "Doctor Shrink"
+date: "2026-12-27"
+categories: [poezie, spoken-word, tata]
+image: "../images/themes/tata.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CXNgrGx2wVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+E noapte. La o masa, plecat peste hartie,<br>
+cu-abecedaru-n fata, sta un copil si scrie.<br>
+Dar langa el, vicleana, din luciul filei roze,<br>
+zambeste o soparla din cartea lui cu poze.<br>
+Acum copilu-si pune creionul intre dinti.<br>
+&quot;...Soparlele-s frumoase...si-s repezi...si-s cuminti.&quot;<br>
+Usor el da o foie. Si alta...Si-nca una.<br>
+Apare papagalul...paunul si pauna..<br>
+si un cocos cum scurma, hranind o gainusa,<br>
+si un...Dar stai...afara...cine-a scancit la usa?<br>
+Baiatul sta si-asculta. E-un glas sau o parere?<br>
+Se duce-n prag si striga: &quot;E cineva?&quot; Tacere.<br>
+Ba nu. E-un glas subtire. Auzi? -Mi-e frig...inghet...<br>
+Copilule, deschide pentr-un sarman drumet!<br>
+-Dar cine esti? Mi-e frica. -Sant mic... -Sa-ntreb pe tata!<br>
+-Nu-l intreba! Deschide ca ploua cu galeata!<br>
+-Dar cine esti? -Un vierme... -O, viermii nu prea-mi plac.<br>
+-Dar eu sunt mic...o scama...Si, cand ma fac covrig,<br>
+abia ma vezi. Hai trage zavorul ca mi-e frig!<br>
+Si i-a deschis baiatul: -Noroc si seara buna!<br>
+-Noroc...Dar unde-i ploaia? -A stat...Nu vezi ca-i luna?<br>
+Hi-hi!...A fost o gluma ca sa ma lasi pe prag...<br>
+Dar stai, nu-nchide usa, ca dupa mine trag<br>
+un vechi si bun prieten, un soricel din pod...<br>
+-Sant eu! Dar catea unde-i! Ia dami-o sa ti-o rod!<br>
+Apoi o sa dam fuga prin mese si prin blide<br>
+sa facem mii de pozne. Dar stai, ma rog, nu-nchide,<br>
+ca trag si eu cu coada o bufnita flamanda!<br>
+-O bufnita? Mi-e frica! -Dar bufnita e blanda...<br>
+-Sant bufnita! Priveste in ochii mei rotunzi.<br>
+De-acum sa umblii noaptea si ziua sa te-ascunzi!<br>
+Sa fii ascuns de mama, de tata...Stai putin.<br>
+Ia mai largeste usa sa intre si-alt vecin...<br>
+-Eu! Ma cunosti. Sant vulpea. Si cred ca ma iubesti...<br>
+-Eu stiu ca vulpea strica... -Ce? -Viile?... -Povesti!<br>
+D-aca asculti de mine am sa te-nvat sa furi!<br>
+-Dar e pacat... -N-ai teama! Nu spune in Scripturi<br>
+ca apele furate mai dulci sant, mai placute?...<br>
+Si-acum...deschide-n laturi, ca vine...vine iute...<br>
+o zana fara seaman! Zambind sa-i iesi in cale<br>
+slavitei caracatiti!...incolacimii sale!<br>
+-Nu, n-o primesc! Mi-e frica! Afara!...Prea tarziu...<br>
+Caci bufnita si vulpea si soarecul suriu<br>
+dau usa de perete. Si umede ventuze<br>
+se prind in rotocoale pe umeri, peste buze...<br>
+Ce rece-nbratisare! Cum i se frange trupul!...<br>
+-Asa! Sunt desnadejdea! Acum apare lupul!<br>
+Vai! in chenarul usii doi ochi de foc se-arata...<br>
+E lupul ce ranjeste...si vine...vine...&quot;Tata!&quot;<br>
+Ca traznetul loveste o flacara pe lup.<br>
+Iar umedele brate de pe copil se rup.<br>
+-Tu dormi? ii spune tata. Si lectia n-ai scris!<br>
+Ce bine-i langa tata! Ce bine c-a fost...vis...<br>
+<br>
+&quot;Minciuna nu-i o crima&quot;, se spune cateodata.<br>
+&quot;E-un vierme mic, ce trece. Si floarea-i tot curata...&quot;<br>
+Nu floarea nu-i curata! Un vierme nu-i ca roua.<br>
+Intaia ta minciuna adoce pe a doua.<br>
+Intai e o veriga, apoi un lant: robia.<br>
+Visarea trage lenea,si lenea lacomia.<br>
+Apare bautura, desfraul, furtisagul.<br>
+Si-apoi cand desnadesdea, trecand in graba pragul,<br>
+te face sa-ti curmi viata sau sa te-mbete crima,<br>
+cine-a deschis zavorul? Doar o minciuna...Prima.<br>
+Minciuna e o crima! E-o crima orice pata!<br>
+Cand vine micul vierme, tu striga-n graba: &quot;Tata!&quot;<br>
+Prin sangele salvarii loveste-l pe dusman!<br>
+Alunga primul oaspe, caci ultimu-i Satan!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Costache Ioanid
+* **Temă:** tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
