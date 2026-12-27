@@ -1,0 +1,166 @@
+---
+title: "Cum am învăţat să merg pe bicicletă"
+subtitle: "Dan Deşliu"
+author: "Doctor Shrink"
+date: "2026-12-28"
+categories: [poezie, spoken-word, tata]
+image: "../images/themes/tata.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/MLZZyiI4nW0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Uite,<br>
+<br>
+mi-aduc bine aminte,<br>
+<br>
+toată povestea,<br>
+<br>
+de-a fir a păr ...<br>
+<br>
+Eram cuminte,<br>
+<br>
+în adevăr,<br>
+<br>
+de-o săptămînă,<br>
+<br>
+deşi nu-mi prea venea<br>
+<br>
+la-ndemînă !<br>
+<br>
+Era primăvară,<br>
+<br>
+umblau razna pe-afară<br>
+<br>
+subiecte ceva mai plăcute<br>
+<br>
+decît aritmetica<br>
+<br>
+de-a patra primară<br>
+<br>
+(« Dacă trei trenuri<br>
+<br>
+pornesc dintr-o gară ... »)<br>
+<br>
+- Măi, făcu tata,<br>
+<br>
+să nu te<br>
+<br>
+deochi !<br>
+<br>
+Ce-ai păţit ?<br>
+<br>
+Ce-i cu tine ?<br>
+<br>
+Ţi se cuvine, cred,<br>
+<br>
+o răsplată !<br>
+<br>
+- Da, tată ! zisei<br>
+<br>
+Şi ştiam<br>
+<br>
+că răsplata-i acolo, în pridvor :<br>
+<br>
+îi văzusem pe geam<br>
+<br>
+cum se furişau binişor,<br>
+<br>
+mai adineauri – tata şi ea ...<br>
+<br>
+Şi iată-mă-n şa,<br>
+<br>
+tremurînd de plăcere,<br>
+<br>
+de teamă, de-o mîndrie netoată ...<br>
+<br>
+- Bagă de seamă,<br>
+<br>
+nu te uita la roată !<br>
+<br>
+- Da, tată!<br>
+<br>
+... Dar numai la ea mă uitam ,<br>
+<br>
+ca vrăjit ...<br>
+<br>
+Negreşit,<br>
+<br>
+de n-ar fi fost tata<br>
+<br>
+să mă ajute,<br>
+<br>
+s-alerge-n urmă ocrotitor,<br>
+<br>
+puternic şi iute,<br>
+<br>
+ţinînd de şa,<br>
+<br>
+de mult eram sub roţi !<br>
+<br>
+Şi roţile şopteau şuierător:<br>
+<br>
+« N-ai să poţi,<br>
+<br>
+n-ai să poţi ! »<br>
+<br>
+Singur – nici pomeneală<br>
+<br>
+să te-avînţi<br>
+<br>
+pe dihania asta, călare ! »<br>
+<br>
+- Vezi că poţi ?<br>
+<br>
+rîse tata, din zare ...<br>
+<br>
+M-am uitat îndărăt,<br>
+<br>
+cu sfială,<br>
+<br>
+şi era cît pe-aci<br>
+<br>
+să cad jos, de mirare :<br>
+<br>
+pedalam singur, dînd din picioare<br>
+<br>
+mai dihai decat ucenicii<br>
+<br>
+lui Dumnezeu,<br>
+<br>
+din aripile lor strălucitoare ...<br>
+<br>
+Aşadar – pot şi eu !<br>
+<br>
+De-atunci, am pedalat mereu<br>
+<br>
+de capul meu,<br>
+<br>
+şi nimeni, nicicînd,<br>
+<br>
+nu m-a mai sprijinit.<br>
+<br>
+Doar în gînd<br>
+<br>
+murmuram cîteodată :<br>
+<br>
+- Da, tată !<br>
+<br>
+Şi pedalam singur,<br>
+<br>
+semeţ, fericit !
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dan Deşliu
+* **Temă:** tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

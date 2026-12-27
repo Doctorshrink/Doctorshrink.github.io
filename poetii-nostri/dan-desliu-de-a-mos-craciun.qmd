@@ -1,0 +1,186 @@
+---
+title: "De-a Moş Crăciun"
+subtitle: "Dan Deşliu"
+author: "Doctor Shrink"
+date: "2026-12-28"
+categories: [poezie, spoken-word, tata]
+image: "../images/themes/tata.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wN9x4CkS9fo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Umbla un fel de molimă, pesemne,<br>
+<br>
+în pragul sărbătorilor de iarnă ...<br>
+<br>
+Părinţii, bunicii, mătuşile,<br>
+<br>
+cu chipuri solemne,<br>
+<br>
+discutau în surdină<br>
+<br>
+chestiuni arzătoare :<br>
+<br>
+va intra prin lucarnă,<br>
+<br>
+de-a buşile,<br>
+<br>
+sau prin horn o să vină,<br>
+<br>
+într-un iureş nebun,<br>
+<br>
+pe-o sănioară scînteietoare,<br>
+<br>
+spulberînd sub tălpice stihiile,<br>
+<br>
+darnicul Moş Crăciun?<br>
+<br>
+(Aşa-i zicea lui Gerilă-nainte<br>
+<br>
+să fie numit preşedinte<br>
+<br>
+la Comitetul cu jucăriile ...)<br>
+<br>
+Cam astfel tăinuiau<br>
+<br>
+şi, fireşte,<br>
+<br>
+habar n-aveau<br>
+<br>
+de urechile noastre ciulite,<br>
+<br>
+de ochii boldiţi tîlhăreşte ...<br>
+<br>
+Ticluiau mai apoi un răvaş<br>
+<br>
+către vămile cerului,<br>
+<br>
+pasămite,<br>
+<br>
+şi-n urmă se duceau<br>
+<br>
+iavas-iavas,<br>
+<br>
+la rosturile lor obişnuite.<br>
+<br>
+Ma gîndeam<br>
+<br>
+petrecîndu-i la vale<br>
+<br>
+c-un zîmbet coţcar :<br>
+<br>
+trebuie să fim ingăduitori<br>
+<br>
+cu cei mari !<br>
+<br>
+De-atîtea treburi şi angarale<br>
+<br>
+n-or fi avut<br>
+<br>
+cînd să bage de seamă<br>
+<br>
+că nu numai ei au crescut<br>
+<br>
+într-un an, sau în doi, sau în trei ...<br>
+<br>
+Ei ne vad pururi neştiutori,<br>
+<br>
+ca-n pruncie,<br>
+<br>
+cînd credeam că ghetuţele pică<br>
+<br>
+din nori<br>
+<br>
+în bradul din colţul pridvorului,<br>
+<br>
+că Moş Jucărie<br>
+<br>
+vine pe borta cuptorului,<br>
+<br>
+cu plăcintele şi scoverzele,<br>
+<br>
+că pe sor’ mea a mică<br>
+<br>
+o aduseseră berzele...<br>
+<br>
+Nu-i nimic, îmi ziceam,<br>
+<br>
+las’ să fie aşa !<br>
+<br>
+O să ne adunăm impreună<br>
+<br>
+şi de-astă dată ;<br>
+<br>
+noi, la fel, vom cînta,<br>
+<br>
+vom ura,<br>
+<br>
+şi-or să ne asculte<br>
+<br>
+cu inima bună,<br>
+<br>
+mătuşi şi bunici şi părinţi,<br>
+<br>
+şi-or să spună<br>
+<br>
+ca-n toţi anii, la fel,<br>
+<br>
+acelaşi cuvinte – model,<br>
+<br>
+de turtă dulce şi ciocolată :<br>
+<br>
+« Dragii noştri,<br>
+<br>
+să fiţi<br>
+<br>
+silitori<br>
+<br>
+şi cuminţi !<br>
+<br>
+Conduita frumoasă<br>
+<br>
+este apreciată<br>
+<br>
+cu osebire – de sărbători !<br>
+<br>
+Iată,<br>
+<br>
+s-ar putea să apară îndată<br>
+<br>
+moşul cu daruri<br>
+<br>
+pentru bunii şcolari :<br>
+<br>
+parcă tropăie pe acoperiş ! »<br>
+<br>
+- Ce copii ! murmuram,<br>
+<br>
+privind cam pieziş,<br>
+<br>
+cu ochii foarte atenţi,<br>
+<br>
+spre bătrînii ştrengari ...<br>
+<br>
+Dar, ce mai încolo-încoace,<br>
+<br>
+trebuie să fim indulgenţi<br>
+<br>
+cu cei mari :<br>
+<br>
+lasă-i şi pe ei să se joace !
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dan Deşliu
+* **Temă:** tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

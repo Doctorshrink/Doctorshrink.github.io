@@ -1,0 +1,39 @@
+---
+title: "Hohote mari auzind"
+subtitle: "Daniel Drăgan"
+author: "Doctor Shrink"
+date: "2026-12-28"
+categories: [poezie, spoken-word, lacrimi]
+image: "../images/themes/lacrimi.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/5pFOtBFfS2c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Tanara femeie nu exista decât în zile cu sot,<br>
+rupea macaroane deasupra oalei cu supa<br>
+si macaroanele trozneau ca sentimentele<br>
+vreascuri calcate-n picioare.<br>
+<br>
+De ce razi?<br>
+Intreba el hohote mari auzind.<br>
+<br>
+Nicaieri nu se mai afla pentru el<br>
+o alta oala cu supa.<br>
+Nicaieri nu se mai afla pentru ea<br>
+o alta oala cu supa.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Daniel Drăgan
+* **Temă:** lacrimi
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

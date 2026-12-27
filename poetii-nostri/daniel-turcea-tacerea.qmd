@@ -1,0 +1,34 @@
+---
+title: "Tăcerea"
+subtitle: "Daniel Turcea"
+author: "Doctor Shrink"
+date: "2026-12-28"
+categories: [poezie, spoken-word, singuratate]
+image: "../images/themes/singuratate.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/_APQwh-Au8Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+mirà, în vasul<br>
+<br>
+de bronz, tăcerea<br>
+<br>
+ramul<br>
+<br>
+ce se înclină între spice
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Daniel Turcea
+* **Temă:** singuratate
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

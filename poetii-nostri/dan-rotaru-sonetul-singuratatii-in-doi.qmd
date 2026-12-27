@@ -1,0 +1,54 @@
+---
+title: "Sonetul singurătății în doi"
+subtitle: "Dan Rotaru"
+author: "Doctor Shrink"
+date: "2026-12-28"
+categories: [poezie, spoken-word, singuratate]
+image: "../images/themes/singuratate.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/mKvyYa0WCOk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Pe unde-om fi noi, cei de-acum o lună?<br>
+<br>
+Nu ne găsim, deși a fost mai ieri,<br>
+<br>
+când - două trupuri roase de tăceri -<br>
+<br>
+eram așa de singuri împreună.<br>
+<br>
+Ne hârjoneam, ca-n grotă, doi sihaștri,<br>
+<br>
+prin pat, și unu-n altul dam cu nori,<br>
+<br>
+o dată eu, și tu de două ori,<br>
+<br>
+să nimerești în ochii mei albaștri.<br>
+<br>
+Că mă iubeai atâta, glorie ție,<br>
+<br>
+că te iubesc și astăzi, slavă mie!<br>
+<br>
+Plângând precum în primăveri doi muguri,<br>
+<br>
+ca două boabe negre din albi struguri,<br>
+<br>
+de mâine, pătimind de veșnicie,<br>
+<br>
+vom fi-mpreună, niciodată singuri...
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dan Rotaru
+* **Temă:** singuratate
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
