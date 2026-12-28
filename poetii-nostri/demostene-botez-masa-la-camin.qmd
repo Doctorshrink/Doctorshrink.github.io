@@ -1,0 +1,58 @@
+---
+title: "Masa la cămin"
+subtitle: "Demostene Botez"
+author: "Doctor Shrink"
+date: "2026-12-29"
+categories: [poezie, spoken-word, casa]
+image: "../images/themes/casa.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/PEjk67YIj-E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+În odaia pentru mese<br>
+<br>
+Stau pe patru rânduri dese<br>
+<br>
+Mese mici,<br>
+<br>
+Ca de pitici,<br>
+<br>
+Şi pe ele<br>
+<br>
+Farfurii, furculiţe, păhărele,<br>
+<br>
+Toate ca pentru copii...<br>
+<br>
+Şi copiii toţi mănâncă<br>
+<br>
+Dar<br>
+<br>
+Matei cel mofturos<br>
+<br>
+Scapă prăjitura jos:<br>
+<br>
+Se tot uită lung la ea<br>
+<br>
+Şi ar plânge şi nu vrea.<br>
+<br>
+Dinu-i spune:<br>
+<br>
+-Fii pe pace, îţi dau prăjitura mea!<br>
+<br>
+Ştiu că ţie tare-ţi place!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Demostene Botez
+* **Temă:** casa
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

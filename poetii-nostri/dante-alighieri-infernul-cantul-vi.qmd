@@ -1,0 +1,134 @@
+---
+title: "Infernul - cântul VI"
+subtitle: "Dante Alighieri"
+author: "Doctor Shrink"
+date: "2026-12-29"
+categories: [poezie, spoken-word, durere]
+image: "../images/themes/durere.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/dqTghA4Se7I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Cercul al treilea: Lacomii. Cerber. Ciacco vorbeşte despre Florenţa şi îi prezice lui Dante exilul.<br>
+<br>
+într-un târziu, când mintea rătăcită de mila ce-o simţisem pentru ei1 îşi reveni din jalea pătimită,<br>
+<br>
+oriunde-n jur m-aş fi uitat prin schei şi m-aş-fi-ntors, vedeam pe văi afunde tot alte cazne şi-alţi căzniţi2 mişei.<br>
+<br>
+în brâu-al treilea mă aflam, pe unde eternă, -acerbă, rece, blestemată mereu aceeaşi, ploaia3 te pătrunde.<br>
+<br>
+Zăpadă, grindini, apă întinată prin hăuri negre se revarsă-n ploi şi pute4 greu ţărâna pe sub zloată.<br>
+<br>
+Iar Cerber5, fiara hâdă, sub puhoi, din trei gâtlejuri latră cu mânie pe cei ce zac în ploaie şi noroi.<br>
+<br>
+Un pântec larg6, o barbă cenuşie şi ochi aprinşi el are, ca tăciunii, şi gheare lungi cu care morţi sfâşie.<br>
+<br>
+Toţi urlă-n ploaie precum urlă cânii7 şi se sucesc de parc-ar fi-n frigare, ferind o rână8 la-adăpostul rânii.<br>
+<br>
+Când Cerber, râma9, ne zări-n ninsoare căscă trei guri şi colţi de fiară scoase, cutremurat10 din cap până-n picioare.<br>
+<br>
+32<br>
+<br>
+33<br>
+<br>
+Atunci Virgil, cu mâini sârguincioase scurmă ţărâna1&#x27; şi, cum zvârli pită, zvârli cu ea în gurile băloase.<br>
+<br>
+Ca fiara12 care latră hămesită<br>
+<br>
+şi tace-apoi, de-i dai, ca mâncăcioşii<br>
+<br>
+zorindu-se să-mbuce şi să-nghită,<br>
+<br>
+la fel cu scârnav bot şi ochii roşii<br>
+<br>
+tăcu şi Cerber care latră pus,<br>
+<br>
+că surzi13 s-ar vrea pe-acolo păcătoşii.<br>
+<br>
+Pornirăm dar, călcând în mers, de sus, sub ploaia care li-e din veci stăpână, deşertăciuni14 ce trupuri par, dar nu-s.<br>
+<br>
+Zăceau întinşi cu toţii în ţărână şi unul doar, când ne zări-n pomost prin faţa lui, se ridică-ntr-o rână.<br>
+<br>
+O, tuce-ajuns-ai pe tărâmul nost, cunoaşte-mă, grăi, de poţi15, din ceată, căci mai trăiam când zămislit ai fost.&quot;<br>
+<br>
+Şi i-am răspuns: Durerea ce ţi-e dată alungă, poate, chipul tău din mine, încât nu-mi pare a-l fi văzut vreodată.<br>
+<br>
+Dar cine eşti de-atare chin te ţine? Că şi de-ar fi vreo caznă mai haină, nu-i alta mai scârbavnică16, văd bine.&quot;<br>
+<br>
+Şi mi-a răspuns: Cetatea ta17 cea plină de pizmă-astfel că se revarsă-n lume, m-a ocrotit în viaţa cea senină.<br>
+<br>
+Drept Ciacco&#x27;8-ai tăi mă cunoşteau pe nume; de lacom, fără saţ m-am îmbuibat şi drept aceea zac sub ploi şi brume.<br>
+<br>
+34<br>
+<br>
+Dar singur nu-s: acelaşi greu păcat îl ispăşesc şi-aceeaşi caznă-i strânge pe toţi din jur.&quot; Mai mult n-a cuvântat.<br>
+<br>
+O, Ciacco, -am zis, durerea ta mă frânge şi-amare lacrimi dă din ochi să-mi scoată; dar spune, dacă ştii, unde-or ajunge<br>
+<br>
+urmaşii noştri-n urbea dezbinată19 şi cum de s-a-ncuibat zâzania-n ţară? Mai naşte-n ea vreun om dintr-o bucată?&quot;<br>
+<br>
+Răspunse-atunci: De sfada nu-i doboară20,<br>
+<br>
+se vor ciocni şi-ncăieraţi orbeşte2&#x27;<br>
+<br>
+cei Albi pe Negrii-i vor goni22 cu-ocară.<br>
+<br>
+Dar şi puterea celorlalţi va creşte şi-n nici trei ani pe dânşii23-i vor călca, prin forţa cui24 azi încă şovăieşte.<br>
+<br>
+Mult timp25 semeţi, cu fruntea sus vor sta, ţinându-i pe învinşi în împilare, oricât s-or plânge ei şi-or blestema.<br>
+<br>
+Cinstiţi mai sunt vreo doi26, dar n-au cătare: trufia, pizma şi zgârcenia toată27 scântei au fost ce-au dus la-ncăierare.&quot;<br>
+<br>
+Sfârşi cu-acestea vorba-nlăcrămată şi-am spus atunci: îndură-te de mine şi dăruie-mi cuvântu-ţi înc-o dată.<br>
+<br>
+De-Ârrigo, Mosca28, demni de neam şi sine, de Rusticucci şi Farinata-mi cântă, Tegghiai şi toţi ce-au osârdit spre bine29.<br>
+<br>
+Ei unde sunt? Te-ndură şi cuvântă, căci ard să ştiu de-i îndulceşte raiul sau iadu-n fund cu cazne de-i frământă.&quot;<br>
+<br>
+35<br>
+<br>
+De cei mai răi ei se lipesc ca scaiul şi alte vini îi trag din greu la fund; de-ai să cobori, le vei cunoaşte traiul.<br>
+<br>
+Dar când vei fi pe-al lumii dulce prund, mai cântă şi de mine30 câteodată. Atâta-ţi spun şi alta nu-ţi răspund.&quot;<br>
+<br>
+Şi-astfel zicând mă mai privi o dată pieziş31, şi-n tina dimprejur, porcească, pe brânci căzu cu ceilalţi orbi32 din ceată.<br>
+<br>
+Grăi Virgil: Nu-i scris să se trezească până ce trâmbiţi îngereşti cuvântul puterii ce-i urăşte33-au să-l vestească.<br>
+<br>
+Ei toţi atunci îşi vor găsi mormântul şi, reîntrupaţi în cărni şi-n mădulare, de-osânda lor va bubui pământul34.&quot;<br>
+<br>
+Astfel vorbind de viaţa viitoare, păşeam arar pe scârnave podele35 de umbre, tină, ploaie şi ninsoare.<br>
+<br>
+Maestre, -am zis, aceste chinuri grele<br>
+<br>
+după judeţ36 îşi vor spori tăria?<br>
+<br>
+Vor fi mai blânde-ori tot atât de rele?&quot;<br>
+<br>
+Adu-ţi în gând, grăi, Filosofia37:<br>
+<br>
+tot ce-i plinit mai greu şi aprig se simte<br>
+<br>
+dureri ori chin, mai dulce bucuria.<br>
+<br>
+Şi chiar de-aicea38 blestematei ginte desăvârşirea nu-i e dat s-o ştie, de judecată leagă dor fierbinte.&quot;<br>
+<br>
+Astfel, vorbind mai mult decât pot scrie, băturăm roată39 brâul lui Satan şi-ajunşi pe unde scoborâşu-mbie,<br>
+<br>
+am dat de Pluto40, vajnicul duşman.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dante Alighieri
+* **Temă:** durere
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

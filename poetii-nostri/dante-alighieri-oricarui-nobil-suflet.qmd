@@ -1,0 +1,44 @@
+---
+title: "Oricarui nobil suflet"
+subtitle: "Dante Alighieri"
+author: "Doctor Shrink"
+date: "2026-12-29"
+categories: [poezie, spoken-word, suflet]
+image: "../images/themes/suflet.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ls8kIDtgKfI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Oricãrui nobil suflet iubitor<br>
+cãruia-i vin cu spusa-mi înainte,<br>
+sã-mi zicã de aceasta, ce-are-n minte,<br>
+salut întru stãpânul sãu, Amor.<br>
+<br>
+Deja trecuse ceasul trei din taina<br>
+vremii ce-i datã stelei lucitoare,<br>
+când fãrã veste Zeul îmi apare,<br>
+de el de-mi amintesc m-apucã spaima.<br>
+<br>
+Voios pãrea Amor tinând în mânã<br>
+inima-mi, iar în brate purta-n pânzã<br>
+de-altar, dormind, doamna-mi înfãsuratã.<br>
+<br>
+Si o trezi, din inima-mi ce-ngânã<br>
+vãpãi, cu fricã o hrãni, ascunsã;<br>
+vãzui cã pleacã-n lacrimi deodatã.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dante Alighieri
+* **Temă:** suflet
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

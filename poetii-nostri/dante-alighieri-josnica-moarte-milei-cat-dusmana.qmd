@@ -1,0 +1,49 @@
+---
+title: "Josnica moarte, milei cat duşmana"
+subtitle: "Dante Alighieri"
+author: "Doctor Shrink"
+date: "2026-12-29"
+categories: [poezie, spoken-word, moarte]
+image: "../images/themes/moarte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QhD2629e7nI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Josnicã moarte, milei cât duşmanã,<br>
+durerii, anticã mamã,<br>
+judecatã a toate peste seamã,<br>
+inimii dând amãrãciunea hranã,<br>
+din care plec numai şi numai ranã,<br>
+sã te proscrie, limba ţipã-n vamã.<br>
+<br>
+Şi dacã azi vreau sã-mi cerşeşti iertare<br>
+s-ar cãdea sã spun,<br>
+greşeala ta nedreaptã e, oricare,<br>
+nu pentru cã ascunsã e oricum,<br>
+ci pentru ca mânia sã-nfioare<br>
+pe cel hrãnind iubirea de acum.<br>
+<br>
+Ai izgonit curtoazia din lume<br>
+şi ce era prin doamna mea onoare<br>
+în tinereţe râzãtoare<br>
+ai nimicit amoroasa minune.<br>
+Doar ceea ce e dar de preţ în ea,<br>
+descoperit sã vi se dea.<br>
+Cine nu-i vrednic pentru mântuire<br>
+sã nu spere nicicând sã-i fie însoţire.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dante Alighieri
+* **Temă:** moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

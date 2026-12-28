@@ -1,0 +1,54 @@
+---
+title: "Şi călărind alaltăieri pe drumuri"
+subtitle: "Dante Alighieri"
+author: "Doctor Shrink"
+date: "2026-12-29"
+categories: [poezie, spoken-word, drum]
+image: "../images/themes/drum.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/dSzqclgjOUc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Si cãlãrind alaltãieri pe drumuri,<br>
+<br>
+îngândurat de mers ce nu-mi plãcea<br>
+<br>
+l-am întâlnit pe Zeu în calea mea<br>
+<br>
+purtând vesmânt de pelerin de-a pururi.<br>
+<br>
+Iar chipul sãu mi-a apãrut, ce tras,<br>
+<br>
+si parcã izgonit din seniorie;<br>
+<br>
+pe gânduri, suspinând, tainitã mie,<br>
+<br>
+venea cu capu-n jos, cu singur pas.<br>
+<br>
+Când mã vãzu, chemându-mã-napoi,<br>
+<br>
+îmi spuse: &quot;Vin din locul de departe<br>
+<br>
+unde inima ta era prin mine:<br>
+<br>
+o duc slujire unei gratii noi&quot;.<br>
+<br>
+Atunci am smuls din el atâta parte<br>
+<br>
+încât nu stiu cum dispãrut fu bine.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dante Alighieri
+* **Temă:** drum
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

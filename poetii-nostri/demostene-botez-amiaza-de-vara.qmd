@@ -1,0 +1,74 @@
+---
+title: "Amiază de vară"
+subtitle: "Demostene Botez"
+author: "Doctor Shrink"
+date: "2026-12-29"
+categories: [poezie, spoken-word, caldura]
+image: "../images/themes/caldura.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3D3PGr9hgps" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Trece soarele prin mine ca prin geam.<br>
+<br>
+Ce mai sunt? Ce mai am?<br>
+<br>
+Ce-am rămas?<br>
+<br>
+Inima îmi bate, mecanic, ca un ceas.<br>
+<br>
+Câte veacuri oare au trecut<br>
+<br>
+De când stau în soare, fără gând?<br>
+<br>
+Oare-s eu acela de la început<br>
+<br>
+Ce-a rămas aicea, ezitând?<br>
+<br>
+Sau lumina asta de la soare,<br>
+<br>
+Scânteind în ochi, ca pe izvoare,<br>
+<br>
+Mă petrece înspre negre locuri,<br>
+<br>
+Desfăcând în clipe albe veacuri.<br>
+<br>
+Prin tăcerea cea de foc a după-amiezii,<br>
+<br>
+Eu cu ochii-abia deschişi, ca huhurezii,<br>
+<br>
+Văd cum timpul stă pe loc de mult<br>
+<br>
+Şi ca pe un vuiet depărtat l-ascult.<br>
+<br>
+Viaţa dormitează germinând<br>
+<br>
+Şi o simt în jur, universală,<br>
+<br>
+Într-o nesfârşită oboseală<br>
+<br>
+Şi-n absenţa ultimului gând.<br>
+<br>
+Şi rămân şi eu uitat de toate<br>
+<br>
+Şi de mine însumi, tot uitat,<br>
+<br>
+Rar clipind, cu capul aplecat,<br>
+<br>
+Ca oricare altă vietate.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Demostene Botez
+* **Temă:** caldura
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
