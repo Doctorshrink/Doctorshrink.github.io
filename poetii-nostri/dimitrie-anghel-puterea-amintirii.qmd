@@ -1,0 +1,58 @@
+---
+title: "Puterea amintirii"
+subtitle: "Dimitrie Anghel"
+author: "Doctor Shrink"
+date: "2026-12-30"
+categories: [poezie, spoken-word, amintire]
+image: "../images/themes/amintire.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/tlm_qXQgtb8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Ne vom aduce-aminte de toate pîn’ la urmă,<br>
+<br>
+O, draga mea… Şi dacă viaţa nu se curmă<br>
+<br>
+Ci stăruieşte încă închisă în morminte,<br>
+<br>
+Atuncea şi acolo ne vom aduce aminte !<br>
+<br>
+Inertă de-ar sta mîna pe veci, şi gura mută,<br>
+<br>
+Ca două negre peşteri ce-arar, îşi împrumută<br>
+<br>
+Ecoul fără voie şi cînta în furtună,<br>
+<br>
+A noastre două inimi cînta-vor împreună.<br>
+<br>
+De nu va vrea ce-i nobil în noi şi ce-i lumină<br>
+<br>
+Să-şi amintească, totuşi, aceea ce-a fost tină<br>
+<br>
+Va tremura, căci pururi argila modelată,<br>
+<br>
+Păstrează urma mînei de care-a fost sculptată.<br>
+<br>
+Oricum, pînă la capăt aminte ne-om aduce,<br>
+<br>
+Şi oricît de departe destinele ne-or duce,<br>
+<br>
+Mereu şi pretutindeni, oricînd şi orişiunde,<br>
+<br>
+Cînd mi-oi suna eu lanţul, al tău îmi va răspunde !
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Anghel
+* **Temă:** amintire
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

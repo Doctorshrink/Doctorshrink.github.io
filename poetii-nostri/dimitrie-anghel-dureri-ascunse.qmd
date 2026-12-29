@@ -1,0 +1,46 @@
+---
+title: "Dureri ascunse"
+subtitle: "Dimitrie Anghel"
+author: "Doctor Shrink"
+date: "2026-12-30"
+categories: [poezie, spoken-word, durere]
+image: "../images/themes/durere.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/HCMMezIEgiE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Sunt flori care-şi înclină boiul şi mor topite de visare,<br>
+Mai sunt şi ochi ce plâng în noapte şi-adorm când soarele răsare,<br>
+Mâhnite-s florile acele, dar jalea lor cine-o mai ştie?<br>
+Cine-a-nţeles cît plâns ascunde sub ochi o dungă viorie?<br>
+<br>
+Cît praf de flori nu cerne vântul de-a lungul zilelor de vară,<br>
+Şi totuşi veselă-i grădina. Pe-un ram, sfioşi, visau asară<br>
+Doi trandafiri ca doi prieteni, şi azi vîrtejul de petale<br>
+Acelui ofilit, în roate, dă celui de pe ram, ocoale…<br>
+<br>
+Ca ei, ţii minte, stam alături…Dar tu nu poţi să mai ţii minte:<br>
+Ochii închişi nu mai visează şi foile ce mai-nainte<br>
+Erau o floare roşie-acuma-s doar un prilej de amintiri,<br>
+Iar viaţa re-nnoită-ncepe din purpura de trandafiri.<br>
+<br>
+Aşa mor florile-n neştire, aşa-şi sting ochii buni lumina<br>
+Şi-n preajma vieţii care râde, cine-ar gândi, privind grădina,<br>
+Că sub surâsul ei s-ascunde o ne-ntreruptă agonie!<br>
+Cine-a-nţeles cît plâns ascunde sub ochi o dungă viorie?
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Anghel
+* **Temă:** durere
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

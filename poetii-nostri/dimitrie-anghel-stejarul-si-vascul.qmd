@@ -1,0 +1,108 @@
+---
+title: "Stejarul şi vâscul"
+subtitle: "Dimitrie Anghel"
+author: "Doctor Shrink"
+date: "2026-12-30"
+categories: [poezie, spoken-word, codru]
+image: "../images/themes/codru.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wMB2w6gwOcg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Unui critic<br>
+<br>
+Pusese ani de zile să crească nalt stejarul...<br>
+<br>
+Rotundă umbră scrie acum sub el umbrarul,<br>
+<br>
+Dar dânsul singur ştie în lumea lui umilă,<br>
+<br>
+Ca un poet ce-adună visând filă cu filă,<br>
+<br>
+Comoara lui de visuri, cât timp a fost să-ndure<br>
+<br>
+Mâhnitul întuneric ce doarme în pădure<br>
+<br>
+Păn&#x27; să-şi înalţe fruntea, şi-n nopţile cu lună,<br>
+<br>
+Să-şi potrivească-n creştet frumoasa lui cunună.<br>
+<br>
+El singur şi-aminteşte acum duios şi cântă,<br>
+<br>
+Căci azi se simte tare, şi nu-l mai înspăimântă,<br>
+<br>
+Cumplitele furtune ce-odat&#x27; îl cercetară,<br>
+<br>
+Senin îşi pleacă fruntea sub arşiţa de vară,<br>
+<br>
+Lung răbdător stă-n faţa suflărilor de ghiaţă,<br>
+<br>
+Căci îndărăt se simte bogat de-o-ntreagă viaţă<br>
+<br>
+De visuri şi revolte, de lacrimi şi-augurii,<br>
+<br>
+Cu care să trezească tăcerile pădurii.<br>
+<br>
+Duios îşi aminteşte, şi crengile lui toate,<br>
+<br>
+Asemeni unei harpe cu strune fermecate:<br>
+<br>
+Cu viers de păsărele, cu lacrime de ploaie,<br>
+<br>
+Cu taina ce şi-o spune mereu foaie cu foaie.<br>
+<br>
+La cele patru vânturi ce plâng din boltă-n boltă<br>
+<br>
+Sonor pornesc să cìnte, când imnuri de revoltă,<br>
+<br>
+Când cântece de lume, iar codrul cu mirare<br>
+<br>
+Se pleacă şi ascultă cereasca lui cântare.<br>
+<br>
+Dar într-o zi de-odată, de sus din nalt de ramuri,<br>
+<br>
+Un pripăşit pe lume, un vâsc, un fără neamuri,<br>
+<br>
+Trăind din însăşi viaţa vieţii lui, cu ură<br>
+<br>
+A prins să-l dojenească. — &quot;Ah, cum se mai îndură<br>
+<br>
+Să-l mai asculte lumea!... Ascultă-mă mai bine:<br>
+<br>
+Să nu mai cânţi de-acuma făr&#x27; să mă-ntrebi pe mine<br>
+<br>
+De vreai în cartea vremei să ai şi tu un nume...<br>
+<br>
+Norocul tău, sermane, că sunt şi eu pe lume.&quot;<br>
+<br>
+Uimit a stat stejarul, şi-apoi prins ca de-un zbucium,<br>
+<br>
+S-a scuturat cu scârbă, şi-n urmă ca un bucium<br>
+<br>
+A prins prelung să geamă, să plângă şi să-ngâne:<br>
+<br>
+— &quot;De cer să mă apropii tu m-ai lăsat, stăpâne,<br>
+<br>
+Şi glas ca să te laud mi-ai dat, dar dacă toate<br>
+<br>
+Mi le-ai fost dat cu preţul să port un vâsc în spate,<br>
+<br>
+Trimite-ţi, atunci, Doamne, asupra mea furtuna,<br>
+<br>
+Căci eu nu mai sunt vrednic să-ţi port de-acum cununa!&quot;
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Anghel
+* **Temă:** codru
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

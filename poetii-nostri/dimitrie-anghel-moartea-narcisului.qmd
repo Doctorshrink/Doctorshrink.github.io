@@ -1,0 +1,168 @@
+---
+title: "Moartea narcisului"
+subtitle: "Dimitrie Anghel"
+author: "Doctor Shrink"
+date: "2026-12-30"
+categories: [poezie, spoken-word, amintire, casa, flori, moarte]
+image: "../images/themes/amintire.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qQV7j8nrG5U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+I<br>
+<br>
+Trăiește încă floarea frumoasă de ieri sară,<br>
+<br>
+Surâde lângă mine, pe-o margine de cupă;<br>
+<br>
+Căci eu îi port de grijă cu drag, ca să nu moară,<br>
+<br>
+În amintirea mânii ce s-a întins s-o rupă.<br>
+<br>
+Trăiește încă floarea, dar inima mea bate,<br>
+<br>
+Văzând-o cum pălește din ce în ce mai tare.<br>
+<br>
+Sunt alte flori, desigur, mai mândre și bogate;<br>
+<br>
+Dar numai eu știu taina Narcisului ce moare.<br>
+<br>
+Trăiește floarea încă, dar mâne-ncet va plânge<br>
+<br>
+Alăturea de cupă, petală cu petală,<br>
+<br>
+Și flacăra ce arde în mine se va stinge,<br>
+<br>
+Ca focul care-l uită pe vatră o vestală...<br>
+<br>
+II<br>
+<br>
+Mă urmărește floarea într-una, și mi-i teamă,<br>
+<br>
+Iar inima-mi se strânge de-o grijă ne-nțeleasă;<br>
+<br>
+Mă urmărește-ntruna, și pare că mă cheamă,<br>
+<br>
+Ca o ființă scumpă ce suferă, acasă.<br>
+<br>
+Mă dojenește dulce, și lung mi-aține drumul,<br>
+<br>
+Trimite după mine neliniștita floare:<br>
+<br>
+Sfioasă își trimite pe urma mea parfumul,<br>
+<br>
+Ș-atunci mă-ntorn acasă învins ca de-o mustrare.<br>
+<br>
+Învins mă-ntorn acasă, și singur râd, — dar cine<br>
+<br>
+Nu s-ar întoarce oare cu inima-ngrijată,<br>
+<br>
+În apa unei cupe dac-ar avea ca mine,<br>
+<br>
+O floare dăruită de-o mână adorată ?<br>
+<br>
+III<br>
+<br>
+S-a ofilit Narcisul, și-s trist de-o zi întreagă...<br>
+<br>
+Era ceva din tine în floarea asta dragă ;<br>
+<br>
+Era ceva, desigur, căci altfel n-aș pricepe,<br>
+<br>
+De ce mă simt mai singur acum când noaptea-ncepe,<br>
+<br>
+Și n-o mai văd în umbră, luptând stăruitoare<br>
+<br>
+S-adune strălucirea luminii care moare.<br>
+<br>
+Avea ceva, desigur, din fața ta curată,<br>
+<br>
+Din toată gingășia ta candidă de fată,<br>
+<br>
+Din tot ce strălucește și-aduce bucurie!<br>
+<br>
+O! tu, care mi-ai dat-o s-o am tovărășie,<br>
+<br>
+De-ai pus un gând într-însa, din clipa asta sfântă,<br>
+<br>
+În amintirea tristă a celui care-o cântă,<br>
+<br>
+Tu apără-l de lume, de moarte și uitare,<br>
+<br>
+Și cugetă la răul ce-l poate face-o floare.<br>
+<br>
+IV<br>
+<br>
+În liniștea odăii s-a stins încet-încet...<br>
+<br>
+Nu și-a fărmat viața petală cu petală,<br>
+<br>
+Ci a murit cu fața din ce în ce mai pală,<br>
+<br>
+Ca un bolnav ce-ngroapă cu dânsul un secret.<br>
+<br>
+Așa s-a stins în taină, și nimeni n-a știut,<br>
+<br>
+Căci în minuta asta de grea melancolie,<br>
+<br>
+Eu singur stam de față la muta-i agonie,<br>
+<br>
+Și singur mi-am dat seama atunci ce s-a pierdut.<br>
+<br>
+Iar când a fost ca toate aceste să le scriu,<br>
+<br>
+Asemeni unui suflet de moarte dezlegat,<br>
+<br>
+Un blând parfum în aer ușor s-a strecurat<br>
+<br>
+Și a rămas în casă plutind pân-în târziu.<br>
+<br>
+V<br>
+<br>
+Și totuși, te văd încă, năluca mea, și-acuma...<br>
+<br>
+Se-nalț-un braț în aer, și iat-o că apare:<br>
+<br>
+Într-un veșmânt ce-o-nfașă ca un potir de floare,<br>
+<br>
+Purtând în mâna dreaptă Narcisul alb ca spuma.<br>
+<br>
+Mlădie, apoi brațul și-asupra mea se-nclină,<br>
+<br>
+Ca un vlăstar ce-l pleacă un vânt de primăvară,<br>
+<br>
+Și o mireasmă dulce deodată mă-mpresoară,<br>
+<br>
+De parc-ar fi deschisă fereastra spre grădină.<br>
+<br>
+Și-acum mânile-i pale le simt de mine-aproape...<br>
+<br>
+— Ah ! pale mâni, tot răul vă fie-ntors în bine —<br>
+<br>
+Ce duh își poartă lampa arareori în mine<br>
+<br>
+De pot vedea ca noaptea când fulgeră pe ape ?<br>
+<br>
+E magul amintirii cu lampa lui albastră<br>
+<br>
+Ce s-a trezit și scrie în vechea lui scriptură,<br>
+<br>
+Din tot ce e acuma, și toate câte fură,<br>
+<br>
+O jalnică poveste, ce samănă cu-a noastră.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Anghel
+* **Temă:** amintire, casa, flori, moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

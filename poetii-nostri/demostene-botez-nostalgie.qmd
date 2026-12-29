@@ -1,0 +1,50 @@
+---
+title: "Nostalgie"
+subtitle: "Demostene Botez"
+author: "Doctor Shrink"
+date: "2026-12-30"
+categories: [poezie, spoken-word, amintire, dor]
+image: "../images/themes/amintire.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wYZfvHIeREY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Afară plouă ca și toamna și-i urât,<br>
+<br>
+Mă uit pe geam ca după tine, și atât.<br>
+<br>
+În mine toate amintirile te-așteaptă,<br>
+<br>
+De-aceea mi-i privirea stranie și dreaptă.<br>
+<br>
+Ca-ntr-un copil ce-a adormit plângând,<br>
+<br>
+În mine nu mai este niciun gând.<br>
+<br>
+Vreau să citesc și-mi cad din mână cărțile;<br>
+<br>
+Mă împresoară chipul tău din toate părțile.<br>
+<br>
+Mâna ce mi-a-mprăștiat părul și gândurile<br>
+<br>
+Îmi amestecă pe carte toate rândurile.<br>
+<br>
+Rămân uitându-mă pe geam ca după tine<br>
+<br>
+Și tot aștept pe cineva de nu mai vine.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Demostene Botez
+* **Temă:** amintire, dor
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
