@@ -1,0 +1,206 @@
+---
+title: "Edessa"
+subtitle: "Dimitrie Bolintineanu"
+author: "Doctor Shrink"
+date: "2026-12-31"
+categories: [poezie, spoken-word, amintire]
+image: "../images/themes/amintire.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/g2ycAwQs_Fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Eu vă salut, o, noapte şi voi, o, stele albe,<br>
+<br>
+Ce disputaţi domnia acestui loc mereu!<br>
+<br>
+A voastră luptă-i demnă s-o vază Dumnezeu!<br>
+<br>
+Vai! Omul trece iute cu faptele lui dalbe<br>
+<br>
+Ce perd pe calea vieţii nestătătorul pas!<br>
+<br>
+Tu, singură, natură, tot jună ai rămas!<br>
+<br>
+Ce s-au făcut acele troiene de popoare?<br>
+<br>
+Acele generaţii ce-n lume au trecut?<br>
+<br>
+Şi sclavii şi-mpăraţii? Trăiră un minut,<br>
+<br>
+Născînd spre a se face ţărînă trecătoare!<br>
+<br>
+Ce s-au făcut acele divine frumuseţi<br>
+<br>
+Ce-mpodobeau cu roze paharele-n ospeţi?<br>
+<br>
+Acei luţi cu sun dulce ca mierea Adonii<br>
+<br>
+Ce rechemau nectarul şi zeii drăgălaşi!<br>
+<br>
+Epiriana floare ai cării sîni gingaşi<br>
+<br>
+Produs-a pe eroul Europii şi Asii?<br>
+<br>
+Junia, frumuseţea pe anii-i se certau<br>
+<br>
+Şi visele din secoli ideea ei ne dau.<br>
+<br>
+Vai! Tot s-a stins! Putere şi viaţă, şi mărire<br>
+<br>
+Urmat-au în uitare pe generaţiuni!<br>
+<br>
+Tot ce lăsară-n lume aceste naţiuni<br>
+<br>
+Sunt negrele morminte ce n-au nici amintire.<br>
+<br>
+A numelui lor şoptă, dintr-un trecut de dor,<br>
+<br>
+Ca zgomotul ce moare, ajunge-n viitor.<br>
+<br>
+Chiar dacă amintirea ne-ar fi păstrat mărirea<br>
+<br>
+În secoli ce-au să vie, morţi, ce-aţi fi ştiut voi?<br>
+<br>
+Şi cugetele voastre trăiesc ori printre noi?<br>
+<br>
+În negrele locaşuri aveţi voi mulţumirea?<br>
+<br>
+Vai! Moartea despărţit-a prin ziduri pîn&#x27; la nori<br>
+<br>
+Pe morţi de vii, în lume, sărmani, slabi muritori!<br>
+<br>
+Tot cade în uitare! Popoare-mpovărate,<br>
+<br>
+Popoare fără ţintă şi fără obiect,<br>
+<br>
+Să rătăcesc în noapte : durerea le deştept.<br>
+<br>
+Dar grecul, rob el însuşi, aspiră libertate<br>
+<br>
+Şi cată să supuie pe popolul român!<br>
+<br>
+El singur va să fie şi liber şi stăpîn!<br>
+<br>
+În aste locuri viaţa atîta de frumoasă,<br>
+<br>
+Dar şi atît de tristă, e toată în mormînt<br>
+<br>
+Mai mult decît în oameni, pe-acest căzut pămînt!<br>
+<br>
+Omoară crud pe-un popol sclavia ruşinoasă!<br>
+<br>
+Un popol sub robie să-nclină abătut,<br>
+<br>
+Atunci cînd energie, virtute a perdut.<br>
+<br>
+Colo din vîrful stîncii cascada gemătoare<br>
+<br>
+Se varsă-n valuri albe şi geme printre nopţi.<br>
+<br>
+În lac d-azur ea fuge, vărsînd duioase şopţi<br>
+<br>
+Îndată ce s-aruncă din coasta-ngrozitoare.<br>
+<br>
+Colo revarsă luna torinte dulci de foc<br>
+<br>
+Şi stelele ca vise bălaie vin, să joc;<br>
+<br>
+Zîmbesc cu fericire acestor triste locuri<br>
+<br>
+Ca cugete plăcute ce plană un minut<br>
+<br>
+În suflete zdrobite d-un chin neabătut.<br>
+<br>
+Lumina lor pe unde să varsă-n dalbe focuri.<br>
+<br>
+Mai colo în pădure şacalul de mormînt<br>
+<br>
+Amestecă urlatul cu murmura de vînt.<br>
+<br>
+Pe orizonte ochiul zăreşte cum se-ntinde<br>
+<br>
+O mare azurie sub focul cel ceresc,<br>
+<br>
+Plăceri neexprimate ne-mbată, ne robesc;<br>
+<br>
+Căci marea totdauna vederea drag aprinde.<br>
+<br>
+Cu cît suntem aproape d-al vieţii creator,<br>
+<br>
+P-atîta fericirea alină-al nostru dor!<br>
+<br>
+Să cercetăm ţărîna scăpată insultării<br>
+<br>
+De timpuri care seamăn şi secer totul jos,<br>
+<br>
+Tot pîn&#x27; la suvenirea d-un nume mincinos<br>
+<br>
+Ce moare dopotrivă în nopţile uitării!<br>
+<br>
+Să turburăm mărirea mormintelor în dor<br>
+<br>
+Şi să vedem în urmă-i ce lasă-un muritor!<br>
+<br>
+Edessa nu ne lasă decît ţărîna oarbă<br>
+<br>
+Ce omul şi cu timpul în fine au stricat:<br>
+<br>
+Umana lăcomie chiar moarte-a despoiat<br>
+<br>
+În restele lăsate mormintelor să soarbă.<br>
+<br>
+Aşa se vor abate ce noi am ridicat,<br>
+<br>
+Aşa lua-va vîntul cenuşa ce-am lăsat!<br>
+<br>
+Aşa peri-va încă a glorii lucire,<br>
+<br>
+Ţărîna răsipită de crivăţul gemînd<br>
+<br>
+Nu va putea să ştie de am lăsat trecînd,<br>
+<br>
+Pe viitorul lumii, a noastră amintire.<br>
+<br>
+În darn locuitorii acestui loc frumos<br>
+<br>
+Cred să-auză noaptea, în vîntul dureros,<br>
+<br>
+Pe piaţa unde fuse Edessa altădată,<br>
+<br>
+Sunări de muzici, zgomot de cupe ce închin,<br>
+<br>
+Şi nichezări profunde, ce strigătele-ngîn,<br>
+<br>
+Strigări de oameni, zgomot ce face o armată.<br>
+<br>
+În darn ei cred să vadă în nopţi cum se formează<br>
+<br>
+Grădini, palate, teatruri, lumini că variază!<br>
+<br>
+Nu! Moartea nu întoarce aceea ce răpeşte!<br>
+<br>
+Trufia ce încinge pe popolii cei mari,<br>
+<br>
+Pe regi, cată să cază sub timpii cei amari,<br>
+<br>
+Căci Dumnezeu răzbună pe cel ce s-asupreşte.<br>
+<br>
+Cascada varsă-n noapte desfătătoare şopţi<br>
+<br>
+Şi luna d-aur trece pe sînul negrii nopţi.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Bolintineanu
+* **Temă:** amintire
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

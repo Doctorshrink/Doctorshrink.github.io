@@ -1,0 +1,252 @@
+---
+title: "Dochia"
+subtitle: "Dimitrie Bolintineanu"
+author: "Doctor Shrink"
+date: "2026-12-31"
+categories: [poezie, spoken-word, lacrimi]
+image: "../images/themes/lacrimi.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZEeVWIOQ28s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Candela licurătoare<br>
+<br>
+Străluceşte-ncetior,<br>
+<br>
+Ascultaţi?... Un pas uşor!...<br>
+<br>
+Luna mai dând o vulvoare<br>
+<br>
+Se ascunde într-un nor.<br>
+<br>
+Umbra Dochiei uşoară,<br>
+<br>
+Pătrunzând închise porţi,<br>
+<br>
+Vine, -apare, se strecoară<br>
+<br>
+În cămara-acestor soţi.<br>
+<br>
+E frumoasă, biata fată!<br>
+<br>
+Însă chipu-i e pălit,<br>
+<br>
+Într-un giulgiu e înfăşată,<br>
+<br>
+Ca un om ce a murit;<br>
+<br>
+Umbra, candela aprinse,<br>
+<br>
+La oglindă se-aşeză,<br>
+<br>
+Şi din suflet suspină;<br>
+<br>
+Apoi feţele ei stinse<br>
+<br>
+Ea cu lacrimi le spălă.<br>
+<br>
+Domnul se deşteaptă-ndată<br>
+<br>
+Şi deodată-a tresărit<br>
+<br>
+Ca tot omul fericit<br>
+<br>
+Ce al morţii glas deodată<br>
+<br>
+Împrejur a auzit.<br>
+<br>
+— ,,Fugi, o, umbră întristată!<br>
+<br>
+Fugi! Eu nu te mai iubesc.<br>
+<br>
+Ah! mă lasă să trăiesc.<br>
+<br>
+Iată, ziua se arată,<br>
+<br>
+Umbrele se risipesc!&quot;<br>
+<br>
+— ,,Dar eu sunt a ta Dochie;<br>
+<br>
+Lângă tine-i locul meu...<br>
+<br>
+Scoală, dragă; eu sunt, eu...<br>
+<br>
+Pe-a ta viaţă şi junie<br>
+<br>
+Mi-ai jurăt, sufletul meu!&quot;<br>
+<br>
+— ,,Fugi, o, umbră! şi mă lasă;<br>
+<br>
+Să nu scoli mireasa mea.<br>
+<br>
+Ţi-oi da aur cât vei vrea;<br>
+<br>
+Dar te du din astă casă<br>
+<br>
+Să nu se sperie ea.&quot;<br>
+<br>
+— ,,Fugi! şi peste piatra-ţi rece<br>
+<br>
+Candele voi atârna;<br>
+<br>
+Mândre flori voi semăna,<br>
+<br>
+Încât cela ce va trece<br>
+<br>
+S-a opri şi-a lăcrima!&quot;<br>
+<br>
+— ,,Oh! nu! Eu voi, drăguliţă,<br>
+<br>
+Lângă tine să trăiesc;<br>
+<br>
+Mi-este frig, ş-acum voiesc<br>
+<br>
+Îngheţata mea guriţă<br>
+<br>
+La-al tău foc s-o dezmorţesc!&quot;<br>
+<br>
+Zise şi cu-o mânuşiţă<br>
+<br>
+Ea vestmintele-şi strângea,<br>
+<br>
+Să se culce se gătea;<br>
+<br>
+Şi din mândra ei cosiţă<br>
+<br>
+Floricelele scotea.<br>
+<br>
+— ,,Fugi, o, umbră fericită!<br>
+<br>
+Nu e aici locul tău,<br>
+<br>
+Du-te în mormântul rău!<br>
+<br>
+Pe-a mea inimă răpită<br>
+<br>
+Alta-nclină capul său.&quot;<br>
+<br>
+— ,,Nu-ţi mai sunt eu dragă ţie,<br>
+<br>
+Viaţa sufletului meu?<br>
+<br>
+Ah! dar ce ţi-am făcut eu?<br>
+<br>
+Doamne, doamne, spune-mi mie<br>
+<br>
+Care fu păcatul meu?<br>
+<br>
+Dar tu plângi, o, mândrioare?<br>
+<br>
+Ah! tu plângi? mai zise ea.<br>
+<br>
+Pentru ce, inima mea,<br>
+<br>
+Curg aceste lăcrimioare<br>
+<br>
+Ce-ard ca focul mâna mea?...<br>
+<br>
+Te mâhneşte-a mea mustrare?<br>
+<br>
+Nume dulce ce iubesc!<br>
+<br>
+Spune, să nu-ţi mai grăiesc<br>
+<br>
+Vorbe aspre şi amare,<br>
+<br>
+Lucruri care te mâhnesc?<br>
+<br>
+Vino, vin&#x27;; să ne cunune,<br>
+<br>
+Drăguşorul meu bărbat!<br>
+<br>
+Ah! tu nu ştii ce-am răbdat,<br>
+<br>
+Al meu mire drag şi june,<br>
+<br>
+Să te văd tot depărtat!<br>
+<br>
+Când gândesc că o femeie<br>
+<br>
+Capul ei şi-a odihnit<br>
+<br>
+Pe-al tău sân, al meu iubit,<br>
+<br>
+Soare, stele-aş vrea să pieie<br>
+<br>
+Într-un ceas nefericit!<br>
+<br>
+Martori sunt în nopţi senine<br>
+<br>
+Stelele la al meu dor;<br>
+<br>
+Morţii care mă-nconjor<br>
+<br>
+Şi la tristele-mi suspine<br>
+<br>
+Se deştept din somnul lor.<br>
+<br>
+Moartea cea fără-ndurare,<br>
+<br>
+Văzând cât am suferit,<br>
+<br>
+Însăşi ea s-a îmblânzit;<br>
+<br>
+Ca să curme-a mea-ntristare<br>
+<br>
+Către tine a venit.<br>
+<br>
+A venit... Ea ne cunună...<br>
+<br>
+Vino, scumpul meu bărbat!<br>
+<br>
+Vin&#x27;, căci ora a sunat,<br>
+<br>
+Să trăim d-aci-mpreună<br>
+<br>
+În al mormintelor pat.<br>
+<br>
+Vin&#x27;, căci umbrele se-ndeasă...<br>
+<br>
+Vezi? ce bine m-am gătit!<br>
+<br>
+Cum mi-e părul împletit!<br>
+<br>
+Vezi ce tânără mireasă<br>
+<br>
+Ai tu, mândrul meu iubit!&quot;<br>
+<br>
+Ea vorbeşte cu căldură<br>
+<br>
+Şi pe sânu-i se pleca,<br>
+<br>
+Calde lacrimi revărsa.<br>
+<br>
+Iar micuţa-i rece gură<br>
+<br>
+A lui frunte săruta.<br>
+<br>
+Dar cocoşii-n luncă cântă...<br>
+<br>
+Umbra-atunci a tresărit...<br>
+<br>
+— ,,Ah, te las, al meu iubit!<br>
+<br>
+Căci se-arată ziua sfântă<br>
+<br>
+Şi-n cer zori au rumenit!&quot;
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Bolintineanu
+* **Temă:** lacrimi
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

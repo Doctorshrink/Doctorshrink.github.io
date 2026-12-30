@@ -1,0 +1,74 @@
+---
+title: "Apa Bârsei"
+subtitle: "Dimitrie Bolintineanu"
+author: "Doctor Shrink"
+date: "2026-12-31"
+categories: [poezie, spoken-word, tata]
+image: "../images/themes/tata.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/uXnMnWH5h-Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Ca un fluviu d-aur, splendidă lumină,<br>
+Peste patru taberi, varsă luna plină.<br>
+Turcii şi tătarii somnului se dau;<br>
+Ungurii, la mese, grijile-nşelau.<br>
+Astfel prin furtună, printre nopţi, pe mare<br>
+Lopătarii varsă tânăra cântare.<br>
+<br>
+Dar Şerban nu doarme, căci dulcele somn<br>
+Rar răsfaţă geana unui mare domn.<br>
+Grijile, în horă, turbure se duce<br>
+Încotro lumina mai splendidă luce.<br>
+<br>
+Către astea, cântul păsării prin flori<br>
+Spune că se varsă fragedele zori.<br>
+Domnul către ceruri-nalţă rugăciune,<br>
+Apoi dă semnalul, trompeta răsună.<br>
+<br>
+Lupta se începe, cetele tătare<br>
+Pasă înainte, strigă cu turbare.<br>
+Turcii le sprijină; turcii şi tătari<br>
+Se îndes, s-amestec... Sprinteni armăsari<br>
+Nechează, spumează... Armele răsună;<br>
+Tremură pământul... Muntele detună,<br>
+Soarele păleşte... Apele roşesc...<br>
+Păsările-n aer zborul lor opresc.<br>
+Omul se îmbată d-omenescul sânge...<br>
+Muma către sânu-i copilaşul strânge.<br>
+Ungurii rezistă furiei cei vii,<br>
+Dar cum în suflarea negrei vijelii<br>
+Arborii rezistă, câteva minute,<br>
+Apoi îşi sfărâmă crăcile bătute,<br>
+Astfel stau maghiarii cu-nfocatul dor,<br>
+Cu puterea dalbă sufletelor lor.<br>
+Dar-necaţi d-a noastră crâncenă putere,<br>
+Iată că se pleacă, bărbăţia piere.<br>
+Dar atunci începe cruda măcelare.<br>
+Furia scăpată, urlă cu turbare.<br>
+Caii calcă în sânge până la copiţi,<br>
+Calcă şi sfărâmă morţii şi răniţi.<br>
+Strigăte, trufaşe, celui ce învinge,<br>
+Se confund cu plânsul celui ce se stinge,<br>
+Astfel cum bacanta, l-al plăcerii loc,<br>
+Vine despletită şi cu ochii-n foc,<br>
+Şi cu voluptate, şi nesăturată,<br>
+De plăceri sălbateci şi de vin se-mbată.<br>
+Secheli s-abate. Zilele-i se curmă,<br>
+Patru mii de nobili în mormânt îl urmă.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Bolintineanu
+* **Temă:** tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

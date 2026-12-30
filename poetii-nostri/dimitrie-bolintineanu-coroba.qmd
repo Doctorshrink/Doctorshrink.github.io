@@ -1,0 +1,70 @@
+---
+title: "Coroba"
+subtitle: "Dimitrie Bolintineanu"
+author: "Doctor Shrink"
+date: "2026-12-31"
+categories: [poezie, spoken-word, tata]
+image: "../images/themes/tata.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/EsICd8JeGCQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Într-a nopţii pace ei sărbătoresc<br>
+<br>
+Până când în aer stelele albesc.<br>
+<br>
+Dar atunci în sala cea de sărbătoare<br>
+<br>
+Coperit de rane un ostaş apare<br>
+<br>
+— „Hanul cu tătarii vin p-acest pământ<br>
+<br>
+Şi îl schimbă-n doliu şi în trist mormânt!&quot;<br>
+<br>
+Astfel zice bravul şi sub răni s-abate.<br>
+<br>
+Domnul îl sarută şi cu bunătate<br>
+<br>
+Zice: — „Mergi d-alină nobilul tău chin<br>
+<br>
+P-al meu pat molatic în repaos lin!&quot;<br>
+<br>
+Danţul urmă cursu-i: muzicile sună.<br>
+<br>
+Ştefănică-vodă dănţuie c-o jună.<br>
+<br>
+— „Dulce copiliţă! Ştefan îi zicea,<br>
+<br>
+Vrei să-ţi dau coroana şi cu viaţa mea?&quot;<br>
+<br>
+— „De voieşti, o, doamne, dulce să-mi fii mie,<br>
+<br>
+Lasă desfătarea, mergi la bătălie!&quot;<br>
+<br>
+Domnul stă pe gânduri, pare ruşinat.<br>
+<br>
+Cheamă căpitanii... Toţi a-ncălecat.<br>
+<br>
+Zboară la Coroba, pe tătari loveşte,<br>
+<br>
+Îi fărâmă crâncen şi pe mulţi robeşte.<br>
+<br>
+D-acolo se-nturnă către mândra sa<br>
+<br>
+Şi cu-a lui coroană îi dă mâna sa.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Bolintineanu
+* **Temă:** tata
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
