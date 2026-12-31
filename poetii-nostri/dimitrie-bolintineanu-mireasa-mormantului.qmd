@@ -1,0 +1,56 @@
+---
+title: "Mireasa mormântului"
+subtitle: "Dimitrie Bolintineanu"
+author: "Doctor Shrink"
+date: "2027-01-01"
+categories: [poezie, spoken-word, moarte]
+image: "../images/themes/moarte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/cac2y1YLbUo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Fost-a când în noapte aurora luce,<br>
+Când se luptă omul cu adâncu-i chin,<br>
+Pe atunci când somnul, mincinos şi dulce,<br>
+Curmă-al său suspin.<br>
+<br>
+Ea era tăcută, tristă florioară!<br>
+Fruntea-i visătoare dulce se-nclina,<br>
+’N aurul cosiţei mâna-i albioară<br>
+Distractă juca.<br>
+<br>
+Vino mai aproape! dulcea mea,-mi vorbeşte,<br>
+Ascunzându-şi ochii plini d-amor ceresc,<br>
+Tânăra mea viaţă cursul îşi opreşte,<br>
+Pentru totdauna eu te părăsesc.<br>
+<br>
+Şi uitarea tristă mâine o să vie<br>
+Cu-ochii plini de lacrimi pe al meu mormânt,<br>
+Dorul ce m-apasă nimenea nu-l ştie<br>
+Pe acest pământ.<br>
+<br>
+Rara-i frumuseţe arde de splendoare.<br>
+Să rugăm! îmi zise, în genunchi căzând.<br>
+Ochii plini de moarte şi de lăcrimioare<br>
+Se-nălţau la ceruri amoros şi blând.<br>
+<br>
+Când se curmă ruga, dulcea ei cătare<br>
+Se-nturna spre mine plină de amor.<br>
+Peste ochii-i geana cade cu-ntristare<br>
+Consumată-n dor.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Bolintineanu
+* **Temă:** moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

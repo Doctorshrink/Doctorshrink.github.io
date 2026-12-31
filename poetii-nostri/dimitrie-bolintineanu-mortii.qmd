@@ -1,0 +1,106 @@
+---
+title: "Morţii"
+subtitle: "Dimitrie Bolintineanu"
+author: "Doctor Shrink"
+date: "2027-01-01"
+categories: [poezie, spoken-word, durere, moarte]
+image: "../images/themes/durere.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZjnfkysHmwk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+N-o să mai vie ziua când am să las ăst soare<br>
+<br>
+Ce nu îmi dete viaţa decât să pătimesc?<br>
+<br>
+Sub o durere crudă, vai! inima mea moare!<br>
+<br>
+Şi eu tot mai trăiesc!<br>
+<br>
+Nu eşti sătulă, soartă, acum d-atâta fiere,<br>
+<br>
+D-atâta apăsare sub care m-ai zdrobit?<br>
+<br>
+D-atâta suferinţă, tu, palidă durere,<br>
+<br>
+Ce, nu ai obosit?<br>
+<br>
+Durerea vrea o pradă şi prada-i muritorul!<br>
+<br>
+Dar e născut el oare aici a suferi?<br>
+<br>
+Aceasta-i este viaţa ce-o risipeşte dorul?<br>
+<br>
+Cuvântul lui d-a fi?<br>
+<br>
+Plăcerile plăpânde şi-atâta de dorite<br>
+<br>
+Ce într-a vieţii umbră pe suflete se-nclin,<br>
+<br>
+Au fost dar ca să facă mai vii şi mai simţite<br>
+<br>
+Durerile ce vin?<br>
+<br>
+Aşa când cerul nopţii în negură dispare,<br>
+<br>
+Prin umbra vijeliei s-arată dragi luimini;<br>
+<br>
+Dar ele fac mai aspre, mai negre, mai amare<br>
+<br>
+Acele-ntunecimi.<br>
+<br>
+Căci ce sunteţi voi, oare, o, fericiri frumoase,<br>
+<br>
+Mai mult ca nişte flacări în nopţi de mare dor?<br>
+<br>
+Voi aţi lucit pe viaţă-mi ca raze mângâioase,<br>
+<br>
+P-abisuri ce-nfior,<br>
+<br>
+Şi când lăsarăţi ochii să vază-aici în viaţă<br>
+<br>
+Tot ce ne înspăimântă, tot ce e dureros,<br>
+<br>
+Luarăţi iute zborul, vă stinserăţi în ceaţă,<br>
+<br>
+Cântând melodios.<br>
+<br>
+Văzui-naintea serii pierind de lângă mine<br>
+<br>
+Fiinţele plăpânde ce-n viaţă mă iubeau!<br>
+<br>
+O, Doamne! dacă astfel căta ca să decline,<br>
+<br>
+De ce se mai năşteau?<br>
+<br>
+Ferice cel ce poate ferice să-mplinească<br>
+<br>
+Deşertul trist ce moartea alături i-a făcut,<br>
+<br>
+Prin vise că în ceruri odată-o să-ntâlnească<br>
+<br>
+Pe cei ce a pierdut!<br>
+<br>
+Această mângâiere nu este dată mie!<br>
+<br>
+Pe cei pierduţi odată, noi n-o să-i mai vedem!<br>
+<br>
+Sunt morţi să nu mai nască, sunt duşi să nu mai vie,<br>
+<br>
+Să nu-i mai revedem!
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Bolintineanu
+* **Temă:** durere, moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

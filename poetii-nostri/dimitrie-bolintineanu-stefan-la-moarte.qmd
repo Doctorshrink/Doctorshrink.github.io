@@ -1,0 +1,57 @@
+---
+title: "Ştefan la moarte"
+subtitle: "Dimitrie Bolintineanu"
+author: "Doctor Shrink"
+date: "2027-01-01"
+categories: [poezie, spoken-word, moarte]
+image: "../images/themes/moarte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/E9KfbJxy5Xw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Ştefan, domnul ţării, pe cei mai mari uneşte<br>
+La Suceava veche şi-astfel le vorbeşte:<br>
+- &quot;Fiul meu cel june! Voi, români doriţi!<br>
+Moartea mă culege dintr-ai mei iubiţi.<br>
+Dorul pentru viaţă nu mă-ntristă foarte;<br>
+Omul chiar când naşte face-un pas spre moarte.<br>
+Viaţa-i ca fantasma cu chipul plăpând<br>
+Ce prin nopţi s-arată şi se stinge blând.<br>
+Omu-i ca un vierme ce-n ţărână pare<br>
+Un minut vederii şi, lucind, dispare.<br>
+Dar mă-ntristă foarte norul furtunos<br>
+Ce pe cerul ţării trece neguros;<br>
+Soliman ce mâine poate se prepară<br>
+A lovi cu moarte draga noastră ţară.<br>
+Ungurul cel falnic se supune lui.<br>
+În poloni credinţă nu mai poţi să pui.<br>
+Un pilot cu minte prin furtuna tare<br>
+Nu desface toate pânzele ce are.<br>
+Astfel pân’ ce fieru-i nou să-l încercăm,<br>
+Cu temeiuri bune ţara să-nchinăm.<br>
+Iar de-ar vrea să surpe legi şi dalbe date,<br>
+Să muriţi cu toţii pentru libertate!<br>
+Nimeni nu e în lume mai dispreţuit<br>
+Ca cel rob ce poartă jugul mulţumit,<br>
+Nimic nu ne-nsuflă hulă ca poporul<br>
+Ce doreşte viaţa cu robia, dorul!<br>
+E mai demn, mai nobil, oameni şi pământ<br>
+Faţa lor să-şi schimbe sub un dalb mormânt,<br>
+Decât în robie neamul să trăiască<br>
+Şi de-a lui ruşine lumea să roşească!&quot;
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Bolintineanu
+* **Temă:** moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

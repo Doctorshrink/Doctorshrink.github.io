@@ -1,0 +1,70 @@
+---
+title: "Rugăciune - miroase satul tot a iarbă şi-a lumină"
+subtitle: "Dimitrie Ciurezu"
+author: "Doctor Shrink"
+date: "2027-01-01"
+categories: [poezie, spoken-word, dumnezeu, lumina, sat, soare]
+image: "../images/themes/dumnezeu.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QTa_HDUEKz8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Doamne,<br>
+<br>
+Miroase satul tot a iarbă şi-a lumină<br>
+<br>
+Şi stă-n genunchi sub tâmpla Ta de soare,<br>
+<br>
+Pe creştet alb, un patrafir de floare<br>
+<br>
+L-adună rugăciunea lui senină.<br>
+<br>
+Şi-aşa neputincios, dar tare în credinţă,<br>
+<br>
+În fiecare zi se-ndreaptă către Tine,<br>
+<br>
+Cu tot ce-ai pus în el din slăvi senine<br>
+<br>
+Cu tot ce-ai vrut din marea biruinţă.<br>
+<br>
+Se-nchină simplu, ca un ram în vânt<br>
+<br>
+Şi răsădeşte &#x27;n cer un bob de gând,<br>
+<br>
+Apoi se-ntoarce-n bulgăr, tremurând,<br>
+<br>
+Cu fruntea mai lipită de pământ.<br>
+<br>
+Se-ntrece-n câmp cu păsările Tale<br>
+<br>
+Şi bucuros se pierde pe ogoare,<br>
+<br>
+Purtând pe umeri dimineţi cu soare<br>
+<br>
+Şi umbre moi culcate peste cale …<br>
+<br>
+Doamne,<br>
+<br>
+E satul Tău şi cuibul meu pierdut<br>
+<br>
+Pe care-l port în aripile mele,<br>
+<br>
+Cum aş purta o pulbere de stele<br>
+<br>
+Din înălţimile prin care am trecut.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Ciurezu
+* **Temă:** dumnezeu, lumina, sat, soare
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

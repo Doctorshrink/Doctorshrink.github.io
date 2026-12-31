@@ -1,0 +1,98 @@
+---
+title: "Moartea lui Mihai Viteazul"
+subtitle: "Dimitrie Bolintineanu"
+author: "Doctor Shrink"
+date: "2027-01-01"
+categories: [poezie, spoken-word, moarte]
+image: "../images/themes/moarte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/HJ5BzSm18Jg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Pe câmpia Turzii, pe un verde plai,<br>
+Tabără oştirea marelui Mihai.<br>
+Acolo, în cortu-i, domnul se gândeşte:<br>
+Fericirea ţării inima-i răpeşte.<br>
+Are-o presimţire ce l-a turburat<br>
+Şi pe mâna-i mândră capul a plecat.<br>
+În deşert speranţa inima-i răsfaţă;<br>
+Lacrimile udă gânditoarea-i faţă.<br>
+Înaintea celor ce îl ocolea,<br>
+Cu o mantă d-aur el se ascundea.<br>
+Către căpitanii ce îl înconjoară:<br>
+- &quot;Dragii mei! Iertaţi-mi astă lăcrimioară!<br>
+E o slăbiciune de care roşesc<br>
+Toţi câţi au un suflet tare, bărbătesc.<br>
+Însă sunt minute când natura cere<br>
+De la cel mai tare partea-i de durere...<br>
+Astăzi pot să număr mai la nouă ani<br>
+De când noi ne batem cu atâţi duşmani.<br>
+Este-adevărat, am făcut, în lume,<br>
+Neamului acesta cel mai mare nume.<br>
+Însă, ce-i mărirea, fără de folos?<br>
+Ceea ce-i în noapte focul mincinos!<br>
+Singură mărirea nu-i destulătoare,<br>
+Nu voi foc de stele, ci voi foc de soare.<br>
+Câte mii de inimi moartea n-a-ngheţat?<br>
+Şi în câte case dorul n-a intrat?<br>
+Ţara este-n lacrimi şi se pustieşte.<br>
+Floarea tinerimii câmpul înveleşte.<br>
+Şi în raza slavei unde strălucim,<br>
+Văz, pe nesimţite noi ne mistuim!<br>
+Astăzi lupta noastră orice luptă curmă;<br>
+Ea va fi lovirea cea mai de pe urmă.<br>
+Astăzi este timpul ca să isprăvim.<br>
+Sau români ne pierdem, sau români trăim!&quot;<br>
+<br>
+Asfel le vorbeşte... Dar doi soli sosiră,<br>
+Doi trimişi ai Bastei. Capii toţi ieşiră.<br>
+<br>
+- &quot;Basta vă trimite? Spuneţi ce doreşte!<br>
+Basta, iară Basta!... nu mai isprăveşte!&quot;<br>
+- &quot;Ce doreşte? zice unul din călăi,<br>
+Basta porunceşte la vasalii săi!&quot;<br>
+- &quot;Să porneşti îndată banda ta în ţară!&quot;<br>
+Îi răspunse celalt cu o vorb-amară.<br>
+- &quot;Mergeţi, zise domnul, l-al vostru stăpân!<br>
+Spuneţi-i că nu e încă un român<br>
+Care să dea arma pân-a nu se bate!<br>
+De-i bărbăt, aice vie a combate!&quot;<br>
+- &quot;Este timp!...&quot; şopteşte un ucigător.<br>
+Celalt trage iute paloşul uşor<br>
+Şi c-o lovitură repede şi tare<br>
+Îl împlântă-n sânul eroului mare.<br>
+Căpitanii iute sar, mi-l înconjor,<br>
+Dar Mihai le zice: &quot;Fraţilor, eu mor...<br>
+Spuneţi doamnei mele să nu se mâhnească<br>
+Şi-n iubirea ţării fiii mei să-i crească.<br>
+Când vor fi în vârstă, să le spuie ea<br>
+Că nu voi răzbună pentru moartea mea;<br>
+Numai pentru ţară şi neatârnare<br>
+Sânul lor să simtă sfânta răzbunare!<br>
+Iară voi, tovarăşi, mie îmi juraţi<br>
+Niciodată mâna cu străin să daţi!&quot;<br>
+<br>
+La aceste vorbe cade-ntr-al său sânge.<br>
+Toat-a lui oştire cu durere-l plânge.<br>
+Apele pe cale stau şi se opresc;<br>
+Păsările-n aer triste ciripesc.<br>
+Moartea cu-a ei mână faţa lui atinge;<br>
+Inima-i îngheaţă, vorba i se stinge.<br>
+Iar viaţa-i mândră zboară către nori,<br>
+Ca mirosul dulce unei stinse flori.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Bolintineanu
+* **Temă:** moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

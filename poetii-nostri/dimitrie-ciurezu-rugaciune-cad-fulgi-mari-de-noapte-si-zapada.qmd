@@ -1,0 +1,196 @@
+---
+title: "Rugăciune - cad fulgi mari de noapte şi zăpadă"
+subtitle: "Dimitrie Ciurezu"
+author: "Doctor Shrink"
+date: "2027-01-01"
+categories: [poezie, spoken-word, dumnezeu, iarna]
+image: "../images/themes/dumnezeu.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Ew4_L3Ql0gI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Doamne,<br>
+<br>
+Cad fulgi mari de noapte şi zăpadă<br>
+<br>
+Pe drumuri şi pe satul meu<br>
+<br>
+Şi înţeleg cât poate-un Dumnezeu,<br>
+<br>
+Când mintea mea nu poate să mai vadă.<br>
+<br>
+Se-ntind chilimuri albe pe uluci<br>
+<br>
+Şi urmele în urma noastră pier<br>
+<br>
+— Un sat uitat între pământ şi cer<br>
+<br>
+Cu-o lume de poveri şi de năluci.<br>
+<br>
+Ce-Ţi putem da din tot ce-avem,<br>
+<br>
+Din simplitatea noastră de cătun,<br>
+<br>
+În noaptea asta ninsă de Ajun,<br>
+<br>
+Când stau la geam şi din văzduh te chem.<br>
+<br>
+N-avem decât colinde şi copii<br>
+<br>
+Şi mâinile trudite ce se-nchină,<br>
+<br>
+Păstrând în ele-un licăr de lumină<br>
+<br>
+Din soarele ce cură pe câmpii …<br>
+<br>
+«... Buni la suflet<br>
+<br>
+boeri mari<br>
+<br>
+că vă vin<br>
+<br>
+colindători;<br>
+<br>
+cu dogoare<br>
+<br>
+de ponoare,<br>
+<br>
+cu troiţe<br>
+<br>
+de hotare;<br>
+<br>
+cu crucuuri<br>
+<br>
+de cocoare<br>
+<br>
+şi cu ramuri<br>
+<br>
+roditoare.<br>
+<br>
+Vestiţi lumea<br>
+<br>
+boeri mari<br>
+<br>
+că venim cu magii-n sat<br>
+<br>
+să cătăm un împărat;<br>
+<br>
+cu izvoare<br>
+<br>
+noi de soare,<br>
+<br>
+cu plămadă<br>
+<br>
+de ogoare<br>
+<br>
+cu chervane<br>
+<br>
+pe cărare<br>
+<br>
+şi cu must<br>
+<br>
+în zăcătoare.<br>
+<br>
+Gătiţi masa<br>
+<br>
+boeri mari,<br>
+<br>
+c-aducem din spre Rudari<br>
+<br>
+şi vreo câţiva păcurari.<br>
+<br>
+cu mioare<br>
+<br>
+de ninsoare<br>
+<br>
+cu chimire<br>
+<br>
+lucitoare;<br>
+<br>
+cu chetorile<br>
+<br>
+de floare,<br>
+<br>
+şi-n cavale<br>
+<br>
+sărbătoare.<br>
+<br>
+Puneţi laviţa de-argint,<br>
+<br>
+cu polog de mărgărint,<br>
+<br>
+cu chenare<br>
+<br>
+de izvoare<br>
+<br>
+şi bungete<br>
+<br>
+gânditoare;<br>
+<br>
+c-a svâcnit<br>
+<br>
+o stea-n cărare<br>
+<br>
+şi-un moşneag<br>
+<br>
+cu barba mare<br>
+<br>
+şi cu fruntea<br>
+<br>
+iertătoare,<br>
+<br>
+a pornit<br>
+<br>
+din casă-n casă,<br>
+<br>
+cu urări<br>
+<br>
+şi cu odoare …<br>
+<br>
+Ascultaţi, boeri, în tindă<br>
+<br>
+cum curg zale de colindă,<br>
+<br>
+şi ninsoare<br>
+<br>
+pe cărare<br>
+<br>
+şi lumini<br>
+<br>
+tremurătoare<br>
+<br>
+pe pridvoare …<br>
+<br>
+Doamne,<br>
+<br>
+Prin troiene-aleargă tot ce-Ţi dăm<br>
+<br>
+Din sufletul, din arătura noastră.<br>
+<br>
+Coboară-Ţi fruntea blândă pe fereastră<br>
+<br>
+Şi vin în sat cu noi să colindăm.<br>
+<br>
+O mână-n prag, cu colindeţi şi nuci,<br>
+<br>
+Te-o-ntâmpina curat ca şi pe noi,<br>
+<br>
+Vei aduna credinţe-n pumnii goi<br>
+<br>
+Ca-mpărăţia Ta de aur să le duci.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Ciurezu
+* **Temă:** dumnezeu, iarna
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
