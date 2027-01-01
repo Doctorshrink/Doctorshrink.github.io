@@ -1,0 +1,64 @@
+---
+title: "Apocalipsă - (Apokalipszis)"
+subtitle: "Dsida Jenő"
+author: "Doctor Shrink"
+date: "2027-01-02"
+categories: [poezie, spoken-word, amintire]
+image: "../images/themes/amintire.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Gz7Jg5jhITQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Acolo unde mă duc<br>
+<br>
+iau foc pădurile de minciuni,<br>
+<br>
+ard gândurile stoarse,<br>
+<br>
+măștile cad.<br>
+<br>
+Niște chitare și viori zbiară<br>
+<br>
+din depărtare:<br>
+<br>
+amintiri, amintiri, amintiri,<br>
+<br>
+nu-s serioase, nu dor.<br>
+<br>
+Se revarsă din matcă ceața,<br>
+<br>
+absoarbe razele,<br>
+<br>
+inundă turnurile,<br>
+<br>
+biserici, case nu sunt,<br>
+<br>
+nici mama nu zâmbește,<br>
+<br>
+un vals, o cădere amețitoare<br>
+<br>
+am în locul inimii.<br>
+<br>
+Și pe acoperiș, peste trăsnăi,<br>
+<br>
+o cruce oribilă,<br>
+<br>
+neagră, primitoare,<br>
+<br>
+se înalță cu două brațe deschise.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dsida Jenő
+* **Temă:** amintire
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,78 @@
+---
+title: "Rugăciune - vezi colo sus pe deal, clipind în soare"
+subtitle: "Dimitrie Ciurezu"
+author: "Doctor Shrink"
+date: "2027-01-02"
+categories: [poezie, spoken-word, dumnezeu, soare]
+image: "../images/themes/dumnezeu.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qu3EewfGwyw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Doamne,<br>
+<br>
+Vezi colo sus pe deal, clipind în soare,<br>
+<br>
+Ca nişte bani mărunţi, ce strălucesc şi mint,<br>
+<br>
+Unde rămâne Jiu-un fir de-argint,<br>
+<br>
+— E satul meu pierdut printre ponoare.<br>
+<br>
+Cu linişti lungi, cu funigei plecaţi,<br>
+<br>
+Cu-nvârstături şi cântece pe-ogoare,<br>
+<br>
+E-aşa cum l-ai născut, Tu, Doamne, -n soare,<br>
+<br>
+Cu case mici, cu râpi, cu plopi înalţi …<br>
+<br>
+Vezi colo-n gol, un pâlc rotat de ulmi,<br>
+<br>
+Ce parcă-şi spun o vorbă la ureche;<br>
+<br>
+E-o poartă grea, şi sus o turlă veche,<br>
+<br>
+Ce din adânc răsare peste culmi.<br>
+<br>
+Mai jos, e casa noastră cu pridvor<br>
+<br>
+Şi peste drum, în nalbe, o fereastră;<br>
+<br>
+O sta şi-acum privirea ei albastră<br>
+<br>
+Căzută blând pe-al apelor izvor …<br>
+<br>
+Dar ce-ţi spun eu, când Tu le ştii pe toate,<br>
+<br>
+Când viermele din bulgăre Tu-l ştii,<br>
+<br>
+O! Iartă-mă dacă-ngăimez prostii,<br>
+<br>
+— E satul meu cu rugăciuni curate.<br>
+<br>
+Coboară cuibul lui tăcut şi mic,<br>
+<br>
+Şi du o ploaie caldă roditoare,<br>
+<br>
+Că-n ruga lui, un rug de câmp în floare,<br>
+<br>
+Iar din pământ, un lan cu grâu în spic<br>
+<br>
+Ţi-o undui credinţa la picioare.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Ciurezu
+* **Temă:** dumnezeu, soare
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

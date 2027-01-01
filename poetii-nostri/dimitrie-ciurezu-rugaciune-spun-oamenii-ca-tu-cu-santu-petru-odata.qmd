@@ -1,0 +1,86 @@
+---
+title: "Rugăciune - spun oamenii că tu cu Sântu-Petru odată"
+subtitle: "Dimitrie Ciurezu"
+author: "Doctor Shrink"
+date: "2027-01-02"
+categories: [poezie, spoken-word, dumnezeu]
+image: "../images/themes/dumnezeu.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VshUbk82qDI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Doamne,<br>
+<br>
+Spun oamenii că Tu cu Sfântu-Petru odată,<br>
+<br>
+Ai coborât la noi pe drumuri lungi de ţară<br>
+<br>
+Doi bieţi moşnegi mărunţi, cu traişti la subţioară,<br>
+<br>
+Porniţi domol, la drum, prin lumea toată.<br>
+<br>
+V-aţi potolit dogoarea -n ciuturi de fântâni<br>
+<br>
+— Fântânile cu cumpeni dela noi —<br>
+<br>
+Aţi odihnit la umbră, cu mierlele-n zăvoi,<br>
+<br>
+Şi-aţi pirotit cu noaptea şi basmele la stâni.<br>
+<br>
+Vroiaţi să ştiţi, din rânduirea voastră<br>
+<br>
+Ce s-a ales pe-un bulgăr de pământ,<br>
+<br>
+Unde pădurile se leagănă de vânt<br>
+<br>
+lar Jiu-şi poartă unda-n veac, albastră.<br>
+<br>
+Şi-aţi întâlnit un om cu plugu-n câmp<br>
+<br>
+Şi v-a &#x27;mpărţit din azima lui săracă,<br>
+<br>
+Pe mâna lui lumini de promoroacă<br>
+<br>
+Punea privirea voastră în răstâmp.<br>
+<br>
+Şi lanul lui de aur a crescut,<br>
+<br>
+Cu spicul plin, cât vrabia de greu<br>
+<br>
+Şi n-a ştiut c-a fost un Dumnezeu,<br>
+<br>
+Acel ce-a stat o clipă şi-a plecat …<br>
+<br>
+Doamne.<br>
+<br>
+Pe malul rupt strălucitor de soare,<br>
+<br>
+Şi-acum coboară Jiul către şes,<br>
+<br>
+Iar eu Te-aştept, cântând, cu plugu-n mers,<br>
+<br>
+Să-ţi văd pe câmp nălbirea de picoare.<br>
+<br>
+Şi rodul meu să-l plec credinţei Tale<br>
+<br>
+Cu sufletu-mi, c-o vorbă de demult,<br>
+<br>
+Că Tu cu Sfântu-Petru-odată ai trecut<br>
+<br>
+Şi Te-ai pierdut prin ţară, cu apele la vale.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Ciurezu
+* **Temă:** dumnezeu
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

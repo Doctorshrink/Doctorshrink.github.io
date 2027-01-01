@@ -1,0 +1,66 @@
+---
+title: "Apele morții"
+subtitle: "Dimitrie Stelaru"
+author: "Doctor Shrink"
+date: "2027-01-02"
+categories: [poezie, spoken-word, moarte]
+image: "../images/themes/moarte.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/G2xJdrdaBwE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+Vai! iar se apropie moartea de tine —<br>
+<br>
+Iar vine cu o mie de aripi, te uită!<br>
+<br>
+Drumul ei se cască din lună,<br>
+<br>
+Plutește în apele visului fără rușine.<br>
+<br>
+Iadul ei nu e iad —<br>
+<br>
+Un<br>
+<br>
+Rai<br>
+<br>
+Unde sângele înflorește,<br>
+<br>
+Pe unde tu odată<br>
+<br>
+Îți răsturnai inima necurată.<br>
+<br>
+Se duce și vine — dar vine, vine<br>
+<br>
+Cu spectre din nopți saturnale,<br>
+<br>
+În foșnet solemn de temple străine.<br>
+<br>
+Vai, iat-o, iat-o aproape —<br>
+<br>
+Degetele roșii mângâie voalul pletelor tale.<br>
+<br>
+De mult în imensele goluri,<br>
+<br>
+Ca o groază a cerului,<br>
+<br>
+Domneau imaginarele stoluri —<br>
+<br>
+De mult duhul negru defăimase<br>
+<br>
+Oasele tale viermănoase.
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dimitrie Stelaru
+* **Temă:** moarte
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+

@@ -1,0 +1,54 @@
+---
+title: "(iar singura vizibilitate a timpului)"
+subtitle: "Dinu Flămând"
+author: "Doctor Shrink"
+date: "2027-01-02"
+categories: [poezie, spoken-word, singuratate, timp]
+image: "../images/themes/singuratate.jpg"
+format:
+  html:
+    toc: false
+---
+
+## ▶️ Ascultă
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/1N6m9oEoIO4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 📜 Versuri {.unnumbered}
+
+::: {.lyrics}
+iar singura vizibilitate a timpului era vântul<br>
+<br>
+prin ramurile de afară<br>
+<br>
+aducea uneori cu degete de copil<br>
+<br>
+zgomotul râului<br>
+<br>
+dinspre arini<br>
+<br>
+treceau cu fulgii lor șoptiți norii<br>
+<br>
+pe chipul adolescentin al mamei<br>
+<br>
+i se dăruise maternitatea<br>
+<br>
+ca din senin ninsoarea<br>
+<br>
+trei portocale palpitau la fereastră<br>
+<br>
+în frigul intermediar<br>
+<br>
+o nouă inocență era posibilă<br>
+<br>
+iar în vreme ce amintirea își alăpta uitarea<br>
+<br>
+viața continua
+:::
+
+## 🖋️ Despre {.unnumbered}
+
+* **Poet:** Dinu Flămând
+* **Temă:** singuratate, timp
+* **Interpretare:** Doctor Shrink — recitare spoken-word, fundal ambiental
+
